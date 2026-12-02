@@ -1,0 +1,3 @@
+# Interrupted 500K attempt
+
+This attempt did not complete 500K. The local client had a hardcoded 30-minute main-phase worker timeout, shorter than the planned 468,000 / 250 = 1,872 seconds. The database increased by 482,006 unique events; the client exited before exporting its request CSV. All available server, broker, host and subscriber evidence is retained in the archive. This attempt is not combined with a subsequent full-run result. The 1-second queue sampler also reached a 30-minute bound, was resumed, and its gap is retained alongside continuous 5-second management observations. See INTERRUPTED-SUMMARY.json.

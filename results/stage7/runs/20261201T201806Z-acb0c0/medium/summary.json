@@ -1,0 +1,7 @@
+{
+  "case": "medium",
+  "accepted": 10000,
+  "persisted": 10000,
+  "duplicateHttpReplays": 1,
+  "generation": 2
+}

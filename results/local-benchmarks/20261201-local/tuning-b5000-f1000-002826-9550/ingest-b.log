@@ -1,0 +1,64 @@
+ingest-b-1  | NOTE: Picked up JDK_JAVA_OPTIONS:  --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+ingest-b-1  | 02-Dec-2026 00:28:30.412 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.123
+ingest-b-1  | 02-Dec-2026 00:28:30.416 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Oct 6 2026 18:59:20 UTC
+ingest-b-1  | 02-Dec-2026 00:28:30.416 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.123.0
+ingest-b-1  | 02-Dec-2026 00:28:30.416 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Linux
+ingest-b-1  | 02-Dec-2026 00:28:30.416 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            6.12.76-linuxkit
+ingest-b-1  | 02-Dec-2026 00:28:30.416 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          aarch64
+ingest-b-1  | 02-Dec-2026 00:28:30.416 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /opt/java/openjdk
+ingest-b-1  | 02-Dec-2026 00:28:30.416 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.21+9
+ingest-b-1  | 02-Dec-2026 00:28:30.416 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse Adoptium
+ingest-b-1  | 02-Dec-2026 00:28:30.416 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /usr/local/tomcat
+ingest-b-1  | 02-Dec-2026 00:28:30.416 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /usr/local/tomcat
+ingest-b-1  | 02-Dec-2026 00:28:30.420 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+ingest-b-1  | 02-Dec-2026 00:28:30.420 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+ingest-b-1  | 02-Dec-2026 00:28:30.420 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+ingest-b-1  | 02-Dec-2026 00:28:30.420 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+ingest-b-1  | 02-Dec-2026 00:28:30.420 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+ingest-b-1  | 02-Dec-2026 00:28:30.420 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+ingest-b-1  | 02-Dec-2026 00:28:30.420 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+ingest-b-1  | 02-Dec-2026 00:28:30.420 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/usr/local/tomcat/conf/logging.properties
+ingest-b-1  | 02-Dec-2026 00:28:30.420 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+ingest-b-1  | 02-Dec-2026 00:28:30.420 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+ingest-b-1  | 02-Dec-2026 00:28:30.420 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+ingest-b-1  | 02-Dec-2026 00:28:30.420 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+ingest-b-1  | 02-Dec-2026 00:28:30.420 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+ingest-b-1  | 02-Dec-2026 00:28:30.420 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+ingest-b-1  | 02-Dec-2026 00:28:30.420 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/usr/local/tomcat
+ingest-b-1  | 02-Dec-2026 00:28:30.420 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/usr/local/tomcat
+ingest-b-1  | 02-Dec-2026 00:28:30.420 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/usr/local/tomcat/temp
+ingest-b-1  | 02-Dec-2026 00:28:30.422 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.3.9] using APR version [1.7.6].
+ingest-b-1  | 02-Dec-2026 00:28:30.422 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+ingest-b-1  | 02-Dec-2026 00:28:30.422 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+ingest-b-1  | 02-Dec-2026 00:28:30.423 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.5.5 27 Jan 2026]
+ingest-b-1  | 02-Dec-2026 00:28:30.526 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+ingest-b-1  | 02-Dec-2026 00:28:30.533 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [195] milliseconds
+ingest-b-1  | 02-Dec-2026 00:28:30.545 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+ingest-b-1  | 02-Dec-2026 00:28:30.546 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.123]
+ingest-b-1  | 02-Dec-2026 00:28:30.557 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/usr/local/tomcat/webapps/server-v2.war]
+ingest-b-1  | 02-Dec-2026 00:28:30.836 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+ingest-b-1  | [main] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+ingest-b-1  | [main] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+ingest-b-1  | 02-Dec-2026 00:28:30.886 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/usr/local/tomcat/webapps/server-v2.war] has finished in [329] ms
+ingest-b-1  | 02-Dec-2026 00:28:30.888 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+ingest-b-1  | 02-Dec-2026 00:28:30.900 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [365] milliseconds
+ingest-b-1  | Leaderboard backplane unavailable; retrying: IOException
+ingest-b-1  | RabbitMQ connection established.
+ingest-b-1  | Declared queue and binding: resort.1
+ingest-b-1  | Declared queue and binding: resort.2
+ingest-b-1  | Declared queue and binding: resort.3
+ingest-b-1  | Declared queue and binding: resort.4
+ingest-b-1  | Declared queue and binding: resort.5
+ingest-b-1  | Declared queue and binding: resort.6
+ingest-b-1  | Declared queue and binding: resort.7
+ingest-b-1  | Declared queue and binding: resort.8
+ingest-b-1  | Declared queue and binding: resort.9
+ingest-b-1  | Declared queue and binding: resort.10
+ingest-b-1  | RabbitMQ topology initialized successfully.
+ingest-b-1  | 02-Dec-2026 00:28:30.990 INFO [http-nio-8080-exec-1] SkierServlet.init RabbitMQ Host: rabbit
+ingest-b-1  | 02-Dec-2026 00:28:30.991 INFO [http-nio-8080-exec-1] SkierServlet.init RabbitMQ Port: 5672
+ingest-b-1  | 02-Dec-2026 00:28:30.991 INFO [http-nio-8080-exec-1] SkierServlet.init RabbitMQ User: skitrak
+ingest-b-1  | 02-Dec-2026 00:28:30.991 INFO [http-nio-8080-exec-1] SkierServlet.init RabbitMQ Password configured: true
+ingest-b-1  | Created ChannelPool generation 1
+ingest-b-1  | 02-Dec-2026 00:28:30.997 INFO [http-nio-8080-exec-1] SkierServlet.init RabbitMQ publisher initialized.
+ingest-b-1  | Leaderboard backplane ready: amq.gen-hkbPDtyESZOhIIE-3hPGgg

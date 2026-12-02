@@ -1,0 +1,181 @@
+PostgreSQL and plan configuration
+PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1), work_mem=4MB, shared_buffers=128MB, max_parallel_workers_per_gather=2, block_size=8192
+Raw swipes: 500000, daily totals: 428219, distinct skiers: 99312, resorts: 10, day IDs: 5
+Busy day: 400000 swipes, resort 1 leaderboard partition: 33001 skiers
+=== Skier stats, skier 42 ===
+Nested Loop  (cost=28.60..79.44 rows=1 width=25) (actual time=0.042..0.076 rows=7 loops=1)
+  Buffers: shared hit=33 read=7 written=7
+  ->  Unique  (cost=28.17..28.57 rows=6 width=17) (actual time=0.030..0.032 rows=7 loops=1)
+        Buffers: shared hit=10 read=2 written=2
+        ->  Incremental Sort  (cost=28.17..28.54 rows=6 width=17) (actual time=0.030..0.031 rows=9 loops=1)
+              Sort Key: swipe.resort_id COLLATE "C", swipe.day_id COLLATE "C", (count(*)) DESC, swipe.lift_id
+              Presorted Key: swipe.resort_id, swipe.day_id
+              Full-sort Groups: 1  Sort Method: quicksort  Average Memory: 25kB  Peak Memory: 25kB
+              Buffers: shared hit=10 read=2 written=2
+              ->  GroupAggregate  (cost=28.13..28.27 rows=6 width=17) (actual time=0.024..0.026 rows=9 loops=1)
+                    Group Key: swipe.resort_id, swipe.day_id, swipe.lift_id
+                    Buffers: shared hit=10 read=2 written=2
+                    ->  Sort  (cost=28.13..28.15 rows=6 width=9) (actual time=0.023..0.023 rows=9 loops=1)
+                          Sort Key: swipe.resort_id COLLATE "C", swipe.day_id COLLATE "C", swipe.lift_id
+                          Sort Method: quicksort  Memory: 25kB
+                          Buffers: shared hit=10 read=2 written=2
+                          ->  Bitmap Heap Scan on swipe_events swipe  (cost=4.47..28.06 rows=6 width=9) (actual time=0.016..0.019 rows=9 loops=1)
+                                Recheck Cond: (skier_id = '42'::text)
+                                Heap Blocks: exact=9
+                                Buffers: shared hit=10 read=2 written=2
+                                ->  Bitmap Index Scan on swipe_events_skier_resort_idx  (cost=0.00..4.47 rows=6 width=0) (actual time=0.014..0.014 rows=9 loops=1)
+                                      Index Cond: (skier_id = '42'::text)
+                                      Buffers: shared hit=1 read=2 written=2
+  ->  Memoize  (cost=0.43..8.45 rows=1 width=21) (actual time=0.006..0.006 rows=1 loops=7)
+        Cache Key: swipe.resort_id, swipe.day_id
+        Cache Mode: logical
+        Hits: 0  Misses: 7  Evictions: 0  Overflows: 0  Memory Usage: 1kB
+        Buffers: shared hit=23 read=5 written=5
+        ->  Index Scan using skier_daily_totals_pkey on skier_daily_totals totals  (cost=0.42..8.44 rows=1 width=21) (actual time=0.004..0.004 rows=1 loops=7)
+              Index Cond: ((resort_id = swipe.resort_id) AND (day_id = swipe.day_id) AND (skier_id = '42'::text))
+              Buffers: shared hit=23 read=5 written=5
+Planning:
+  Buffers: shared hit=91 read=12 dirtied=1 written=12
+Planning Time: 0.224 ms
+Execution Time: 0.086 ms
+=== Resort leaderboard, resort 1 and day 17, top 100 ===
+Limit  (cost=0.42..42.12 rows=100 width=13) (actual time=0.022..0.058 rows=100 loops=1)
+  Buffers: shared hit=100 read=3 written=3
+  ->  Index Only Scan using skier_daily_totals_rank_idx on skier_daily_totals totals  (cost=0.42..14078.80 rows=33761 width=13) (actual time=0.021..0.053 rows=100 loops=1)
+        Index Cond: ((resort_id = '1'::text) AND (day_id = '17'::text))
+        Heap Fetches: 100
+        Buffers: shared hit=100 read=3 written=3
+Planning Time: 0.023 ms
+Execution Time: 0.062 ms
+=== Visited resorts, skier 42 ===
+Sort  (cost=28.29..28.30 rows=5 width=10) (actual time=0.013..0.013 rows=7 loops=1)
+  Sort Key: (max(swipe.event_time)) DESC, swipe.resort_id COLLATE "C"
+  Sort Method: quicksort  Memory: 25kB
+  Buffers: shared hit=12
+  ->  GroupAggregate  (cost=28.13..28.23 rows=5 width=10) (actual time=0.010..0.011 rows=7 loops=1)
+        Group Key: swipe.resort_id
+        Buffers: shared hit=12
+        ->  Sort  (cost=28.13..28.15 rows=6 width=10) (actual time=0.009..0.009 rows=9 loops=1)
+              Sort Key: swipe.resort_id COLLATE "C"
+              Sort Method: quicksort  Memory: 25kB
+              Buffers: shared hit=12
+              ->  Bitmap Heap Scan on swipe_events swipe  (cost=4.47..28.06 rows=6 width=10) (actual time=0.004..0.007 rows=9 loops=1)
+                    Recheck Cond: (skier_id = '42'::text)
+                    Heap Blocks: exact=9
+                    Buffers: shared hit=12
+                    ->  Bitmap Index Scan on swipe_events_skier_resort_idx  (cost=0.00..4.47 rows=6 width=0) (actual time=0.002..0.002 rows=9 loops=1)
+                          Index Cond: (skier_id = '42'::text)
+                          Buffers: shared hit=3
+Planning:
+  Buffers: shared hit=38 read=11 written=11
+Planning Time: 0.101 ms
+Execution Time: 0.018 ms
+=== Active skier count, five-minute window, function call ===
+Result  (cost=0.00..0.26 rows=1 width=8) (actual time=4.801..4.802 rows=1 loops=1)
+  Buffers: shared hit=6096 read=97 written=97
+Planning:
+  Buffers: shared hit=15 read=3 written=3
+Planning Time: 0.033 ms
+Execution Time: 4.803 ms
+=== Active skier count, five-minute window, underlying SELECT ===
+Aggregate  (cost=10219.42..10219.43 rows=1 width=8) (actual time=4.835..4.835 rows=1 loops=1)
+  Buffers: shared hit=6190
+  ->  Sort  (cost=10136.04..10177.73 rows=16677 width=5) (actual time=3.986..4.306 rows=16549 loops=1)
+        Sort Key: skier_id COLLATE "C"
+        Sort Method: quicksort  Memory: 898kB
+        Buffers: shared hit=6190
+        ->  Bitmap Heap Scan on swipe_events  (cost=519.36..8966.52 rows=16677 width=5) (actual time=0.827..2.758 rows=16549 loops=1)
+              Recheck Cond: ((event_time >= '2099-01-17 09:00:00+00'::timestamp with time zone) AND (event_time < '2099-01-17 09:05:00+00'::timestamp with time zone))
+              Heap Blocks: exact=6093
+              Buffers: shared hit=6190
+              ->  Bitmap Index Scan on swipe_events_time_skier_idx  (cost=0.00..515.19 rows=16677 width=0) (actual time=0.483..0.483 rows=16557 loops=1)
+                    Index Cond: ((event_time >= '2099-01-17 09:00:00+00'::timestamp with time zone) AND (event_time < '2099-01-17 09:05:00+00'::timestamp with time zone))
+                    Buffers: shared hit=97
+Planning:
+  Buffers: shared hit=4
+Planning Time: 0.029 ms
+Execution Time: 4.839 ms
+=== Active skier count, full busy day, underlying SELECT ===
+Aggregate  (cost=53110.30..53110.31 rows=1 width=8) (actual time=103.453..103.454 rows=1 loops=1)
+  Buffers: shared hit=402395 read=113 written=113
+  ->  Index Only Scan using swipe_events_skier_resort_idx on swipe_events  (cost=0.42..52108.13 rows=400865 width=5) (actual time=0.018..91.730 rows=400000 loops=1)
+        Index Cond: ((event_time >= '2099-01-17 00:00:00+00'::timestamp with time zone) AND (event_time < '2099-01-18 00:00:00+00'::timestamp with time zone))
+        Heap Fetches: 400000
+        Buffers: shared hit=402395 read=113 written=113
+Planning:
+  Buffers: shared hit=4
+Planning Time: 0.021 ms
+Execution Time: 103.460 ms
+=== Swipe rate per minute, five-minute window ===
+Sort  (cost=9900.73..9926.30 rows=10229 width=16) (actual time=4.094..4.095 rows=5 loops=1)
+  Sort Key: (date_bin('00:01:00'::interval, swipe.event_time, '1970-01-01 00:00:00+00'::timestamp with time zone))
+  Sort Method: quicksort  Memory: 25kB
+  Buffers: shared hit=6190
+  ->  HashAggregate  (cost=9091.59..9219.46 rows=10229 width=16) (actual time=4.071..4.092 rows=5 loops=1)
+        Group Key: date_bin('00:01:00'::interval, swipe.event_time, '1970-01-01 00:00:00+00'::timestamp with time zone)
+        Batches: 1  Memory Usage: 409kB
+        Buffers: shared hit=6190
+        ->  Bitmap Heap Scan on swipe_events swipe  (cost=519.36..9008.21 rows=16677 width=8) (actual time=0.830..3.354 rows=16549 loops=1)
+              Recheck Cond: ((event_time >= '2099-01-17 09:00:00+00'::timestamp with time zone) AND (event_time < '2099-01-17 09:05:00+00'::timestamp with time zone))
+              Heap Blocks: exact=6093
+              Buffers: shared hit=6190
+              ->  Bitmap Index Scan on swipe_events_time_skier_idx  (cost=0.00..515.19 rows=16677 width=0) (actual time=0.509..0.509 rows=16557 loops=1)
+                    Index Cond: ((event_time >= '2099-01-17 09:00:00+00'::timestamp with time zone) AND (event_time < '2099-01-17 09:05:00+00'::timestamp with time zone))
+                    Buffers: shared hit=97
+Planning:
+  Buffers: shared hit=7 read=3
+Planning Time: 0.081 ms
+Execution Time: 4.107 ms
+=== Top skiers, full busy day, top 100 ===
+Limit  (cost=21768.04..21768.29 rows=100 width=13) (actual time=69.151..69.157 rows=100 loops=1)
+  Buffers: shared hit=8197, temp read=272 written=624
+  ->  Sort  (cost=21768.04..21978.89 rows=84338 width=13) (actual time=69.150..69.153 rows=100 loops=1)
+        Sort Key: (sum(swipe.vertical)) DESC, swipe.skier_id COLLATE "C"
+        Sort Method: top-N heapsort  Memory: 31kB
+        Buffers: shared hit=8197, temp read=272 written=624
+        ->  HashAggregate  (cost=17701.32..18544.70 rows=84338 width=13) (actual time=57.196..65.369 rows=98123 loops=1)
+              Group Key: swipe.skier_id
+              Batches: 5  Memory Usage: 8241kB  Disk Usage: 3408kB
+              Buffers: shared hit=8197, temp read=272 written=624
+              ->  Seq Scan on swipe_events swipe  (cost=0.00..15697.00 rows=400865 width=9) (actual time=0.003..22.240 rows=400000 loops=1)
+                    Filter: ((event_time >= '2099-01-17 00:00:00+00'::timestamp with time zone) AND (event_time < '2099-01-18 00:00:00+00'::timestamp with time zone))
+                    Rows Removed by Filter: 100000
+                    Buffers: shared hit=8197
+Planning:
+  Buffers: shared hit=7
+Planning Time: 0.046 ms
+Execution Time: 69.441 ms
+=== Top resorts, full busy day, top 10 ===
+Limit  (cost=17701.59..17701.62 rows=10 width=10) (actual time=45.698..45.699 rows=10 loops=1)
+  Buffers: shared hit=8197
+  ->  Sort  (cost=17701.59..17701.62 rows=10 width=10) (actual time=45.697..45.697 rows=10 loops=1)
+        Sort Key: (count(*)) DESC, swipe.resort_id COLLATE "C"
+        Sort Method: quicksort  Memory: 25kB
+        Buffers: shared hit=8197
+        ->  HashAggregate  (cost=17701.32..17701.42 rows=10 width=10) (actual time=45.693..45.694 rows=10 loops=1)
+              Group Key: swipe.resort_id
+              Batches: 1  Memory Usage: 24kB
+              Buffers: shared hit=8197
+              ->  Seq Scan on swipe_events swipe  (cost=0.00..15697.00 rows=400865 width=2) (actual time=0.003..23.633 rows=400000 loops=1)
+                    Filter: ((event_time >= '2099-01-17 00:00:00+00'::timestamp with time zone) AND (event_time < '2099-01-18 00:00:00+00'::timestamp with time zone))
+                    Rows Removed by Filter: 100000
+                    Buffers: shared hit=8197
+Planning:
+  Buffers: shared hit=4
+Planning Time: 0.073 ms
+Execution Time: 45.706 ms
+=== Skier participation, all five days ===
+GroupAggregate  (cost=74072.92..81072.92 rows=50000 width=22) (actual time=265.810..334.286 rows=50 loops=1)
+  Group Key: (((swipe.event_time AT TIME ZONE 'UTC'::text))::date), swipe.resort_id
+  Buffers: shared hit=8200, temp read=1350 written=1356
+  ->  Sort  (cost=74072.92..75322.92 rows=500000 width=11) (actual time=259.237..308.809 rows=500000 loops=1)
+        Sort Key: (((swipe.event_time AT TIME ZONE 'UTC'::text))::date), swipe.resort_id COLLATE "C", swipe.skier_id COLLATE "C"
+        Sort Method: external merge  Disk: 10800kB
+        Buffers: shared hit=8200, temp read=1350 written=1356
+        ->  Seq Scan on swipe_events swipe  (cost=0.00..18197.00 rows=500000 width=11) (actual time=0.004..46.133 rows=500000 loops=1)
+              Filter: ((event_time >= '2099-01-17 00:00:00+00'::timestamp with time zone) AND (event_time < '2099-01-22 00:00:00+00'::timestamp with time zone))
+              Buffers: shared hit=8197
+Planning:
+  Buffers: shared hit=102 read=8
+Planning Time: 0.133 ms
+Execution Time: 334.585 ms

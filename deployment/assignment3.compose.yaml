@@ -1,0 +1,95 @@
+x-ingest: &ingest
+  image: tomcat:9.0-jdk17-temurin
+  ports: ["127.0.0.1::8080"]
+  volumes:
+    - ../server-v2/target/ski-servlet-1.0-SNAPSHOT.war:/usr/local/tomcat/webapps/server-v2.war:ro
+  environment: &ingest-environment
+    RABBITMQ_HOST: rabbit
+    RABBITMQ_PORT: 5672
+    RABBITMQ_USERNAME: skitrak
+    RABBITMQ_PASSWORD: ${A3_RABBIT_PASSWORD:?Set A3_RABBIT_PASSWORD}
+    RABBITMQ_VHOST: ${A3_RABBIT_VHOST:-/}
+    RABBITMQ_CHANNEL_POOL_SIZE: ${A3_INGEST_CHANNEL_POOL:-24}
+    SKITRAK_DECLARE_SWIPE_TOPOLOGY: "true"
+    SKITRAK_SWIPE_QUEUE_TTL_MS: 0
+    SKITRAK_LEADERBOARD_GENERATION_PROBES: "true"
+    SKITRAK_GENERATION_PROBE_INTERVAL_MS: ${A3_GENERATION_PROBE_MS:-5000}
+    SKITRAK_JDBC_URL: jdbc:postgresql://postgres:5432/skitrak
+    SKITRAK_DB_USER: skitrak
+    SKITRAK_DB_PASSWORD: ${A3_POSTGRES_PASSWORD:?Set A3_POSTGRES_PASSWORD}
+    SKITRAK_READ_CONNECTIONS: ${A3_READ_CONNECTIONS:-4}
+
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: skitrak
+      POSTGRES_USER: skitrak
+      POSTGRES_PASSWORD: ${A3_POSTGRES_PASSWORD:?Set A3_POSTGRES_PASSWORD}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ../database/setup.sql:/docker-entrypoint-initdb.d/01-setup.sql:ro
+      - ../database/sql:/docker-entrypoint-initdb.d/sql:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "skitrak", "-d", "skitrak"]
+      interval: 2s
+      timeout: 5s
+      retries: 30
+
+  rabbit:
+    image: rabbitmq:4-management
+    environment:
+      RABBITMQ_DEFAULT_USER: skitrak
+      RABBITMQ_DEFAULT_PASS: ${A3_RABBIT_PASSWORD:?Set A3_RABBIT_PASSWORD}
+      RABBITMQ_DEFAULT_VHOST: ${A3_RABBIT_VHOST:-/}
+    ports: ["127.0.0.1::15672"]
+    volumes:
+      - rabbit_data:/var/lib/rabbitmq
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "check_running"]
+      interval: 2s
+      timeout: 7s
+      retries: 40
+
+  ingest-a:
+    <<: *ingest
+    environment:
+      <<: *ingest-environment
+      SERVER_ID: ingest-a
+
+  ingest-b:
+    <<: *ingest
+    environment:
+      <<: *ingest-environment
+      SERVER_ID: ingest-b
+
+  consumer:
+    image: tomcat:9.0-jdk17-temurin
+    entrypoint: ["java", "-jar", "/app/consumer.jar"]
+    stop_grace_period: 40s
+    volumes:
+      - ../consumer-v3/target/consumer-v3-1.0-SNAPSHOT-all.jar:/app/consumer.jar:ro
+    environment:
+      RABBITMQ_HOST: rabbit
+      RABBITMQ_PORT: 5672
+      RABBITMQ_USERNAME: skitrak
+      RABBITMQ_PASSWORD: ${A3_RABBIT_PASSWORD:?Set A3_RABBIT_PASSWORD}
+      RABBITMQ_VHOST: ${A3_RABBIT_VHOST:-/}
+      SKITRAK_JDBC_URL: jdbc:postgresql://postgres:5432/skitrak
+      SKITRAK_DB_USER: skitrak
+      SKITRAK_DB_PASSWORD: ${A3_POSTGRES_PASSWORD:?Set A3_POSTGRES_PASSWORD}
+      SKITRAK_BATCH_SIZE: ${A3_BATCH_SIZE:-500}
+      SKITRAK_FLUSH_MS: ${A3_FLUSH_MS:-100}
+      SKITRAK_BATCH_MODE: ${A3_BATCH_MODE:-MIXED}
+      SKITRAK_GLOBAL_CAPACITY: ${A3_GLOBAL_CAPACITY:-12000}
+      SKITRAK_RESORT_CAPACITY: ${A3_RESORT_CAPACITY:-1200}
+      SKITRAK_PREFETCH: ${A3_PREFETCH:-1200}
+      SKITRAK_INTAKE_THREADS: ${A3_INTAKE_THREADS:-4}
+      SKITRAK_AGGREGATION_THREADS: ${A3_AGGREGATION_THREADS:-4}
+      SKITRAK_WRITERS: ${A3_WRITERS:-4}
+      SKITRAK_WRITE_CONNECTIONS: ${A3_WRITE_CONNECTIONS:-6}
+      SKITRAK_REPORT_MS: ${A3_REPORT_MS:-2000}
+
+volumes:
+  postgres_data:
+  rabbit_data:

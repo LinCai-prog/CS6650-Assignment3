@@ -1,0 +1,37 @@
+{"utc" : "2026-12-01T20:24:05.163Z", "statementCalls" : null, "connections" : 0, "activeConnections" : 0, "lockWaiters" : 0, "maxWaitingQueryAgeMs" : 0, "commitCount" : 4, "rollbackCount" : 0, "blocksHit" : 6393, "blocksRead" : 84, "deadlocks" : 0, "databaseReadMs" : 0.391, "databaseWriteMs" : 0.072, "instanceReadBytes" : 13967360, "instanceWriteBytes" : 16138240, "instanceReadMs" : 3.919, "instanceWriteMs" : 3.3240000000000003, "statsReset" : null}
+CREATE ROLE
+CREATE ROLE
+CREATE EXTENSION
+BEGIN
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+COMMIT
+SET
+ generation 
+------------
+          0
+(1 row)
+
+UPDATE 1
+            record_swipes             
+--------------------------------------
+ 10000000-0000-4000-8000-000000000001
+(1 row)
+
+SET
+ resort_id | day_id | total_runs | total_vertical | favorite_lift 
+-----------+--------+------------+----------------+---------------
+ 1         | 17     |          1 |            167 |             1
+(1 row)
+
+ reader_can_insert 
+-------------------
+ f
+(1 row)
+
+{"utc" : "2026-12-01T20:24:05.452Z", "statementCalls" : 42, "connections" : 0, "activeConnections" : 0, "lockWaiters" : 0, "maxWaitingQueryAgeMs" : 0, "commitCount" : 19, "rollbackCount" : 0, "blocksHit" : 11893, "blocksRead" : 350, "deadlocks" : 0, "databaseReadMs" : 1.517, "databaseWriteMs" : 0.205, "instanceReadBytes" : 16236544, "instanceWriteBytes" : 16138240, "instanceReadMs" : 5.175000000000001, "instanceWriteMs" : 3.3240000000000003, "statsReset" : null}

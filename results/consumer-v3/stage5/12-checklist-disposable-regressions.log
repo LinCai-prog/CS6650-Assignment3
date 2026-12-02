@@ -1,0 +1,830 @@
+openjdk version "11.0.32.1" 2026-08-18 LTS
+OpenJDK Runtime Environment Corretto-11.0.32.12.1 (build 11.0.32.1+12-LTS)
+OpenJDK 64-Bit Server VM Corretto-11.0.32.12.1 (build 11.0.32.1+12-LTS, mixed mode)
+Started disposable broker container skitrak-v3-stage4-66e5358aeb9a (34330d224f13ec4db52cf6c7c2ab79b45a783eddf2455fc9bcb2564f2eb98fea).
+4.4.0
+Started disposable PostgreSQL container skitrak-v3-stage1-c45ab0b63ed3 (51bc91e84706eb4c663096c81f2ea75aa7243ca3e9e291a4c4adec30ba66f0d0).
+                                                          version                                                           
+----------------------------------------------------------------------------------------------------------------------------
+ PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+(1 row)
+
+BEGIN
+CREATE SCHEMA
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE TABLE
+INSERT 0 1
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+COMMIT
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] leaderboard-common                                                 [jar]
+[INFO] consumer-v3                                                        [jar]
+[INFO] 
+[INFO] -------------------< cs6650.lab2:leaderboard-common >-------------------
+[INFO] Building leaderboard-common 1.0-SNAPSHOT                           [1/2]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ leaderboard-common ---
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ leaderboard-common ---
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:consumer-v3 >-----------------------
+[INFO] Building consumer-v3 1.0-SNAPSHOT                                  [2/2]
+[INFO]   from /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ consumer-v3 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running skitrak.consumer.v3.rabbitmq.RabbitSwipeSettlementPostgresTest
+PASS: real broker tag 2 committed first, and no ACK crossed tag 1. Both were settled by one cumulative frame.
+Dec 01, 2026 10:37:22 AM skitrak.consumer.v3.rabbitmq.RabbitSwipeIntake$Lane run
+WARNING: Swipe channel stopped for resort 1: IOException
+PASS: uncertain ACK closed its channel. RabbitMQ redelivered the committed event on a fresh generation, and replay added no write or version.
+PASS: a lost channel redelivered an in-flight event to the same claim. Only the new generation ACKed it after commit.
+PASS: ACK metrics distinguished the commit gap from blocked I/O, tracked local prefetch, and counted six deliveries over five ACK frames.
+PASS: an ACK blocked in the transport while another claim committed, reached ACK_READY and released its permit. Only one ACK was in flight.
+PASS: four unsettled deliveries filled actual broker prefetch. Closing the ACK gap freed credit and RabbitMQ delivered the waiting fifth swipe.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.982 s -- in skitrak.consumer.v3.rabbitmq.RabbitSwipeSettlementPostgresTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ consumer-v3 ---
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for leaderboard-common 1.0-SNAPSHOT:
+[INFO] 
+[INFO] leaderboard-common ................................. SUCCESS [  0.310 s]
+[INFO] consumer-v3 ........................................ SUCCESS [  1.258 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.599 s
+[INFO] Finished at: 2026-12-01T10:37:23-08:00
+[INFO] ------------------------------------------------------------------------
+Removed disposable PostgreSQL container skitrak-v3-stage1-c45ab0b63ed3 and its volume.
+Removed disposable RabbitMQ broker skitrak-v3-stage4-66e5358aeb9a and its volume.
+Started disposable broker container skitrak-v3-stage4-9fd8635da622 (0155b57f375cae9ab015c283fe1405fa7ab78640d2991e30fb01e3469f6c3c7a).
+4.4.0
+Started disposable PostgreSQL container skitrak-v3-stage1-cbc65ab093e3 (44553b484fbc15185e24e9c1f6aecf471f56e752c95b5c8c9ed2d579c42f9928).
+                                                          version                                                           
+----------------------------------------------------------------------------------------------------------------------------
+ PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+(1 row)
+
+BEGIN
+CREATE SCHEMA
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE TABLE
+INSERT 0 1
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+COMMIT
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] leaderboard-common                                                 [jar]
+[INFO] consumer-v3                                                        [jar]
+[INFO] 
+[INFO] -------------------< cs6650.lab2:leaderboard-common >-------------------
+[INFO] Building leaderboard-common 1.0-SNAPSHOT                           [1/2]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ leaderboard-common ---
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ leaderboard-common ---
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:consumer-v3 >-----------------------
+[INFO] Building consumer-v3 1.0-SNAPSHOT                                  [2/2]
+[INFO]   from /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ consumer-v3 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running skitrak.consumer.v3.leaderboard.LeaderboardCorrectionPostgresTest
+PASS: no real RabbitMQ ACK or correction followed an uncertain commit. The zero-insert replay ACKed only after resort completion, without applying another contribution.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.444 s -- in skitrak.consumer.v3.leaderboard.LeaderboardCorrectionPostgresTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ consumer-v3 ---
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for leaderboard-common 1.0-SNAPSHOT:
+[INFO] 
+[INFO] leaderboard-common ................................. SUCCESS [  0.253 s]
+[INFO] consumer-v3 ........................................ SUCCESS [  0.697 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.980 s
+[INFO] Finished at: 2026-12-01T10:37:28-08:00
+[INFO] ------------------------------------------------------------------------
+Removed disposable PostgreSQL container skitrak-v3-stage1-cbc65ab093e3 and its volume.
+Removed disposable RabbitMQ broker skitrak-v3-stage4-9fd8635da622 and its volume.
+Started disposable broker container skitrak-v3-stage4-6bad76a694c5 (2d23b7a85fbb6a1fcba4d992f8e0f91f192042e6fcfbb255acec60a07964f5e8).
+4.4.0
+Started disposable PostgreSQL container skitrak-v3-stage1-918ba94e81b4 (6536c15f7140a0999f1258acc5ccf3383287f18c68b452ed4958af1fe4b07d3d).
+                                                          version                                                           
+----------------------------------------------------------------------------------------------------------------------------
+ PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+(1 row)
+
+BEGIN
+CREATE SCHEMA
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE TABLE
+INSERT 0 1
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+COMMIT
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] leaderboard-common                                                 [jar]
+[INFO] consumer-v3                                                        [jar]
+[INFO] 
+[INFO] -------------------< cs6650.lab2:leaderboard-common >-------------------
+[INFO] Building leaderboard-common 1.0-SNAPSHOT                           [1/2]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ leaderboard-common ---
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ leaderboard-common ---
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:consumer-v3 >-----------------------
+[INFO] Building consumer-v3 1.0-SNAPSHOT                                  [2/2]
+[INFO]   from /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ consumer-v3 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running skitrak.consumer.v3.rabbitmq.RabbitSwipeRestartPostgresTest
+CHILD_COMMITTED_BEFORE_ACK tag=1
+PASS: after the child JVM was killed, the broker requeued its committed but unacknowledged delivery.
+PASS: the restarted owner ACKed RabbitMQ's redelivery at reused tag 1 with no database write or leaderboard change.
+PASS: a real PostgreSQL fence closed admission and cancelled RabbitMQ intake. The next swipe remained queued.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.557 s -- in skitrak.consumer.v3.rabbitmq.RabbitSwipeRestartPostgresTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ consumer-v3 ---
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for leaderboard-common 1.0-SNAPSHOT:
+[INFO] 
+[INFO] leaderboard-common ................................. SUCCESS [  0.249 s]
+[INFO] consumer-v3 ........................................ SUCCESS [  0.815 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.092 s
+[INFO] Finished at: 2026-12-01T10:37:34-08:00
+[INFO] ------------------------------------------------------------------------
+Removed disposable PostgreSQL container skitrak-v3-stage1-918ba94e81b4 and its volume.
+Removed disposable RabbitMQ broker skitrak-v3-stage4-6bad76a694c5 and its volume.
+Started disposable PostgreSQL container skitrak-v3-stage1-407ded405e92 (5cd27085596cc18d6c1cc71945c37cea32c03321d0e46e1d0aa99fd6d648a55b).
+                                                          version                                                           
+----------------------------------------------------------------------------------------------------------------------------
+ PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+(1 row)
+
+BEGIN
+CREATE SCHEMA
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE TABLE
+INSERT 0 1
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+COMMIT
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] leaderboard-common                                                 [jar]
+[INFO] consumer-v3                                                        [jar]
+[INFO] 
+[INFO] -------------------< cs6650.lab2:leaderboard-common >-------------------
+[INFO] Building leaderboard-common 1.0-SNAPSHOT                           [1/2]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ leaderboard-common ---
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ leaderboard-common ---
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:consumer-v3 >-----------------------
+[INFO] Building consumer-v3 1.0-SNAPSHOT                                  [2/2]
+[INFO]   from /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ consumer-v3 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running skitrak.consumer.v3.LeaderboardVersionTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in skitrak.consumer.v3.LeaderboardVersionTest
+[INFO] Running skitrak.consumer.v3.storage.PostgresConsumerStoreTest
+PASS: two JDBC writers held the fence concurrently; takeover waited and hydrated both commits.
+PASS: stale writer was rejected before record_swipes and latched inactive.
+PASS: Stage 2 intake and writer gates closed on the same PostgreSQL owner latch.
+PASS: committed replay changed nothing, case variants retained exact identity, invalid write rolled back.
+PASS: read-only REPEATABLE READ hydration excluded a commit made between the two reads.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.254 s -- in skitrak.consumer.v3.storage.PostgresConsumerStoreTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ consumer-v3 ---
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for leaderboard-common 1.0-SNAPSHOT:
+[INFO] 
+[INFO] leaderboard-common ................................. SUCCESS [  0.278 s]
+[INFO] consumer-v3 ........................................ SUCCESS [  0.515 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.821 s
+[INFO] Finished at: 2026-12-01T10:37:36-08:00
+[INFO] ------------------------------------------------------------------------
+Removed disposable PostgreSQL container skitrak-v3-stage1-407ded405e92 and its volume.
+Started disposable PostgreSQL container skitrak-v3-stage1-edd744a939ee (b2e9a12e072cc7ac047ef52e5170ca3f93c1fc48da180002c4a66299c27adcf6).
+                                                          version                                                           
+----------------------------------------------------------------------------------------------------------------------------
+ PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+(1 row)
+
+BEGIN
+CREATE SCHEMA
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE TABLE
+INSERT 0 1
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+COMMIT
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] leaderboard-common                                                 [jar]
+[INFO] consumer-v3                                                        [jar]
+[INFO] 
+[INFO] -------------------< cs6650.lab2:leaderboard-common >-------------------
+[INFO] Building leaderboard-common 1.0-SNAPSHOT                           [1/2]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ leaderboard-common ---
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ leaderboard-common ---
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:consumer-v3 >-----------------------
+[INFO] Building consumer-v3 1.0-SNAPSHOT                                  [2/2]
+[INFO]   from /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ consumer-v3 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running skitrak.consumer.v3.pipeline.SwipeBatchSchedulerPostgresTest
+[main] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+[main] INFO com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@5c7933ad
+[main] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+PASS: two scheduled transactions used distinct pooled PostgreSQL connections while another reserved write was enqueued.
+PASS: pre-commit failure retained claims; lost commit reply remained unresolved; zero-insert replay confirmed six runs and 1200 vertical without reapplying.
+PASS: a stale writer posted ownership loss, retained both claims, and inserted no rows. JDBC checkout and transaction samples were distinct.
+[main] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+[main] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.260 s -- in skitrak.consumer.v3.pipeline.SwipeBatchSchedulerPostgresTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ consumer-v3 ---
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for leaderboard-common 1.0-SNAPSHOT:
+[INFO] 
+[INFO] leaderboard-common ................................. SUCCESS [  0.245 s]
+[INFO] consumer-v3 ........................................ SUCCESS [  0.500 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.773 s
+[INFO] Finished at: 2026-12-01T10:37:39-08:00
+[INFO] ------------------------------------------------------------------------
+Removed disposable PostgreSQL container skitrak-v3-stage1-edd744a939ee and its volume.
+Started disposable PostgreSQL container skitrak-v3-stage1-e3031fca03c4 (441d7dce0742602a74703e60b193128dc1323bd9eece5f1320081b7641548fe7).
+                                                          version                                                           
+----------------------------------------------------------------------------------------------------------------------------
+ PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+(1 row)
+
+BEGIN
+CREATE SCHEMA
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE TABLE
+INSERT 0 1
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+COMMIT
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] leaderboard-common                                                 [jar]
+[INFO] consumer-v3                                                        [jar]
+[INFO] 
+[INFO] -------------------< cs6650.lab2:leaderboard-common >-------------------
+[INFO] Building leaderboard-common 1.0-SNAPSHOT                           [1/2]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ leaderboard-common ---
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ leaderboard-common ---
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:consumer-v3 >-----------------------
+[INFO] Building consumer-v3 1.0-SNAPSHOT                                  [2/2]
+[INFO]   from /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ consumer-v3 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running skitrak.consumer.v3.leaderboard.LiveLeaderboardPostgresTest
+Dec 01, 2026 10:37:42 AM skitrak.consumer.v3.leaderboard.OrderedPublication publishHead
+WARNING: Leaderboard publication failed: IOException
+PASS: a real transaction waited at the commit gate while live versions advanced and publication progressed. Database completion then finished while the publisher was blocked.
+PASS: the waiting duplicate and conflicting payload added no vertical or version. Commit preserved the live frame and the next owner recovered 600 feet.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.277 s -- in skitrak.consumer.v3.leaderboard.LiveLeaderboardPostgresTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ consumer-v3 ---
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for leaderboard-common 1.0-SNAPSHOT:
+[INFO] 
+[INFO] leaderboard-common ................................. SUCCESS [  0.250 s]
+[INFO] consumer-v3 ........................................ SUCCESS [  0.535 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.814 s
+[INFO] Finished at: 2026-12-01T10:37:42-08:00
+[INFO] ------------------------------------------------------------------------
+Removed disposable PostgreSQL container skitrak-v3-stage1-e3031fca03c4 and its volume.
+Started disposable PostgreSQL container skitrak-v3-stage1-7221a7176a25 (5c63a77eb4af570ffa51fd761fff5cb3c5a98053883ce42fbe08b686ce5ee199).
+                                                          version                                                           
+----------------------------------------------------------------------------------------------------------------------------
+ PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+(1 row)
+
+BEGIN
+CREATE SCHEMA
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE TABLE
+INSERT 0 1
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+COMMIT
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] leaderboard-common                                                 [jar]
+[INFO] consumer-v3                                                        [jar]
+[INFO] 
+[INFO] -------------------< cs6650.lab2:leaderboard-common >-------------------
+[INFO] Building leaderboard-common 1.0-SNAPSHOT                           [1/2]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ leaderboard-common ---
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ leaderboard-common ---
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:consumer-v3 >-----------------------
+[INFO] Building consumer-v3 1.0-SNAPSHOT                                  [2/2]
+[INFO]   from /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ consumer-v3 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running skitrak.consumer.v3.leaderboard.LeaderboardCorrectionPostgresTest
+PASS: an uncertain real commit survived a later definite failure, replay confirmed it, and a different permanent failure emitted one newer correction.
+[WARNING] Tests run: 2, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.193 s -- in skitrak.consumer.v3.leaderboard.LeaderboardCorrectionPostgresTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[WARNING] Tests run: 2, Failures: 0, Errors: 0, Skipped: 1
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ consumer-v3 ---
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for leaderboard-common 1.0-SNAPSHOT:
+[INFO] 
+[INFO] leaderboard-common ................................. SUCCESS [  0.245 s]
+[INFO] consumer-v3 ........................................ SUCCESS [  0.433 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.710 s
+[INFO] Finished at: 2026-12-01T10:37:44-08:00
+[INFO] ------------------------------------------------------------------------
+Removed disposable PostgreSQL container skitrak-v3-stage1-7221a7176a25 and its volume.
+Started disposable broker container skitrak-v3-stage4-0f3eae4a15ca (2ac2419612a4d420b0d5d03e90483b296599a979f522158e783d266e4194f38c).
+4.4.0
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] leaderboard-common                                                 [jar]
+[INFO] ski-servlet                                                        [war]
+[INFO] consumer-v3                                                        [jar]
+[INFO] 
+[INFO] -------------------< cs6650.lab2:leaderboard-common >-------------------
+[INFO] Building leaderboard-common 1.0-SNAPSHOT                           [1/3]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ leaderboard-common ---
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:ski-servlet >-----------------------
+[INFO] Building ski-servlet 1.0-SNAPSHOT                                  [2/3]
+[INFO]   from /Users/lincai/Desktop/CS6650/Assignment3/server-v2/pom.xml
+[INFO] --------------------------------[ war ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ ski-servlet ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ ski-servlet ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ ski-servlet ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/server-v2/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ ski-servlet ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ ski-servlet ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running leaderboard.RabbitGenerationProbeTest
+Leaderboard backplane ready: amq.gen-HJzzUAi1QlST9Id1h1S6gw
+PASS: ingest sent one probe at a time and ignored the expired correlation ID.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.182 s -- in leaderboard.RabbitGenerationProbeTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:consumer-v3 >-----------------------
+[INFO] Building consumer-v3 1.0-SNAPSHOT                                  [3/3]
+[INFO]   from /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ consumer-v3 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running skitrak.consumer.v3.leaderboard.RabbitLeaderboardTransportTest
+PASS: RabbitMQ confirmed ordered notifications, correlated the snapshot and probe RPC replies, and blocked a locally fenced send.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.077 s -- in skitrak.consumer.v3.leaderboard.RabbitLeaderboardTransportTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for leaderboard-common 1.0-SNAPSHOT:
+[INFO] 
+[INFO] leaderboard-common ................................. SUCCESS [  0.211 s]
+[INFO] ski-servlet ........................................ SUCCESS [  2.468 s]
+[INFO] consumer-v3 ........................................ SUCCESS [  0.281 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.991 s
+[INFO] Finished at: 2026-12-01T10:37:50-08:00
+[INFO] ------------------------------------------------------------------------
+Removed disposable RabbitMQ broker skitrak-v3-stage4-0f3eae4a15ca and its volume.

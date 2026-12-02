@@ -1,0 +1,515 @@
+{
+  "postgresWarm": {
+    "skier_stats": {
+      "n": 25,
+      "p50Ms": 0.393,
+      "p95Ms": 0.448,
+      "p99Ms": 0.664,
+      "maxMs": 0.664
+    },
+    "resort_leaderboard_100": {
+      "n": 25,
+      "p50Ms": 0.338,
+      "p95Ms": 0.48,
+      "p99Ms": 0.609,
+      "maxMs": 0.609
+    },
+    "visited_resorts": {
+      "n": 25,
+      "p50Ms": 0.089,
+      "p95Ms": 0.124,
+      "p99Ms": 0.128,
+      "maxMs": 0.128
+    },
+    "active_skiers_60s": {
+      "n": 25,
+      "p50Ms": 10.065,
+      "p95Ms": 10.474,
+      "p99Ms": 11.385,
+      "maxMs": 11.385
+    },
+    "active_skiers_full_window": {
+      "n": 25,
+      "p50Ms": 153.858,
+      "p95Ms": 158.333,
+      "p99Ms": 161.504,
+      "maxMs": 161.504
+    },
+    "swipe_rate": {
+      "n": 25,
+      "p50Ms": 82.983,
+      "p95Ms": 87.354,
+      "p99Ms": 91.595,
+      "maxMs": 91.595
+    },
+    "top_skiers": {
+      "n": 25,
+      "p50Ms": 286.978,
+      "p95Ms": 304.231,
+      "p99Ms": 312.039,
+      "maxMs": 312.039
+    },
+    "top_resorts": {
+      "n": 25,
+      "p50Ms": 68.843,
+      "p95Ms": 70.372,
+      "p99Ms": 71.266,
+      "maxMs": 71.266
+    },
+    "skier_participation": {
+      "n": 25,
+      "p50Ms": 693.943,
+      "p95Ms": 712.331,
+      "p99Ms": 716.676,
+      "maxMs": 716.676
+    }
+  },
+  "httpWarm": {
+    "stats": {
+      "n": 25,
+      "p50Ms": 2.032375,
+      "p95Ms": 5.686833,
+      "p99Ms": 87.293584,
+      "maxMs": 87.293584
+    },
+    "metrics": {
+      "n": 12,
+      "p50Ms": 1331.607958,
+      "p95Ms": 1414.750375,
+      "p99Ms": 1414.750375,
+      "maxMs": 1414.750375
+    }
+  },
+  "window": {
+    "start": "2026-12-02T00:48:40.280000+00:00",
+    "end": "2026-12-02T01:07:07.085748+00:00",
+    "selectiveStart": "2026-12-02T01:05:37.628000+00:00"
+  },
+  "plans": {
+    "skier_stats": {
+      "planningMs": 0.958,
+      "executionMs": 0.39,
+      "nodes": [
+        {
+          "Node Type": "Nested Loop",
+          "Plan Rows": 1,
+          "Actual Rows": 9,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 46,
+          "Shared Read Blocks": 31,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        },
+        {
+          "Node Type": "Unique",
+          "Plan Rows": 11,
+          "Actual Rows": 9,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 38,
+          "Shared Read Blocks": 3,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        },
+        {
+          "Node Type": "Incremental Sort",
+          "Plan Rows": 11,
+          "Actual Rows": 28,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 38,
+          "Shared Read Blocks": 3,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        },
+        {
+          "Node Type": "Aggregate",
+          "Plan Rows": 11,
+          "Actual Rows": 28,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 29,
+          "Shared Read Blocks": 3,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        },
+        {
+          "Node Type": "Sort",
+          "Plan Rows": 11,
+          "Actual Rows": 29,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 29,
+          "Shared Read Blocks": 3,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0,
+          "Sort Method": "quicksort",
+          "Sort Space Type": "Memory"
+        },
+        {
+          "Node Type": "Bitmap Heap Scan",
+          "Relation Name": "swipe_events",
+          "Plan Rows": 11,
+          "Actual Rows": 29,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 29,
+          "Shared Read Blocks": 3,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        },
+        {
+          "Node Type": "Bitmap Index Scan",
+          "Index Name": "swipe_events_skier_resort_idx",
+          "Plan Rows": 11,
+          "Actual Rows": 29,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 0,
+          "Shared Read Blocks": 3,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        },
+        {
+          "Node Type": "Memoize",
+          "Plan Rows": 1,
+          "Actual Rows": 1,
+          "Actual Loops": 9,
+          "Shared Hit Blocks": 8,
+          "Shared Read Blocks": 28,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        },
+        {
+          "Node Type": "Index Scan",
+          "Index Name": "skier_daily_totals_pkey",
+          "Relation Name": "skier_daily_totals",
+          "Plan Rows": 1,
+          "Actual Rows": 1,
+          "Actual Loops": 9,
+          "Shared Hit Blocks": 8,
+          "Shared Read Blocks": 28,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        }
+      ]
+    },
+    "resort_leaderboard_100": {
+      "planningMs": 0.363,
+      "executionMs": 0.477,
+      "nodes": [
+        {
+          "Node Type": "Limit",
+          "Plan Rows": 100,
+          "Actual Rows": 100,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 1,
+          "Shared Read Blocks": 103,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        },
+        {
+          "Node Type": "Index Only Scan",
+          "Index Name": "skier_daily_totals_rank_idx",
+          "Relation Name": "skier_daily_totals",
+          "Plan Rows": 64938,
+          "Actual Rows": 100,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 1,
+          "Shared Read Blocks": 103,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        }
+      ]
+    },
+    "visited_resorts": {
+      "planningMs": 0.447,
+      "executionMs": 0.057,
+      "nodes": [
+        {
+          "Node Type": "Sort",
+          "Plan Rows": 7,
+          "Actual Rows": 9,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 12,
+          "Shared Read Blocks": 0,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0,
+          "Sort Method": "quicksort",
+          "Sort Space Type": "Memory"
+        },
+        {
+          "Node Type": "Aggregate",
+          "Plan Rows": 7,
+          "Actual Rows": 9,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 6,
+          "Shared Read Blocks": 0,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        },
+        {
+          "Node Type": "Index Only Scan",
+          "Index Name": "swipe_events_skier_resort_idx",
+          "Relation Name": "swipe_events",
+          "Plan Rows": 11,
+          "Actual Rows": 29,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 6,
+          "Shared Read Blocks": 0,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        }
+      ]
+    },
+    "active_skiers_60s": {
+      "planningMs": 0.207,
+      "executionMs": 15.922,
+      "nodes": [
+        {
+          "Node Type": "Aggregate",
+          "Plan Rows": 1,
+          "Actual Rows": 1,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 28114,
+          "Shared Read Blocks": 221,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        },
+        {
+          "Node Type": "Sort",
+          "Plan Rows": 36193,
+          "Actual Rows": 59998,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 28114,
+          "Shared Read Blocks": 221,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0,
+          "Sort Method": "quicksort",
+          "Sort Space Type": "Memory"
+        },
+        {
+          "Node Type": "Index Only Scan",
+          "Index Name": "swipe_events_time_skier_idx",
+          "Relation Name": "swipe_events",
+          "Plan Rows": 36193,
+          "Actual Rows": 59998,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 28111,
+          "Shared Read Blocks": 221,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        }
+      ]
+    },
+    "active_skiers_full_window": {
+      "planningMs": 0.199,
+      "executionMs": 105.241,
+      "nodes": [
+        {
+          "Node Type": "Aggregate",
+          "Plan Rows": 1,
+          "Actual Rows": 1,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 83637,
+          "Shared Read Blocks": 4884,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        },
+        {
+          "Node Type": "Index Only Scan",
+          "Index Name": "swipe_events_skier_resort_idx",
+          "Relation Name": "swipe_events",
+          "Plan Rows": 1000085,
+          "Actual Rows": 1000000,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 83637,
+          "Shared Read Blocks": 4884,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        }
+      ],
+      "diagnosticWorkMem32MiB": {
+        "executionMs": 103.764,
+        "tempReadBlocks": 0,
+        "tempWrittenBlocks": 0
+      }
+    },
+    "swipe_rate": {
+      "planningMs": 0.401,
+      "executionMs": 162.892,
+      "nodes": [
+        {
+          "Node Type": "Aggregate",
+          "Plan Rows": 979156,
+          "Actual Rows": 19,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 13973,
+          "Shared Read Blocks": 318,
+          "Temp Read Blocks": 1471,
+          "Temp Written Blocks": 1476
+        },
+        {
+          "Node Type": "Sort",
+          "Plan Rows": 1000085,
+          "Actual Rows": 1000000,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 13973,
+          "Shared Read Blocks": 318,
+          "Temp Read Blocks": 1471,
+          "Temp Written Blocks": 1476,
+          "Sort Method": "external merge",
+          "Sort Space Type": "Disk"
+        },
+        {
+          "Node Type": "Seq Scan",
+          "Relation Name": "swipe_events",
+          "Plan Rows": 1000085,
+          "Actual Rows": 1000000,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 13970,
+          "Shared Read Blocks": 318,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        }
+      ]
+    },
+    "top_skiers": {
+      "planningMs": 0.479,
+      "executionMs": 340.875,
+      "nodes": [
+        {
+          "Node Type": "Limit",
+          "Plan Rows": 10,
+          "Actual Rows": 10,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 999640,
+          "Shared Read Blocks": 5172,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        },
+        {
+          "Node Type": "Sort",
+          "Plan Rows": 91581,
+          "Actual Rows": 10,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 999640,
+          "Shared Read Blocks": 5172,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0,
+          "Sort Method": "top-N heapsort",
+          "Sort Space Type": "Memory"
+        },
+        {
+          "Node Type": "Aggregate",
+          "Plan Rows": 91581,
+          "Actual Rows": 99997,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 999634,
+          "Shared Read Blocks": 5172,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        },
+        {
+          "Node Type": "Index Scan",
+          "Index Name": "swipe_events_skier_resort_idx",
+          "Relation Name": "swipe_events",
+          "Plan Rows": 1000085,
+          "Actual Rows": 1000000,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 999634,
+          "Shared Read Blocks": 5172,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        }
+      ]
+    },
+    "top_resorts": {
+      "planningMs": 0.676,
+      "executionMs": 111.42,
+      "nodes": [
+        {
+          "Node Type": "Limit",
+          "Plan Rows": 10,
+          "Actual Rows": 10,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 14294,
+          "Shared Read Blocks": 0,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        },
+        {
+          "Node Type": "Sort",
+          "Plan Rows": 10,
+          "Actual Rows": 10,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 14294,
+          "Shared Read Blocks": 0,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0,
+          "Sort Method": "quicksort",
+          "Sort Space Type": "Memory"
+        },
+        {
+          "Node Type": "Aggregate",
+          "Plan Rows": 10,
+          "Actual Rows": 10,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 14288,
+          "Shared Read Blocks": 0,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        },
+        {
+          "Node Type": "Seq Scan",
+          "Relation Name": "swipe_events",
+          "Plan Rows": 1000085,
+          "Actual Rows": 1000000,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 14288,
+          "Shared Read Blocks": 0,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        }
+      ]
+    },
+    "skier_participation": {
+      "planningMs": 0.512,
+      "executionMs": 773.324,
+      "nodes": [
+        {
+          "Node Type": "Aggregate",
+          "Plan Rows": 979156,
+          "Actual Rows": 10,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 14294,
+          "Shared Read Blocks": 0,
+          "Temp Read Blocks": 2702,
+          "Temp Written Blocks": 2716
+        },
+        {
+          "Node Type": "Sort",
+          "Plan Rows": 1000085,
+          "Actual Rows": 1000000,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 14294,
+          "Shared Read Blocks": 0,
+          "Temp Read Blocks": 2702,
+          "Temp Written Blocks": 2716,
+          "Sort Method": "external merge",
+          "Sort Space Type": "Disk"
+        },
+        {
+          "Node Type": "Seq Scan",
+          "Relation Name": "swipe_events",
+          "Plan Rows": 1000085,
+          "Actual Rows": 1000000,
+          "Actual Loops": 1,
+          "Shared Hit Blocks": 14288,
+          "Shared Read Blocks": 0,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0
+        }
+      ],
+      "diagnosticWorkMem32MiB": {
+        "executionMs": 738.722,
+        "tempReadBlocks": 2691,
+        "tempWrittenBlocks": 2692
+      }
+    }
+  }
+}

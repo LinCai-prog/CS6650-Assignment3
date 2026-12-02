@@ -1,0 +1,6 @@
+Trying to load the allocator multiple times. This is *not* supported.
+[92135:9470779:1201/174739.049515:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[92135:9470779:1201/174739.049776:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[92135:9470779:1201/174739.049815:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[92135:9470779:1201/174739.049854:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+138694 bytes written to file /Users/lincai/Desktop/CS6650/Assignment3/results/local-benchmarks/20261201-local/stress-b100-f100-004833-c25b/metrics-api-log.png

@@ -1,0 +1,38 @@
+========== CS6650 LOAD TEST ==========
+Mode: full
+Target RPS: 600
+Warmup Target RPS: 300
+Warmup Threads: 32
+Main Threads: 96
+Expected Requests: 100000
+HTTP Endpoint: http://127.0.0.1:52417/server-v2
+WebSocket Endpoint: ws://127.0.0.1:52417/server-v2/leaderboard
+WebSocket Drain Period: 16 seconds
+Waiting for all WebSocket subscriptions...
+Resort 1 WebSocket connected in 71.93 ms
+Resort 2 WebSocket connected in 60.77 ms
+Resort 5 WebSocket connected in 59.46 ms
+Resort 10 WebSocket connected in 57.19 ms
+Resort 3 WebSocket connected in 60.37 ms
+Resort 8 WebSocket connected in 58.12 ms
+Resort 7 WebSocket connected in 59.08 ms
+Resort 9 WebSocket connected in 57.51 ms
+Resort 6 WebSocket connected in 59.19 ms
+Resort 4 WebSocket connected in 59.65 ms
+Resort 6 Day 31 subscribed successfully
+Resort 3 Day 31 subscribed successfully
+Resort 2 Day 31 subscribed successfully
+Resort 8 Day 31 subscribed successfully
+Resort 9 Day 31 subscribed successfully
+Resort 10 Day 31 subscribed successfully
+Resort 4 Day 31 subscribed successfully
+Resort 1 Day 31 subscribed successfully
+Resort 7 Day 31 subscribed successfully
+Resort 5 Day 31 subscribed successfully
+All WebSocket subscriptions confirmed.
+
+========== WARMUP PHASE ==========
+Finished generating 32000 events.
+Generated Events: 32000
+Phase worker timeout: 3600 seconds
+CSV saved: swipe_metrics_full_partial.csv (2308 records)

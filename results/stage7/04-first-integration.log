@@ -1,0 +1,92 @@
+Local integration evidence: /Users/lincai/Desktop/CS6650/Assignment3/results/stage7/runs/20261201T201414Z-64ae64
+ Network a3-it-665c8e5e2d_default Creating 
+ Network a3-it-665c8e5e2d_default Created 
+ Volume a3-it-665c8e5e2d_rabbit_data Creating 
+ Volume a3-it-665c8e5e2d_rabbit_data Created 
+ Volume a3-it-665c8e5e2d_postgres_data Creating 
+ Volume a3-it-665c8e5e2d_postgres_data Created 
+ Container a3-it-665c8e5e2d-rabbit-1 Creating 
+ Container a3-it-665c8e5e2d-postgres-1 Creating 
+ Container a3-it-665c8e5e2d-postgres-1 Created 
+ Container a3-it-665c8e5e2d-rabbit-1 Created 
+ Container a3-it-665c8e5e2d-postgres-1 Starting 
+ Container a3-it-665c8e5e2d-rabbit-1 Starting 
+ Container a3-it-665c8e5e2d-rabbit-1 Started 
+ Container a3-it-665c8e5e2d-postgres-1 Started 
+ Container a3-it-665c8e5e2d-rabbit-1 Waiting 
+ Container a3-it-665c8e5e2d-postgres-1 Waiting 
+ Container a3-it-665c8e5e2d-postgres-1 Healthy 
+ Container a3-it-665c8e5e2d-rabbit-1 Healthy 
+ Container a3-it-665c8e5e2d-ingest-a-1 Creating 
+ Container a3-it-665c8e5e2d-ingest-b-1 Creating 
+ Container a3-it-665c8e5e2d-ingest-b-1 Created 
+ Container a3-it-665c8e5e2d-ingest-a-1 Created 
+ Container a3-it-665c8e5e2d-ingest-b-1 Starting 
+ Container a3-it-665c8e5e2d-ingest-a-1 Starting 
+ Container a3-it-665c8e5e2d-ingest-b-1 Started 
+ Container a3-it-665c8e5e2d-ingest-a-1 Started 
+ Container a3-it-665c8e5e2d-postgres-1 Stopping 
+ Container a3-it-665c8e5e2d-ingest-a-1 Stopping 
+ Container a3-it-665c8e5e2d-ingest-b-1 Stopping 
+ Container a3-it-665c8e5e2d-rabbit-1 Stopping 
+ Container a3-it-665c8e5e2d-ingest-a-1 Stopped 
+ Container a3-it-665c8e5e2d-ingest-a-1 Removing 
+ Container a3-it-665c8e5e2d-ingest-a-1 Removed 
+ Container a3-it-665c8e5e2d-ingest-b-1 Stopped 
+ Container a3-it-665c8e5e2d-ingest-b-1 Removing 
+ Container a3-it-665c8e5e2d-ingest-b-1 Removed 
+ Container a3-it-665c8e5e2d-postgres-1 Stopped 
+ Container a3-it-665c8e5e2d-postgres-1 Removing 
+ Container a3-it-665c8e5e2d-postgres-1 Removed 
+ Container a3-it-665c8e5e2d-rabbit-1 Stopped 
+ Container a3-it-665c8e5e2d-rabbit-1 Removing 
+ Container a3-it-665c8e5e2d-rabbit-1 Removed 
+ Volume a3-it-665c8e5e2d_postgres_data Removing 
+ Volume a3-it-665c8e5e2d_rabbit_data Removing 
+ Network a3-it-665c8e5e2d_default Removing 
+ Volume a3-it-665c8e5e2d_postgres_data Removed 
+ Volume a3-it-665c8e5e2d_rabbit_data Removed 
+ Network a3-it-665c8e5e2d_default Removed 
+Traceback (most recent call last):
+  File "/Users/lincai/Desktop/CS6650/Assignment3/load-tests/integration.py", line 340, in <module>
+    main()
+    ~~~~^^
+  File "/Users/lincai/Desktop/CS6650/Assignment3/load-tests/integration.py", line 316, in main
+    stack.start()
+    ~~~~~~~~~~~^^
+  File "/Users/lincai/Desktop/CS6650/Assignment3/load-tests/integration.py", line 89, in start
+    wait("ingest health", lambda: request(host + "/health")[1]["leaderboardReady"])
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lincai/Desktop/CS6650/Assignment3/load-tests/integration.py", line 40, in wait
+    result = check()
+  File "/Users/lincai/Desktop/CS6650/Assignment3/load-tests/integration.py", line 89, in <lambda>
+    wait("ingest health", lambda: request(host + "/health")[1]["leaderboardReady"])
+                                  ~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/lincai/Desktop/CS6650/Assignment3/load-tests/integration.py", line 54, in request
+    with urlopen(Request(url, data=data, headers=headers or {}), timeout=15) as response:
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 489, in open
+    response = self._open(req, data)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 506, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 1348, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 1323, in do_open
+    r = h.getresponse()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1430, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 300, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+                             " response")
+http.client.RemoteDisconnected: Remote end closed connection without response

@@ -1,0 +1,1054 @@
+{
+  "run": "baseline-b100-f100-003245-7b8f",
+  "workload": {
+    "profile": {
+      "id": "b100-f100",
+      "batchSize": 100,
+      "flushMs": 100
+    },
+    "suite": "baseline",
+    "total": 500000,
+    "target": 600,
+    "day": 40,
+    "start": "2026-12-02T00:32:45.883422Z",
+    "artifacts": {
+      "server-v2/target/ski-servlet-1.0-SNAPSHOT.war": "540ee4a588a9679a3acf75e314230733a4e7d5e39c7fa0d243e0b273f5b6e7fd",
+      "consumer-v3/target/consumer-v3-1.0-SNAPSHOT-all.jar": "1dd2ca902deb23d1791fb82ca44faf10d480cf5bddb4f9eea1f36d13fb5cad63",
+      "client-part2/target/classes/LoadClient.class": "1ee19efaeef912fed761445b86615b5e534bc2880012060447dc1a979917806f"
+    }
+  },
+  "verification": {
+    "status": "PASS",
+    "end": "2026-12-02T00:48:31.640847Z",
+    "httpStatus": {
+      "201": 500000
+    },
+    "accepted": 500000,
+    "persisted": 500000,
+    "expected": 500000,
+    "clientExit": 0,
+    "payloadMatch": true,
+    "acceptedSortedSha256": "03d39335ac1f75f55d0ffbbc4f09f0a989d45421db47c633de624ddcc3269b8b",
+    "databaseSortedSha256": "03d39335ac1f75f55d0ffbbc4f09f0a989d45421db47c633de624ddcc3269b8b",
+    "aggregatesMatch": true,
+    "aggregateRows": 393388,
+    "metricsApiPersisted": 500000,
+    "phases": {
+      "WARMUP": {
+        "count": 32000,
+        "firstSendMs": 1796171575088,
+        "lastResponseMs": 1796171681757
+      },
+      "MAIN": {
+        "count": 468000,
+        "firstSendMs": 1796171681922,
+        "lastResponseMs": 1796172461927
+      }
+    }
+  },
+  "window": {
+    "warmupEpoch": 1796171575.088,
+    "startEpoch": 1796171681.922,
+    "endEpoch": 1796172461.927,
+    "seconds": 780.0050001144409
+  },
+  "httpPerSec": 599.9961537827782,
+  "commitPerSec": 600.0661573468858,
+  "httpLatency": {
+    "MAIN": {
+      "n": 468000,
+      "p50Ms": 1.090041,
+      "p95Ms": 2.12325,
+      "p99Ms": 3.077,
+      "maxMs": 55.7055
+    },
+    "WARMUP": {
+      "n": 32000,
+      "p50Ms": 1.24725,
+      "p95Ms": 2.662542,
+      "p99Ms": 3.568916,
+      "maxMs": 21.257167
+    },
+    "all": {
+      "n": 500000,
+      "p50Ms": 1.097,
+      "p95Ms": 2.19175,
+      "p99Ms": 3.126917,
+      "maxMs": 55.7055
+    }
+  },
+  "websocket": {
+    "updates": 1644,
+    "invalid": 0,
+    "olderVersions": 0,
+    "duplicates": 0,
+    "gaps": 0,
+    "recoverySnapshots": 10,
+    "reconnections": 0,
+    "ingestToClient": {
+      "n": 1644,
+      "p95Ms": 3.0,
+      "p99Ms": 7.0
+    },
+    "aggregateToClient": {
+      "n": 1644,
+      "p95Ms": 2.0,
+      "p99Ms": 6.0
+    },
+    "push": {
+      "n": 1644.0,
+      "p50Ms": 0.0,
+      "p95Ms": 2.0,
+      "p99Ms": 6.0
+    }
+  },
+  "transactionLatencyUpperBound": {
+    "n": 7565,
+    "p50Ms": 4.096,
+    "p95Ms": 8.192,
+    "p99Ms": 16.384
+  },
+  "timing": {
+    "TRANSACTION": {
+      "n": 7565,
+      "meanMs": 3.8909496839391937,
+      "runMaxMs": 38.056583
+    },
+    "WRITER_WAIT": {
+      "n": 465919,
+      "meanMs": 0.7831376215350737,
+      "runMaxMs": 4.859709
+    },
+    "BUFFER_WAIT": {
+      "n": 465919,
+      "meanMs": 50.88976500861953,
+      "runMaxMs": 100.0
+    },
+    "CONNECTION_ACQUISITION": {
+      "n": 7565,
+      "meanMs": 0.0038328861863846666,
+      "runMaxMs": 0.194333
+    }
+  },
+  "batch": {
+    "count": 7565,
+    "mean": 61.58876404494382,
+    "max": 95,
+    "sizePercentiles": {
+      "n": 7565,
+      "p50Events": 62,
+      "p95Events": 65,
+      "p99Events": 66
+    },
+    "distribution": {
+      "57": 83,
+      "58": 242,
+      "59": 604,
+      "60": 1120,
+      "61": 1612,
+      "62": 1507,
+      "63": 1226,
+      "64": 707,
+      "65": 305,
+      "66": 75,
+      "67": 17,
+      "68": 1,
+      "70": 1,
+      "71": 4,
+      "72": 5,
+      "73": 2,
+      "74": 1,
+      "76": 2,
+      "77": 1,
+      "78": 1,
+      "79": 1,
+      "80": 2,
+      "86": 1,
+      "88": 1,
+      "95": 1,
+      "43": 1,
+      "47": 1,
+      "48": 2,
+      "49": 1,
+      "50": 1,
+      "52": 2,
+      "53": 2,
+      "54": 1,
+      "55": 8,
+      "56": 24
+    },
+    "triggerCounts": {
+      "TIME": 7565
+    },
+    "totalTriggersWithWarmupAndDrain": {
+      "TIME": 8627
+    }
+  },
+  "countersAtEnd": {
+    "bufferedEvents": 0,
+    "inFlightEvents": 0,
+    "unresolvedEvents": 0,
+    "outstandingEvents": 0,
+    "elapsedNanos": 941457847221,
+    "confirmedEvents": 500000,
+    "alreadyPresentEvents": 0,
+    "duplicateDeliveries": 0,
+    "batchesByTrigger": {
+      "TIME": 8627
+    },
+    "batchesBySize": {
+      "57": 83,
+      "58": 242,
+      "59": 606,
+      "60": 1123,
+      "61": 1622,
+      "62": 1514,
+      "63": 1232,
+      "64": 710,
+      "65": 306,
+      "66": 75,
+      "67": 17,
+      "68": 1,
+      "70": 1,
+      "71": 4,
+      "72": 5,
+      "73": 2,
+      "74": 1,
+      "76": 2,
+      "77": 1,
+      "78": 1,
+      "79": 1,
+      "80": 2,
+      "86": 1,
+      "88": 1,
+      "95": 1,
+      "28": 4,
+      "29": 58,
+      "30": 206,
+      "31": 393,
+      "32": 280,
+      "33": 77,
+      "34": 9,
+      "36": 1,
+      "43": 1,
+      "47": 1,
+      "48": 2,
+      "49": 2,
+      "50": 1,
+      "52": 2,
+      "53": 2,
+      "54": 1,
+      "55": 9,
+      "56": 24
+    },
+    "timings": {
+      "TRANSACTION": {
+        "samples": 8627,
+        "totalNanos": 32374717317,
+        "maxNanos": 38056583
+      },
+      "WRITER_WAIT": {
+        "samples": 500000,
+        "totalNanos": 398225885527,
+        "maxNanos": 4859709
+      },
+      "BUFFER_WAIT": {
+        "samples": 500000,
+        "totalNanos": 25456870996878,
+        "maxNanos": 100000000
+      },
+      "CONNECTION_ACQUISITION": {
+        "samples": 8627,
+        "totalNanos": 40950672,
+        "maxNanos": 194333
+      }
+    },
+    "transactionLatencyBins": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      867,
+      4791,
+      2851,
+      98,
+      17,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "recoveryAtEnd": {
+    "circuitState": "CLOSED",
+    "circuitOpens": 0,
+    "circuitHalfOpens": 0,
+    "circuitCloses": 0,
+    "confirmedRecoveryProbes": 0,
+    "failedRecoveryProbes": 0,
+    "awaitingRealBatch": false,
+    "delayedRetries": 0,
+    "writeAttempts": 500000,
+    "writeRetries": 0,
+    "retryExhaustions": 0,
+    "exhaustedClaims": 0,
+    "presenceConfirmations": 0,
+    "presenceAbsences": 0,
+    "presenceFailures": 0,
+    "authorizedReplayAttempts": 0,
+    "backoffSamples": 0,
+    "scheduledBackoffNanos": 0,
+    "observedBackoffNanos": 0,
+    "unresolvedEvents": 0,
+    "oldestUnresolvedNanos": 0,
+    "confirmedDeadLetters": 0,
+    "deadLetterFailures": 0
+  },
+  "ack": {
+    "frames": 86108,
+    "deliveries": 500000,
+    "maxGapMs": 0.0,
+    "maxCompletedUnacked": 14,
+    "peakPrefetchFraction": 0.014166666666666666,
+    "meanAckBatch": 5.806661401960329
+  },
+  "queue": {
+    "samples": 776,
+    "peakTotal": 71,
+    "peakSingleResort": 19,
+    "peakReady": 0,
+    "peakUnacked": 71,
+    "p95Total": 64,
+    "medianFirstQuarter": 51.0,
+    "medianLastQuarter": 50.0,
+    "depthTrendEventsPerSecond": 0.0011455050677155018,
+    "declaredDlqDuringRun": false,
+    "final": {
+      "resort.1": {
+        "ready": 0,
+        "unacknowledged": 0,
+        "consumers": 1
+      },
+      "resort.10": {
+        "ready": 0,
+        "unacknowledged": 0,
+        "consumers": 1
+      },
+      "resort.2": {
+        "ready": 0,
+        "unacknowledged": 0,
+        "consumers": 1
+      },
+      "resort.3": {
+        "ready": 0,
+        "unacknowledged": 0,
+        "consumers": 1
+      },
+      "resort.4": {
+        "ready": 0,
+        "unacknowledged": 0,
+        "consumers": 1
+      },
+      "resort.5": {
+        "ready": 0,
+        "unacknowledged": 0,
+        "consumers": 1
+      },
+      "resort.6": {
+        "ready": 0,
+        "unacknowledged": 0,
+        "consumers": 1
+      },
+      "resort.7": {
+        "ready": 0,
+        "unacknowledged": 0,
+        "consumers": 1
+      },
+      "resort.8": {
+        "ready": 0,
+        "unacknowledged": 0,
+        "consumers": 1
+      },
+      "resort.9": {
+        "ready": 0,
+        "unacknowledged": 0,
+        "consumers": 1
+      }
+    }
+  },
+  "pool": {
+    "maxActive": 1,
+    "maxIdle": 6,
+    "maxTotal": 6,
+    "maxWaiting": 0
+  },
+  "postgres": {
+    "statementCalls": 31887,
+    "blocksHit": 11510593,
+    "blocksRead": 7887,
+    "instanceReadBytes": 65273856,
+    "instanceWriteBytes": 194494464,
+    "databaseReadMs": 32.954,
+    "databaseWriteMs": 179.559,
+    "instanceReadMs": 34.277,
+    "instanceWriteMs": 292.249,
+    "commitCount": 18763,
+    "rollbackCount": 0,
+    "deadlocks": 0,
+    "queryCallsPerSec": 40.99655823153729,
+    "bufferHitRatio": 0.999315274237573,
+    "maxConnections": 6,
+    "maxActiveConnections": 1,
+    "lockSamplerHits": 0,
+    "peakLockWaiters": 0,
+    "maxSampledWaitingQueryAgeMs": 0,
+    "loggedLockWaitMs": []
+  },
+  "containerResources": {
+    "postgres": {
+      "samples": 155,
+      "cpuMean": 5.320387096774193,
+      "cpuP95": 7.9,
+      "cpuPeak": 8.39,
+      "ramPeakMiB": 180.5,
+      "ramFirstMiB": 65.88,
+      "ramLastMiB": 179.8,
+      "blockIOFirst": "0B / 139MB",
+      "blockIOLast": "0B / 1.42GB",
+      "netIOLast": "108MB / 28.1MB"
+    },
+    "rabbit": {
+      "samples": 155,
+      "cpuMean": 48.85070967741935,
+      "cpuP95": 72.01,
+      "cpuPeak": 88.9,
+      "ramPeakMiB": 447.4,
+      "ramFirstMiB": 248.9,
+      "ramLastMiB": 285.8,
+      "blockIOFirst": "0B / 2.4MB",
+      "blockIOLast": "0B / 19.8MB",
+      "netIOLast": "229MB / 289MB"
+    },
+    "consumer": {
+      "samples": 155,
+      "cpuMean": 9.379354838709677,
+      "cpuP95": 13.14,
+      "cpuPeak": 15.83,
+      "ramPeakMiB": 447.3,
+      "ramFirstMiB": 340.7,
+      "ramLastMiB": 446.6,
+      "blockIOFirst": "0B / 152kB",
+      "blockIOLast": "0B / 508kB",
+      "netIOLast": "247MB / 132MB"
+    },
+    "edge": {
+      "samples": 155,
+      "cpuMean": 4.334451612903226,
+      "cpuP95": 5.75,
+      "cpuPeak": 6.45,
+      "ramPeakMiB": 12.3,
+      "ramFirstMiB": 11.44,
+      "ramLastMiB": 11.46,
+      "blockIOFirst": "0B / 4.1kB",
+      "blockIOLast": "0B / 4.1kB",
+      "netIOLast": "310MB / 329MB"
+    },
+    "ingest-a": {
+      "samples": 155,
+      "cpuMean": 5.122967741935484,
+      "cpuP95": 6.74,
+      "cpuPeak": 8.07,
+      "ramPeakMiB": 355.4,
+      "ramFirstMiB": 318.9,
+      "ramLastMiB": 348.9,
+      "blockIOFirst": "0B / 7.98MB",
+      "blockIOLast": "0B / 36.8MB",
+      "netIOLast": "107MB / 175MB"
+    },
+    "ingest-b": {
+      "samples": 155,
+      "cpuMean": 5.0931612903225805,
+      "cpuP95": 7.16,
+      "cpuPeak": 10.3,
+      "ramPeakMiB": 357.0,
+      "ramFirstMiB": 329.3,
+      "ramLastMiB": 356.2,
+      "blockIOFirst": "0B / 7.98MB",
+      "blockIOLast": "0B / 36.8MB",
+      "netIOLast": "107MB / 174MB"
+    }
+  },
+  "samplerErrors": {
+    "queue": 0,
+    "postgres": 0,
+    "containers": 0
+  },
+  "disk": {
+    "utc": "2026-12-02T00:47:54.601319Z",
+    "pg": "{\"databaseBytes\" : 204814003, \"swipeBytes\" : 132505600, \"totalsBytes\" : 64184320, \"walBytes\" : 513724081}",
+    "pgDisk": "Filesystem     1024-blocks    Used Available Capacity Mounted on\n/dev/vda1        954932096 4130212 902220624       1% /var/lib/postgresql/data\n",
+    "rabbitDisk": "Filesystem     1024-blocks    Used Available Capacity Mounted on\n/dev/vda1        954932096 4130216 902220620       1% /var/lib/rabbitmq\n"
+  },
+  "clientResources": {
+    "peakMiB": 319.21875,
+    "peakCpu": 50.6
+  },
+  "httpRetryLogLines": 0,
+  "queries": {
+    "postgresWarm": {
+      "skier_stats": {
+        "n": 25,
+        "p50Ms": 0.293,
+        "p95Ms": 0.339,
+        "p99Ms": 0.353,
+        "maxMs": 0.353
+      },
+      "resort_leaderboard_100": {
+        "n": 25,
+        "p50Ms": 0.158,
+        "p95Ms": 0.203,
+        "p99Ms": 0.212,
+        "maxMs": 0.212
+      },
+      "visited_resorts": {
+        "n": 25,
+        "p50Ms": 0.082,
+        "p95Ms": 0.103,
+        "p99Ms": 0.132,
+        "maxMs": 0.132
+      },
+      "active_skiers_60s": {
+        "n": 25,
+        "p50Ms": 5.705,
+        "p95Ms": 5.958,
+        "p99Ms": 6.031,
+        "maxMs": 6.031
+      },
+      "active_skiers_full_window": {
+        "n": 25,
+        "p50Ms": 72.771,
+        "p95Ms": 75.334,
+        "p99Ms": 76.057,
+        "maxMs": 76.057
+      },
+      "swipe_rate": {
+        "n": 25,
+        "p50Ms": 37.673,
+        "p95Ms": 39.029,
+        "p99Ms": 40.968,
+        "maxMs": 40.968
+      },
+      "top_skiers": {
+        "n": 25,
+        "p50Ms": 120.735,
+        "p95Ms": 130.791,
+        "p99Ms": 134.833,
+        "maxMs": 134.833
+      },
+      "top_resorts": {
+        "n": 25,
+        "p50Ms": 34.191,
+        "p95Ms": 35.263,
+        "p99Ms": 36.215,
+        "maxMs": 36.215
+      },
+      "skier_participation": {
+        "n": 25,
+        "p50Ms": 310.371,
+        "p95Ms": 314.265,
+        "p99Ms": 316.132,
+        "maxMs": 316.132
+      }
+    },
+    "httpWarm": {
+      "stats": {
+        "n": 25,
+        "p50Ms": 2.045167,
+        "p95Ms": 3.2645,
+        "p99Ms": 3.332209,
+        "maxMs": 3.332209
+      },
+      "metrics": {
+        "n": 12,
+        "p50Ms": 597.268208,
+        "p95Ms": 705.50625,
+        "p99Ms": 705.50625,
+        "maxMs": 705.50625
+      }
+    },
+    "window": {
+      "start": "2026-12-02T00:32:53.088000+00:00",
+      "end": "2026-12-02T00:48:06.927078+00:00",
+      "selectiveStart": "2026-12-02T00:46:41.927000+00:00"
+    },
+    "plans": {
+      "skier_stats": {
+        "planningMs": 0.429,
+        "executionMs": 0.161,
+        "nodes": [
+          {
+            "Node Type": "Nested Loop",
+            "Plan Rows": 1,
+            "Actual Rows": 7,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 57,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          },
+          {
+            "Node Type": "Unique",
+            "Plan Rows": 5,
+            "Actual Rows": 7,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 29,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          },
+          {
+            "Node Type": "Incremental Sort",
+            "Plan Rows": 5,
+            "Actual Rows": 16,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 29,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          },
+          {
+            "Node Type": "Aggregate",
+            "Plan Rows": 5,
+            "Actual Rows": 16,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 20,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          },
+          {
+            "Node Type": "Sort",
+            "Plan Rows": 5,
+            "Actual Rows": 17,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 20,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0,
+            "Sort Method": "quicksort",
+            "Sort Space Type": "Memory"
+          },
+          {
+            "Node Type": "Bitmap Heap Scan",
+            "Relation Name": "swipe_events",
+            "Plan Rows": 5,
+            "Actual Rows": 17,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 20,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          },
+          {
+            "Node Type": "Bitmap Index Scan",
+            "Index Name": "swipe_events_skier_resort_idx",
+            "Plan Rows": 5,
+            "Actual Rows": 17,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 3,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          },
+          {
+            "Node Type": "Memoize",
+            "Plan Rows": 1,
+            "Actual Rows": 1,
+            "Actual Loops": 7,
+            "Shared Hit Blocks": 28,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          },
+          {
+            "Node Type": "Index Scan",
+            "Index Name": "skier_daily_totals_pkey",
+            "Relation Name": "skier_daily_totals",
+            "Plan Rows": 1,
+            "Actual Rows": 1,
+            "Actual Loops": 7,
+            "Shared Hit Blocks": 28,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          }
+        ]
+      },
+      "resort_leaderboard_100": {
+        "planningMs": 0.273,
+        "executionMs": 0.239,
+        "nodes": [
+          {
+            "Node Type": "Limit",
+            "Plan Rows": 100,
+            "Actual Rows": 100,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 104,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          },
+          {
+            "Node Type": "Index Only Scan",
+            "Index Name": "skier_daily_totals_rank_idx",
+            "Relation Name": "skier_daily_totals",
+            "Plan Rows": 39362,
+            "Actual Rows": 100,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 104,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          }
+        ]
+      },
+      "visited_resorts": {
+        "planningMs": 0.331,
+        "executionMs": 0.045,
+        "nodes": [
+          {
+            "Node Type": "Sort",
+            "Plan Rows": 4,
+            "Actual Rows": 7,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 10,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0,
+            "Sort Method": "quicksort",
+            "Sort Space Type": "Memory"
+          },
+          {
+            "Node Type": "Aggregate",
+            "Plan Rows": 4,
+            "Actual Rows": 7,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 4,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          },
+          {
+            "Node Type": "Index Only Scan",
+            "Index Name": "swipe_events_skier_resort_idx",
+            "Relation Name": "swipe_events",
+            "Plan Rows": 5,
+            "Actual Rows": 17,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 4,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          }
+        ]
+      },
+      "active_skiers_60s": {
+        "planningMs": 0.156,
+        "executionMs": 9.646,
+        "nodes": [
+          {
+            "Node Type": "Aggregate",
+            "Plan Rows": 1,
+            "Actual Rows": 1,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 11148,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          },
+          {
+            "Node Type": "Sort",
+            "Plan Rows": 3632,
+            "Actual Rows": 36000,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 11148,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0,
+            "Sort Method": "quicksort",
+            "Sort Space Type": "Memory"
+          },
+          {
+            "Node Type": "Index Only Scan",
+            "Index Name": "swipe_events_time_skier_idx",
+            "Relation Name": "swipe_events",
+            "Plan Rows": 3632,
+            "Actual Rows": 36000,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 11145,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          }
+        ]
+      },
+      "active_skiers_full_window": {
+        "planningMs": 0.171,
+        "executionMs": 48.185,
+        "nodes": [
+          {
+            "Node Type": "Aggregate",
+            "Plan Rows": 1,
+            "Actual Rows": 1,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 47615,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          },
+          {
+            "Node Type": "Index Only Scan",
+            "Index Name": "swipe_events_skier_resort_idx",
+            "Relation Name": "swipe_events",
+            "Plan Rows": 500010,
+            "Actual Rows": 500000,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 47615,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          }
+        ],
+        "diagnosticWorkMem32MiB": {
+          "executionMs": 47.078,
+          "tempReadBlocks": 0,
+          "tempWrittenBlocks": 0
+        }
+      },
+      "swipe_rate": {
+        "planningMs": 0.291,
+        "executionMs": 72.972,
+        "nodes": [
+          {
+            "Node Type": "Aggregate",
+            "Plan Rows": 486212,
+            "Actual Rows": 16,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 7146,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 735,
+            "Temp Written Blocks": 737
+          },
+          {
+            "Node Type": "Sort",
+            "Plan Rows": 500010,
+            "Actual Rows": 500000,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 7146,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 735,
+            "Temp Written Blocks": 737,
+            "Sort Method": "external merge",
+            "Sort Space Type": "Disk"
+          },
+          {
+            "Node Type": "Seq Scan",
+            "Relation Name": "swipe_events",
+            "Plan Rows": 500010,
+            "Actual Rows": 500000,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 7143,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          }
+        ]
+      },
+      "top_skiers": {
+        "planningMs": 0.355,
+        "executionMs": 149.82,
+        "nodes": [
+          {
+            "Node Type": "Limit",
+            "Plan Rows": 10,
+            "Actual Rows": 10,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 502396,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          },
+          {
+            "Node Type": "Sort",
+            "Plan Rows": 92400,
+            "Actual Rows": 10,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 502396,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0,
+            "Sort Method": "top-N heapsort",
+            "Sort Space Type": "Memory"
+          },
+          {
+            "Node Type": "Aggregate",
+            "Plan Rows": 92400,
+            "Actual Rows": 99329,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 502390,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          },
+          {
+            "Node Type": "Index Scan",
+            "Index Name": "swipe_events_skier_resort_idx",
+            "Relation Name": "swipe_events",
+            "Plan Rows": 500010,
+            "Actual Rows": 500000,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 502390,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          }
+        ]
+      },
+      "top_resorts": {
+        "planningMs": 0.334,
+        "executionMs": 52.149,
+        "nodes": [
+          {
+            "Node Type": "Limit",
+            "Plan Rows": 10,
+            "Actual Rows": 10,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 7149,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          },
+          {
+            "Node Type": "Sort",
+            "Plan Rows": 10,
+            "Actual Rows": 10,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 7149,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0,
+            "Sort Method": "quicksort",
+            "Sort Space Type": "Memory"
+          },
+          {
+            "Node Type": "Aggregate",
+            "Plan Rows": 10,
+            "Actual Rows": 10,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 7143,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          },
+          {
+            "Node Type": "Seq Scan",
+            "Relation Name": "swipe_events",
+            "Plan Rows": 500010,
+            "Actual Rows": 500000,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 7143,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          }
+        ]
+      },
+      "skier_participation": {
+        "planningMs": 0.347,
+        "executionMs": 342.11,
+        "nodes": [
+          {
+            "Node Type": "Aggregate",
+            "Plan Rows": 486212,
+            "Actual Rows": 10,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 7149,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 1350,
+            "Temp Written Blocks": 1356
+          },
+          {
+            "Node Type": "Sort",
+            "Plan Rows": 500010,
+            "Actual Rows": 500000,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 7149,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 1350,
+            "Temp Written Blocks": 1356,
+            "Sort Method": "external merge",
+            "Sort Space Type": "Disk"
+          },
+          {
+            "Node Type": "Seq Scan",
+            "Relation Name": "swipe_events",
+            "Plan Rows": 500010,
+            "Actual Rows": 500000,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 7143,
+            "Shared Read Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          }
+        ],
+        "diagnosticWorkMem32MiB": {
+          "executionMs": 327.041,
+          "tempReadBlocks": 0,
+          "tempWrittenBlocks": 0
+        }
+      }
+    }
+  }
+}

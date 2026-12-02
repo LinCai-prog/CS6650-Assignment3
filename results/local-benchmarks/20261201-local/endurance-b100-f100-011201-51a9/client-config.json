@@ -1,0 +1,24 @@
+{
+  "command": [
+    "/Library/Java/JavaVirtualMachines/amazon-corretto-11.jdk/Contents/Home/bin/java",
+    "-Xms256m",
+    "-Xmx1400m",
+    "-Xlog:gc:file=client-gc.log",
+    "-cp",
+    "/Users/lincai/Desktop/CS6650/Assignment3/client-part2/target/classes",
+    "LoadClient",
+    "full",
+    "16",
+    "96",
+    "32"
+  ],
+  "env": {
+    "HTTP_BASE_URL": "http://127.0.0.1:64638/server-v2",
+    "WS_BASE_URL": "ws://127.0.0.1:64638/server-v2/leaderboard",
+    "LOAD_DAY_ID": "42",
+    "SKITRAK_REPORT_METRICS": "true",
+    "LOAD_TOTAL_EVENTS": "1904000",
+    "TARGET_RPS": "1040",
+    "WARMUP_TARGET_RPS": "300"
+  }
+}

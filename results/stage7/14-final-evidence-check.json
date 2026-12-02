@@ -1,0 +1,15 @@
+{
+  "a2OriginalFilesByteIdentical": 53,
+  "deterministic": {
+    "observedDuplicates": 1,
+    "generation": 2
+  },
+  "smoke": {
+    "observedDuplicates": 2,
+    "generation": 2
+  },
+  "medium": {
+    "observedDuplicates": 3,
+    "generation": 2
+  }
+}

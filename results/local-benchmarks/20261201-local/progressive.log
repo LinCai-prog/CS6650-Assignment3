@@ -1,0 +1,4 @@
+Running baseline with b100-f100. Log at /Users/lincai/Desktop/CS6650/Assignment3/results/local-benchmarks/20261201-local/baseline.log
+Running stress with b100-f100. Log at /Users/lincai/Desktop/CS6650/Assignment3/results/local-benchmarks/20261201-local/stress.log
+Running step-1300 with b100-f100. Log at /Users/lincai/Desktop/CS6650/Assignment3/results/local-benchmarks/20261201-local/step-1300.log
+Running endurance with b100-f100. Log at /Users/lincai/Desktop/CS6650/Assignment3/results/local-benchmarks/20261201-local/endurance.log

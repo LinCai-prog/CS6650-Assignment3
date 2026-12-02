@@ -1,0 +1,162 @@
+{
+  "initial": {
+    "type": "leaderboard_snapshot",
+    "eventId": "snapshot",
+    "resortId": "1",
+    "dayId": "17",
+    "version": 1000000000,
+    "generation": 1,
+    "top10": [],
+    "serverId": "ingest-b@5f98bb50a8fc"
+  },
+  "updates": [
+    {
+      "type": "leaderboard_update",
+      "eventId": "00000000-0000-0000-0000-000000000001",
+      "resortId": "1",
+      "dayId": "17",
+      "version": 1000000001,
+      "generation": 1,
+      "sourceTimestamp": "2026-12-01T20:25:33.584835425Z",
+      "aggregatedTimestamp": "2026-12-01T20:25:33.593597258Z",
+      "top10": [
+        {
+          "rank": 1,
+          "skierId": "42",
+          "totalVertical": 167
+        }
+      ],
+      "serverTimestamp": "2026-12-01T20:25:33.597429592Z",
+      "serverId": "ingest-b@5f98bb50a8fc"
+    },
+    {
+      "type": "leaderboard_update",
+      "eventId": "00000000-0000-0000-0000-000000000002",
+      "resortId": "1",
+      "dayId": "17",
+      "version": 1000000002,
+      "generation": 1,
+      "sourceTimestamp": "2026-12-01T20:25:33.600502883Z",
+      "aggregatedTimestamp": "2026-12-01T20:25:33.603143717Z",
+      "top10": [
+        {
+          "rank": 1,
+          "skierId": "42",
+          "totalVertical": 241
+        }
+      ],
+      "serverTimestamp": "2026-12-01T20:25:33.604134383Z",
+      "serverId": "ingest-b@5f98bb50a8fc"
+    },
+    {
+      "type": "leaderboard_update",
+      "eventId": "00000000-0000-0000-0000-000000000003",
+      "resortId": "1",
+      "dayId": "17",
+      "version": 1000000003,
+      "generation": 1,
+      "sourceTimestamp": "2026-12-01T20:25:33.605964883Z",
+      "aggregatedTimestamp": "2026-12-01T20:25:33.607013592Z",
+      "top10": [
+        {
+          "rank": 1,
+          "skierId": "42",
+          "totalVertical": 408
+        }
+      ],
+      "serverTimestamp": "2026-12-01T20:25:33.608086133Z",
+      "serverId": "ingest-b@5f98bb50a8fc"
+    },
+    {
+      "type": "leaderboard_update",
+      "eventId": "00000000-0000-0000-0000-000000000004",
+      "resortId": "1",
+      "dayId": "17",
+      "version": 1000000004,
+      "generation": 1,
+      "sourceTimestamp": "2026-12-01T20:25:33.609272883Z",
+      "aggregatedTimestamp": "2026-12-01T20:25:33.610023467Z",
+      "top10": [
+        {
+          "rank": 1,
+          "skierId": "42",
+          "totalVertical": 408
+        },
+        {
+          "rank": 2,
+          "skierId": "7",
+          "totalVertical": 167
+        }
+      ],
+      "serverTimestamp": "2026-12-01T20:25:33.611017758Z",
+      "serverId": "ingest-b@5f98bb50a8fc"
+    },
+    {
+      "type": "leaderboard_update",
+      "eventId": "00000000-0000-0000-0000-000000000005",
+      "resortId": "1",
+      "dayId": "17",
+      "version": 1000000005,
+      "generation": 1,
+      "sourceTimestamp": "2026-12-01T20:25:33.612647217Z",
+      "aggregatedTimestamp": "2026-12-01T20:25:33.613602550Z",
+      "top10": [
+        {
+          "rank": 1,
+          "skierId": "42",
+          "totalVertical": 408
+        },
+        {
+          "rank": 2,
+          "skierId": "7",
+          "totalVertical": 241
+        }
+      ],
+      "serverTimestamp": "2026-12-01T20:25:33.614517758Z",
+      "serverId": "ingest-b@5f98bb50a8fc"
+    }
+  ],
+  "recovered": {
+    "type": "leaderboard_snapshot",
+    "eventId": "snapshot",
+    "resortId": "1",
+    "dayId": "17",
+    "version": 2000000000,
+    "generation": 2,
+    "top10": [
+      {
+        "rank": 1,
+        "skierId": "42",
+        "totalVertical": 408
+      },
+      {
+        "rank": 2,
+        "skierId": "7",
+        "totalVertical": 241
+      }
+    ],
+    "serverId": "ingest-b@5f98bb50a8fc"
+  },
+  "statsWhileConsumerStopped": {
+    "skierId": "42",
+    "consistency": "committed",
+    "totalRuns": 4,
+    "totalVertical": 752,
+    "perResortDay": [
+      {
+        "resortId": "1",
+        "dayId": "17",
+        "totalRuns": 3,
+        "totalVertical": 408,
+        "favoriteLift": 1
+      },
+      {
+        "resortId": "2",
+        "dayId": "18",
+        "totalRuns": 1,
+        "totalVertical": 344,
+        "favoriteLift": 3
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+openjdk version "11.0.32.1" 2026-08-18 LTS
+OpenJDK Runtime Environment Corretto-11.0.32.12.1 (build 11.0.32.1+12-LTS)
+OpenJDK 64-Bit Server VM Corretto-11.0.32.12.1 (build 11.0.32.1+12-LTS, mixed mode)
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:consumer-v3 >-----------------------
+[INFO] Building consumer-v3 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ consumer-v3 ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 9 source files with javac [debug release 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ consumer-v3 ---
+[INFO] Changes detected - recompiling the module! :dependency
+[INFO] Compiling 5 source files with javac [debug release 11] to target/test-classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/test/java/skitrak/consumer/v3/pipeline/ConsumerPipelineTest.java:[310,45] unreported exception java.lang.InterruptedException; must be caught or declared to be thrown
+[INFO] 1 error
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.639 s
+[INFO] Finished at: 2026-11-30T22:31:46-08:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:testCompile (default-testCompile) on project consumer-v3: Compilation failure
+[ERROR] /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/test/java/skitrak/consumer/v3/pipeline/ConsumerPipelineTest.java:[310,45] unreported exception java.lang.InterruptedException; must be caught or declared to be thrown
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

@@ -1,0 +1,32 @@
+Started skitrak-db-validation-885760522f7f (000f3f39fd10e723b26e3f3c6a7fdf3e4bf97ecc59b74d7648903ed4b3f0bd8c) with a fresh anonymous volume and no network.
+PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+Image ID: sha256:87c8b42f423b45d5247e6aa8fdb2e7762fec164c68a50fe3eb07e7bfcaf4dbcf
+Initialized skitrak_swipe_test: schema, batch write function, then query functions.
+8ff00880-e928-4f20-a748-000000000001
+writer_a staged
+
+Removed isolated test container skitrak-db-validation-885760522f7f and its anonymous volume.
+Traceback (most recent call last):
+  File "/Users/lincai/Desktop/CS6650/Assignment3/database/tests/run-fence-probe.py", line 113, in <module>
+    main()
+    ~~~~^^
+  File "/Users/lincai/Desktop/CS6650/Assignment3/database/tests/run-fence-probe.py", line 104, in main
+    verify_locks(fixture)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "/Users/lincai/Desktop/CS6650/Assignment3/database/tests/run-fence-probe.py", line 53, in verify_locks
+    wait_for_staging("writer_a")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/Users/lincai/Desktop/CS6650/Assignment3/database/tests/run-fence-probe.py", line 33, in wait_for_staging
+    validation.wait_until(f"""
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^
+        SELECT EXISTS (SELECT 1 FROM pg_stat_activity
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            WHERE application_name = '{name}' AND state = 'idle in transaction'
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              AND query LIKE '%{name} staged%');
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    """, f"{name} to stage a write")
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lincai/Desktop/CS6650/Assignment3/database/tests/run-swipe-contract.py", line 100, in wait_until
+    raise RuntimeError(f"Timed out waiting for {description}")
+RuntimeError: Timed out waiting for writer_a to stage a write

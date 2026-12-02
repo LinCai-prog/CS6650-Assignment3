@@ -1,0 +1,17 @@
+{
+  "profile": {
+    "id": "b1000-f500",
+    "batchSize": 1000,
+    "flushMs": 500
+  },
+  "suite": "tuning",
+  "total": 100000,
+  "target": 600,
+  "day": 33,
+  "start": "2026-12-02T00:20:05.263695Z",
+  "artifacts": {
+    "server-v2/target/ski-servlet-1.0-SNAPSHOT.war": "540ee4a588a9679a3acf75e314230733a4e7d5e39c7fa0d243e0b273f5b6e7fd",
+    "consumer-v3/target/consumer-v3-1.0-SNAPSHOT-all.jar": "1dd2ca902deb23d1791fb82ca44faf10d480cf5bddb4f9eea1f36d13fb5cad63",
+    "client-part2/target/classes/LoadClient.class": "1ee19efaeef912fed761445b86615b5e534bc2880012060447dc1a979917806f"
+  }
+}

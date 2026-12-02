@@ -1,0 +1,5 @@
+{
+  "status": "FAIL",
+  "end": "2026-12-02T00:10:21.313039Z",
+  "error": "AssertionError({'httpStatus': Counter({'201': 2308}), 'accepted': 2308, 'persisted': 2315, 'expected': 100000, 'clientExit': 143, 'payloadMatch': False, 'acceptedSortedSha256': '5ec34f0dc30c9a3a7aa116432cec0df931a6807c59178a40888d6a6040cb91e6', 'databaseSortedSha256': 'c7bd0547385b876791bf113c12c08266adf67f00bdc299e21a4339fc9b505feb', 'aggregatesMatch': False, 'aggregateRows': 2312, 'metricsApiPersisted': None, 'phases': {'WARMUP': {'count': 2308, 'firstSendMs': 1796170204428, 'lastResponseMs': 1796170212122}}})"
+}

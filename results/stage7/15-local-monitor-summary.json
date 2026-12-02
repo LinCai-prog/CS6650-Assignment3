@@ -1,0 +1,34 @@
+{
+  "generation": 2,
+  "seconds": 48.4111,
+  "newPersistedSwipes": 11000,
+  "newPersistedPerSecond": 227.22061675937957,
+  "jdbcTransactionSamples": 282,
+  "jdbcTransactionLatencyBounds": {
+    "p50UpperMs": 4.096,
+    "p95UpperMs": 8.192,
+    "p99UpperMs": 8.192
+  },
+  "batchSizes": {
+    "27": 4,
+    "26": 26,
+    "25": 8,
+    "52": 1,
+    "16": 1,
+    "44": 2,
+    "43": 12,
+    "42": 66,
+    "41": 116,
+    "40": 36,
+    "39": 7,
+    "38": 1,
+    "35": 1,
+    "1": 0,
+    "30": 1
+  },
+  "batchTriggers": {
+    "TIME": 282
+  },
+  "maxPoolWaiters": 0,
+  "unresolvedAtEnd": 0
+}

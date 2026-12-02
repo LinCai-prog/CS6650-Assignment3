@@ -1,0 +1,43 @@
+openjdk version "11.0.32.1" 2026-08-18 LTS
+OpenJDK Runtime Environment Corretto-11.0.32.12.1 (build 11.0.32.1+12-LTS)
+OpenJDK 64-Bit Server VM Corretto-11.0.32.12.1 (build 11.0.32.1+12-LTS, mixed mode)
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] leaderboard-common                                                 [jar]
+[INFO] consumer-v3                                                        [jar]
+[INFO] 
+[INFO] -------------------< cs6650.lab2:leaderboard-common >-------------------
+[INFO] Building leaderboard-common 1.0-SNAPSHOT                           [1/2]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:consumer-v3 >-----------------------
+[INFO] Building consumer-v3 1.0-SNAPSHOT                                  [2/2]
+[INFO]   from /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ consumer-v3 ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 21 source files with javac [debug release 11] to target/classes
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for leaderboard-common 1.0-SNAPSHOT:
+[INFO] 
+[INFO] leaderboard-common ................................. SUCCESS [  0.151 s]
+[INFO] consumer-v3 ........................................ SUCCESS [  0.433 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.618 s
+[INFO] Finished at: 2026-12-01T10:14:48-08:00
+[INFO] ------------------------------------------------------------------------

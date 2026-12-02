@@ -1,0 +1,6 @@
+{
+  "utc": "2026-12-02T01:07:06.482758Z",
+  "pg": "{\"databaseBytes\" : 379713203, \"swipeBytes\" : 264757248, \"totalsBytes\" : 106807296, \"walBytes\" : 1119426613}",
+  "pgDisk": "Filesystem     1024-blocks    Used Available Capacity Mounted on\n/dev/vda1        954932096 4622876 901727960       1% /var/lib/postgresql/data\n",
+  "rabbitDisk": "Filesystem     1024-blocks    Used Available Capacity Mounted on\n/dev/vda1        954932096 4622876 901727960       1% /var/lib/rabbitmq\n"
+}

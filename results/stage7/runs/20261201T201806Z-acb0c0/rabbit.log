@@ -1,0 +1,305 @@
+rabbit-1  | 2026-12-01 20:18:07.277938+00:00 [notice] <0.500.0> Application syslog exited with reason: stopped
+rabbit-1  | 2026-12-01 20:18:07.280160+00:00 [notice] <0.209.0> Logging: switching to configured handler(s); following messages may not be visible in this log output
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.280457+00:00 [notice] <0.209.0> Logging: configured log handlers are now ACTIVE[0m
+rabbit-1  | 2026-12-01 20:18:07.283191+00:00 [info] <0.209.0> ra: starting system coordination[0m
+rabbit-1  | 2026-12-01 20:18:07.283218+00:00 [info] <0.209.0> starting Ra system: coordination in directory: /var/lib/rabbitmq/mnesia/rabbit@4c7b6b651874/coordination/rabbit@4c7b6b651874[0m
+rabbit-1  | 2026-12-01 20:18:07.285931+00:00 [info] <0.506.0> ra_coordination_log_ets: in system coordination initialising. Mem table opts: [set,{write_concurrency,auto},public,{compressed,false}][0m
+rabbit-1  | 2026-12-01 20:18:07.302278+00:00 [info] <0.512.0> ra system 'coordination' running pre init for 0 registered servers[0m
+rabbit-1  | 2026-12-01 20:18:07.303844+00:00 [info] <0.513.0> ra: meta data store initialised for system coordination. 0 record(s) recovered[0m
+rabbit-1  | 2026-12-01 20:18:07.305379+00:00 [info] <0.519.0> segment_writer: upgrading segment file names to new format in dirctory /var/lib/rabbitmq/mnesia/rabbit@4c7b6b651874/coordination/rabbit@4c7b6b651874[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.309921+00:00 [notice] <0.521.0> WAL in coordination initialising with name ra_coordination_log_wal[0m
+rabbit-1  | 2026-12-01 20:18:07.313934+00:00 [info] <0.209.0> ra: starting system quorum_queues[0m
+rabbit-1  | 2026-12-01 20:18:07.313946+00:00 [info] <0.209.0> starting Ra system: quorum_queues in directory: /var/lib/rabbitmq/mnesia/rabbit@4c7b6b651874/quorum/rabbit@4c7b6b651874[0m
+rabbit-1  | 2026-12-01 20:18:07.314200+00:00 [info] <0.525.0> ra_log_ets: in system quorum_queues initialising. Mem table opts: [set,{write_concurrency,auto},public,{compressed,true}][0m
+rabbit-1  | 2026-12-01 20:18:07.314454+00:00 [info] <0.529.0> ra system 'quorum_queues' running pre init for 0 registered servers[0m
+rabbit-1  | 2026-12-01 20:18:07.314704+00:00 [info] <0.530.0> ra: meta data store initialised for system quorum_queues. 0 record(s) recovered[0m
+rabbit-1  | 2026-12-01 20:18:07.314776+00:00 [info] <0.536.0> segment_writer: upgrading segment file names to new format in dirctory /var/lib/rabbitmq/mnesia/rabbit@4c7b6b651874/quorum/rabbit@4c7b6b651874[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.315085+00:00 [notice] <0.538.0> WAL in quorum_queues initialising with name ra_log_wal[0m
+rabbit-1  | 2026-12-01 20:18:07.316556+00:00 [info] <0.540.0> ra_system_recover: ra system 'quorum_queues' server recovery strategy rabbit_quorum_queue:system_recover[0m
+rabbit-1  | 2026-12-01 20:18:07.316585+00:00 [info] <0.540.0> [rabbit_quorum_queue:system_recover/1] rabbit not booted, skipping queue recovery[0m
+rabbit-1  | 2026-12-01 20:18:07.316625+00:00 [info] <0.209.0> ra: starting system coordination[0m
+rabbit-1  | 2026-12-01 20:18:07.316632+00:00 [info] <0.209.0> starting Ra system: coordination in directory: /var/lib/rabbitmq/mnesia/rabbit@4c7b6b651874/coordination/rabbit@4c7b6b651874[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.360932+00:00 [notice] <0.542.0> RabbitMQ metadata store: candidate -> leader in term: 1 machine version: 4, last applied 0[0m
+rabbit-1  | 2026-12-01 20:18:07.361331+00:00 [info] <0.209.0> [0m
+rabbit-1  | 2026-12-01 20:18:07.361331+00:00 [info] <0.209.0>  Starting RabbitMQ 4.4.0 on Erlang 29.1.2 [jit][0m
+rabbit-1  | 2026-12-01 20:18:07.361331+00:00 [info] <0.209.0>  Copyright (c) 2007-2026 Broadcom Inc and/or its subsidiaries[0m
+rabbit-1  | 2026-12-01 20:18:07.361331+00:00 [info] <0.209.0>  Licensed under the MPL 2.0. Website: https://rabbitmq.com[0m
+rabbit-1  | 
+rabbit-1  |   ##  ##      RabbitMQ 4.4.0
+rabbit-1  |   ##  ##
+rabbit-1  |   ##########  Copyright (c) 2007-2026 Broadcom Inc and/or its subsidiaries
+rabbit-1  |   ######  ##
+rabbit-1  |   ##########  Licensed under the MPL 2.0. Website: https://rabbitmq.com
+rabbit-1  | 
+rabbit-1  |   Erlang:      29.1.2 [jit]
+rabbit-1  |   TLS Library: OpenSSL - OpenSSL 3.5.9 29 Sep 2026
+rabbit-1  |   Release series support status: see https://www.rabbitmq.com/release-information
+rabbit-1  | 
+rabbit-1  |   Doc guides:  https://www.rabbitmq.com/docs
+rabbit-1  |   Support:     https://www.rabbitmq.com/docs/contact
+rabbit-1  |   Tutorials:   https://www.rabbitmq.com/tutorials
+rabbit-1  |   Monitoring:  https://www.rabbitmq.com/docs/monitoring
+rabbit-1  |   Upgrading:   https://www.rabbitmq.com/docs/upgrade
+rabbit-1  | 
+rabbit-1  |   Logs: <stdout>
+rabbit-1  | 
+rabbit-1  |   Config file(s): /etc/rabbitmq/conf.d/10-defaults.conf
+rabbit-1  | 
+rabbit-1  |   Starting broker...2026-12-01 20:18:07.363092+00:00 [info] <0.209.0> [0m
+rabbit-1  | 2026-12-01 20:18:07.363092+00:00 [info] <0.209.0>  node           : rabbit@4c7b6b651874[0m
+rabbit-1  | 2026-12-01 20:18:07.363092+00:00 [info] <0.209.0>  home dir       : /var/lib/rabbitmq[0m
+rabbit-1  | 2026-12-01 20:18:07.363092+00:00 [info] <0.209.0>  config file(s) : /etc/rabbitmq/conf.d/10-defaults.conf[0m
+rabbit-1  | 2026-12-01 20:18:07.363092+00:00 [info] <0.209.0>  log(s)         : <stdout>[0m
+rabbit-1  | 2026-12-01 20:18:07.363092+00:00 [info] <0.209.0>  data dir       : /var/lib/rabbitmq/mnesia/rabbit@4c7b6b651874[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.413757+00:00 [notice] <0.545.0> Feature flags: attempt to enable `detailed_queues_endpoint`...[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.416011+00:00 [notice] <0.545.0> Feature flags: `detailed_queues_endpoint` enabled[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.416029+00:00 [notice] <0.545.0> Feature flags: attempt to enable `khepri_db`...[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.431815+00:00 [notice] <0.545.0> Feature flags: `khepri_db` enabled[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.431835+00:00 [notice] <0.545.0> Feature flags: attempt to enable `message_containers_deaths_v2`...[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.434284+00:00 [notice] <0.545.0> Feature flags: `message_containers_deaths_v2` enabled[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.434298+00:00 [notice] <0.545.0> Feature flags: attempt to enable `quorum_queue_non_voters`...[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.436668+00:00 [notice] <0.545.0> Feature flags: `quorum_queue_non_voters` enabled[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.436684+00:00 [notice] <0.545.0> Feature flags: attempt to enable `rabbit_exchange_type_local_random`...[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.439059+00:00 [notice] <0.545.0> Feature flags: `rabbit_exchange_type_local_random` enabled[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.439075+00:00 [notice] <0.545.0> Feature flags: attempt to enable `rabbitmq_4.0.0`...[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.441576+00:00 [notice] <0.545.0> Feature flags: `rabbitmq_4.0.0` enabled[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.441585+00:00 [notice] <0.545.0> Feature flags: attempt to enable `rabbitmq_4.1.0`...[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.444148+00:00 [notice] <0.545.0> Feature flags: `rabbitmq_4.1.0` enabled[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.444162+00:00 [notice] <0.545.0> Feature flags: attempt to enable `rabbitmq_4.2.0`...[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.447102+00:00 [notice] <0.545.0> Feature flags: `rabbitmq_4.2.0` enabled[0m
+rabbit-1  | 2026-12-01 20:18:07.448376+00:00 [info] <0.209.0> Running boot step pre_boot defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.448409+00:00 [info] <0.209.0> Running boot step rabbit_global_counters defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.448606+00:00 [info] <0.209.0> Running boot step rabbit_osiris_metrics defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.448632+00:00 [info] <0.209.0> Running boot step rabbit_core_metrics defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.448887+00:00 [info] <0.209.0> Running boot step worker_pool defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.448924+00:00 [info] <0.544.0> Will use 12 processes for default worker pool[0m
+rabbit-1  | 2026-12-01 20:18:07.448938+00:00 [info] <0.544.0> Starting worker pool 'worker_pool' with 12 processes in it[0m
+rabbit-1  | 2026-12-01 20:18:07.451150+00:00 [info] <0.209.0> Running boot step rabbit_registry defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.451177+00:00 [info] <0.209.0> Running boot step database defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.451392+00:00 [info] <0.209.0> Peer discovery: configured backend: rabbit_peer_discovery_classic_config[0m
+rabbit-1  | 2026-12-01 20:18:07.451460+00:00 [info] <0.545.0> Feature flags: starting an unclustered node for the first time: all stable feature flags will be enabled by default[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.451592+00:00 [notice] <0.545.0> Feature flags: attempt to enable `topic_binding_projection_v5`...[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.452533+00:00 [notice] <0.545.0> Feature flags: attempt to enable `topic_binding_projection_v4`...[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.453441+00:00 [notice] <0.545.0> Feature flags: attempt to enable `rabbitmq_4.3.0`...[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.455893+00:00 [notice] <0.545.0> Feature flags: `rabbitmq_4.3.0` enabled[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.520670+00:00 [notice] <0.545.0> Feature flags: `topic_binding_projection_v4` enabled[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.524534+00:00 [notice] <0.545.0> Feature flags: `topic_binding_projection_v5` enabled[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.524548+00:00 [notice] <0.545.0> Feature flags: attempt to enable `rabbitmq_4.4.0`...[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.526946+00:00 [notice] <0.545.0> Feature flags: `rabbitmq_4.4.0` enabled[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.526962+00:00 [notice] <0.545.0> Feature flags: attempt to enable `track_qq_members_uids`...[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.529519+00:00 [notice] <0.545.0> Feature flags: `track_qq_members_uids` enabled[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.529541+00:00 [notice] <0.545.0> Feature flags: attempt to enable `tie_binding_to_dest_with_keep_while_cond`...[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.541485+00:00 [notice] <0.545.0> Feature flags: `tie_binding_to_dest_with_keep_while_cond` enabled[0m
+rabbit-1  | 2026-12-01 20:18:07.541553+00:00 [info] <0.209.0> DB: virgin node -> run peer discovery[0m
+rabbit-1  | [38;5;214m2026-12-01 20:18:07.541653+00:00 [warning] <0.209.0> Classic peer discovery backend: list of nodes does not contain the local node [][0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.541681+00:00 [notice] <0.209.0> Found the following metadata store members: [{rabbitmq_metadata,[0m
+rabbit-1  | [38;5;87m2026-12-01 20:18:07.541681+00:00 [notice] <0.209.0>                                               rabbit@4c7b6b651874}][0m
+rabbit-1  | 2026-12-01 20:18:07.550184+00:00 [info] <0.209.0> Running boot step tracking_metadata_store defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.550212+00:00 [info] <0.811.0> Setting up a table for connection tracking on this node: tracked_connection[0m
+rabbit-1  | 2026-12-01 20:18:07.550228+00:00 [info] <0.811.0> Setting up a table for per-vhost connection counting on this node: tracked_connection_per_vhost[0m
+rabbit-1  | 2026-12-01 20:18:07.550250+00:00 [info] <0.811.0> Setting up a table for per-user connection counting on this node: tracked_connection_per_user[0m
+rabbit-1  | 2026-12-01 20:18:07.550269+00:00 [info] <0.811.0> Setting up a table for channel tracking on this node: tracked_channel[0m
+rabbit-1  | 2026-12-01 20:18:07.550281+00:00 [info] <0.811.0> Setting up a table for channel tracking on this node: tracked_channel_per_user[0m
+rabbit-1  | 2026-12-01 20:18:07.550298+00:00 [info] <0.209.0> Running boot step networking_metadata_store defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.550320+00:00 [info] <0.209.0> Running boot step feature_flags defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.550384+00:00 [info] <0.209.0> Running boot step rabbit_alarm defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.553496+00:00 [info] <0.816.0> Memory high watermark set to 4761 MiB (4992857702 bytes) of 7935 MiB (8321429504 bytes) total[0m
+rabbit-1  | 2026-12-01 20:18:07.554486+00:00 [info] <0.818.0> Enabling free disk space monitoring (disk free space: 924533657600, total memory: 8321429504)[0m
+rabbit-1  | 2026-12-01 20:18:07.554503+00:00 [info] <0.818.0> Disk free limit set to 50MB[0m
+rabbit-1  | 2026-12-01 20:18:07.555028+00:00 [info] <0.209.0> Running boot step auth_backend_plugins_check defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.555044+00:00 [info] <0.209.0> Running boot step codec_correctness_check defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.555051+00:00 [info] <0.209.0> Running boot step external_infrastructure defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.555060+00:00 [info] <0.209.0> Running boot step rabbit_event defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.555099+00:00 [info] <0.209.0> Running boot step rabbit_auth_mechanism_amqplain defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.555118+00:00 [info] <0.209.0> Running boot step rabbit_auth_mechanism_anonymous defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.555142+00:00 [info] <0.209.0> Running boot step rabbit_auth_mechanism_cr_demo defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.555153+00:00 [info] <0.209.0> Running boot step rabbit_auth_mechanism_plain defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.555173+00:00 [info] <0.209.0> Running boot step rabbit_exchange_type_direct defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.555183+00:00 [info] <0.209.0> Running boot step rabbit_exchange_type_fanout defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.555208+00:00 [info] <0.209.0> Running boot step rabbit_exchange_type_headers defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.555233+00:00 [info] <0.209.0> Running boot step rabbit_exchange_type_local_random defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.555252+00:00 [info] <0.209.0> Running boot step rabbit_exchange_type_modulus_hash defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.555265+00:00 [info] <0.209.0> Running boot step rabbit_exchange_type_topic defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.555274+00:00 [info] <0.209.0> Running boot step rabbit_priority_queue defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.555284+00:00 [info] <0.209.0> Priority queues enabled, real BQ is rabbit_variable_queue[0m
+rabbit-1  | 2026-12-01 20:18:07.555302+00:00 [info] <0.209.0> Running boot step kernel_ready defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.555307+00:00 [info] <0.209.0> Running boot step pg_local_amqp091_connection defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.558730+00:00 [info] <0.209.0> Running boot step pg_local_non_amqp_connection defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.558768+00:00 [info] <0.209.0> Running boot step pg_local_amqp091_channel defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.558804+00:00 [info] <0.209.0> Running boot step pg_local_amqp_connection defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.558829+00:00 [info] <0.209.0> Running boot step pg_local_amqp_session defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.558886+00:00 [info] <0.209.0> Running boot step rabbit_sysmon_minder defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.558977+00:00 [info] <0.209.0> Running boot step rabbit_epmd_monitor defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.559380+00:00 [info] <0.829.0> epmd monitor knows us, inter-node communication (distribution) port: 25672[0m
+rabbit-1  | 2026-12-01 20:18:07.559424+00:00 [info] <0.209.0> Running boot step guid_generator defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.560119+00:00 [info] <0.209.0> Running boot step rabbit_node_monitor defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.560150+00:00 [info] <0.833.0> Starting rabbit_node_monitor[0m
+rabbit-1  | 2026-12-01 20:18:07.560171+00:00 [info] <0.209.0> Running boot step delegate_sup defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.560362+00:00 [info] <0.209.0> Running boot step rabbit_chaos defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.560405+00:00 [info] <0.209.0> Running boot step rabbit_fifo_dlx_sup defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.560432+00:00 [info] <0.209.0> Running boot step core_initialized defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.560441+00:00 [info] <0.209.0> Running boot step rabbit_channel_tracking_handler defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.560474+00:00 [info] <0.209.0> Running boot step rabbit_classic_queue_type defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.560496+00:00 [info] <0.209.0> Running boot step rabbit_classic_queue defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.560522+00:00 [info] <0.209.0> Running boot step rabbit_connection_tracking_handler defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.560540+00:00 [info] <0.209.0> Running boot step rabbit_definitions_hashing defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.560562+00:00 [info] <0.209.0> Running boot step rabbit_exchange_parameters defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.560907+00:00 [info] <0.209.0> Running boot step rabbit_policies defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.560993+00:00 [info] <0.209.0> Running boot step rabbit_quorum_queue_type defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.561009+00:00 [info] <0.209.0> Running boot step rabbit_stream_queue defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.561025+00:00 [info] <0.209.0> Running boot step rabbit_policy defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.561041+00:00 [info] <0.209.0> Running boot step rabbit_quorum_event_subscriber defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.561068+00:00 [info] <0.209.0> Running boot step rabbit_quorum_queue defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.561217+00:00 [info] <0.209.0> Running boot step quorum_memory_alarm_handler defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.561233+00:00 [info] <0.209.0> Running boot step rabbit_stream_coordinator defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.561333+00:00 [info] <0.209.0> Running boot step rabbit_vhost_limit defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.561356+00:00 [info] <0.209.0> Running boot step rabbit_mgmt_reset_handler defined by app rabbitmq_management[0m
+rabbit-1  | 2026-12-01 20:18:07.561376+00:00 [info] <0.209.0> Running boot step rabbit_mgmt_db_handler defined by app rabbitmq_management_agent[0m
+rabbit-1  | 2026-12-01 20:18:07.561388+00:00 [info] <0.209.0> Management plugin: using rates mode 'basic'[0m
+rabbit-1  | 2026-12-01 20:18:07.561458+00:00 [info] <0.209.0> Running boot step recovery defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.561495+00:00 [info] <0.209.0> Running boot step channel_interceptor_priorities_check defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.561508+00:00 [info] <0.209.0> Running boot step rabbit_sole_conn defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.561562+00:00 [info] <0.209.0> Running boot step rabbit_observer_cli defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.561574+00:00 [info] <0.209.0> Running boot step rabbit_core_metrics_gc defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.561597+00:00 [info] <0.209.0> Running boot step background_gc defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.561624+00:00 [info] <0.209.0> Running boot step prevent_startup_if_node_was_reset defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.561637+00:00 [info] <0.209.0> Running boot step empty_db_check defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.561665+00:00 [info] <0.209.0> Will seed default virtual host and user...[0m
+rabbit-1  | 2026-12-01 20:18:07.561717+00:00 [info] <0.209.0> Adding vhost '/' (description: 'Default virtual host', tags: [])[0m
+rabbit-1  | 2026-12-01 20:18:07.563929+00:00 [info] <0.866.0> Making sure data directory '/var/lib/rabbitmq/mnesia/rabbit@4c7b6b651874/msg_stores/vhosts/628WB79CIFDYO9LJI6DKMI09L' for vhost '/' exists[0m
+rabbit-1  | 2026-12-01 20:18:07.564316+00:00 [info] <0.866.0> Setting segment_entry_count for vhost '/' with 0 queues to '2048'[0m
+rabbit-1  | 2026-12-01 20:18:07.567809+00:00 [info] <0.866.0> Starting message stores for vhost '/'[0m
+rabbit-1  | 2026-12-01 20:18:07.568264+00:00 [info] <0.866.0> Started message store of type transient for vhost '/'[0m
+rabbit-1  | [38;5;214m2026-12-01 20:18:07.575513+00:00 [warning] <0.878.0> Message store "628WB79CIFDYO9LJI6DKMI09L/msg_store_persistent": rebuilding indices from scratch[0m
+rabbit-1  | 2026-12-01 20:18:07.575835+00:00 [info] <0.866.0> Started message store of type persistent for vhost '/'[0m
+rabbit-1  | 2026-12-01 20:18:07.575870+00:00 [info] <0.866.0> Recovering 0 queues of type rabbit_classic_queue took 10ms[0m
+rabbit-1  | 2026-12-01 20:18:07.575885+00:00 [info] <0.866.0> Recovering 0 queues of type rabbit_quorum_queue took 0ms[0m
+rabbit-1  | 2026-12-01 20:18:07.575897+00:00 [info] <0.866.0> Recovering 0 queues of type rabbit_stream_queue took 0ms[0m
+rabbit-1  | 2026-12-01 20:18:07.576299+00:00 [info] <0.209.0> Created user 'skitrak'[0m
+rabbit-1  | 2026-12-01 20:18:07.582730+00:00 [info] <0.209.0> Successfully set user tags for user 'skitrak' to [<<"administrator">>][0m
+rabbit-1  | 2026-12-01 20:18:07.585839+00:00 [info] <0.209.0> Successfully set permissions for user 'skitrak' in virtual host '/' to '.*', '.*', '.*'[0m
+rabbit-1  | 2026-12-01 20:18:07.585864+00:00 [info] <0.209.0> Running boot step rabbit_observer_cli_classic_queues defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.585883+00:00 [info] <0.209.0> Running boot step rabbit_observer_cli_quorum_queues defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.585901+00:00 [info] <0.209.0> Running boot step routing_ready defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.585913+00:00 [info] <0.209.0> Running boot step pre_flight defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.585926+00:00 [info] <0.209.0> Running boot step direct_client defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.585966+00:00 [info] <0.209.0> Running boot step cluster_tags defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.586456+00:00 [info] <0.209.0> Running boot step rabbit_management_load_definitions defined by app rabbitmq_management[0m
+rabbit-1  | 2026-12-01 20:18:07.586467+00:00 [info] <0.209.0> Running boot step notify_cluster defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.586481+00:00 [info] <0.209.0> Running boot step networking defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.586488+00:00 [info] <0.209.0> Running boot step rabbit_quorum_queue_periodic_membership_reconciliation defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.586530+00:00 [info] <0.209.0> Running boot step definition_import_worker_pool defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.586544+00:00 [info] <0.544.0> Starting worker pool 'definition_import_pool' with 12 processes in it[0m
+rabbit-1  | 2026-12-01 20:18:07.586756+00:00 [info] <0.209.0> Running boot step cluster_name defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.586794+00:00 [info] <0.209.0> Initialising internal cluster ID to 'rabbitmq-cluster-id-WzsoYyyGtoNT-6_e_pyFcw'[0m
+rabbit-1  | 2026-12-01 20:18:07.587114+00:00 [info] <0.209.0> Running boot step virtual_host_reconciliation defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.587140+00:00 [info] <0.209.0> Running boot step logger_exchange defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.587426+00:00 [info] <0.209.0> Running boot step queue_type_registrations defined by app rabbit[0m
+rabbit-1  | 2026-12-01 20:18:07.587467+00:00 [info] <0.913.0> Resetting node maintenance status[0m
+rabbit-1  | [38;5;214m2026-12-01 20:18:07.591283+00:00 [warning] <0.933.0> Deprecated features: `management_metrics_collection`: Feature `management_metrics_collection` is deprecated.[0m
+rabbit-1  | [38;5;214m2026-12-01 20:18:07.591283+00:00 [warning] <0.933.0> By default, this feature can still be used for now.[0m
+rabbit-1  | [38;5;214m2026-12-01 20:18:07.591283+00:00 [warning] <0.933.0> Its use will not be permitted by default in a future minor RabbitMQ version and the feature will be removed from a future major RabbitMQ version; actual versions to be determined.[0m
+rabbit-1  | [38;5;214m2026-12-01 20:18:07.591283+00:00 [warning] <0.933.0> To continue using this feature when it is not permitted by default, set the following parameter in your configuration:[0m
+rabbit-1  | [38;5;214m2026-12-01 20:18:07.591283+00:00 [warning] <0.933.0>     "deprecated_features.permit.management_metrics_collection = true"[0m
+rabbit-1  | [38;5;214m2026-12-01 20:18:07.591283+00:00 [warning] <0.933.0> To test RabbitMQ as if the feature was removed, set this in your configuration:[0m
+rabbit-1  | [38;5;214m2026-12-01 20:18:07.591283+00:00 [warning] <0.933.0>     "deprecated_features.permit.management_metrics_collection = false"[0m
+rabbit-1  | 2026-12-01 20:18:07.601308+00:00 [info] <0.969.0> Prometheus metrics: HTTP (non-TLS) listener started on port 15692[0m
+rabbit-1  | 2026-12-01 20:18:07.602670+00:00 [info] <0.997.0> Management plugin: HTTP (non-TLS) listener started on port 15672[0m
+rabbit-1  | 2026-12-01 20:18:07.602710+00:00 [info] <0.1025.0> Statistics database started.[0m
+rabbit-1  | 2026-12-01 20:18:07.602727+00:00 [info] <0.1024.0> Starting worker pool 'management_worker_pool' with 3 processes in it[0m
+rabbit-1  | 2026-12-01 20:18:07.602863+00:00 [info] <0.913.0> Ready to start client connection listeners[0m
+rabbit-1  | 2026-12-01 20:18:07.603370+00:00 [info] <0.1049.0> started TCP listener on [::]:5672[0m
+rabbit-1  |  completed with 4 plugins.
+rabbit-1  | 2026-12-01 20:18:07.638982+00:00 [info] <0.913.0> Server startup complete; 4 plugins started.[0m
+rabbit-1  | 2026-12-01 20:18:07.638982+00:00 [info] <0.913.0>  * rabbitmq_management[0m
+rabbit-1  | 2026-12-01 20:18:07.638982+00:00 [info] <0.913.0>  * rabbitmq_prometheus[0m
+rabbit-1  | 2026-12-01 20:18:07.638982+00:00 [info] <0.913.0>  * rabbitmq_management_agent[0m
+rabbit-1  | 2026-12-01 20:18:07.638982+00:00 [info] <0.913.0>  * rabbitmq_web_dispatch[0m
+rabbit-1  | 2026-12-01 20:18:07.797890+00:00 [info] <0.10.0> Time to start RabbitMQ: 1333 ms[0m
+rabbit-1  | 2026-12-01 20:18:10.022421+00:00 [info] <0.1059.0> accepting AMQP connection 172.20.0.4:60942 -> 172.20.0.2:5672[0m
+rabbit-1  | 2026-12-01 20:18:10.023134+00:00 [info] <0.1063.0> accepting AMQP connection 172.20.0.5:45026 -> 172.20.0.2:5672[0m
+rabbit-1  | 2026-12-01 20:18:10.042182+00:00 [info] <0.1059.0> connection 172.20.0.4:60942 -> 172.20.0.2:5672 has a client-provided name: skitrak-ingest-leaderboard[0m
+rabbit-1  | 2026-12-01 20:18:10.042348+00:00 [info] <0.1059.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:10.043617+00:00 [info] <0.1063.0> connection 172.20.0.5:45026 -> 172.20.0.2:5672 has a client-provided name: skitrak-ingest-leaderboard[0m
+rabbit-1  | 2026-12-01 20:18:10.043826+00:00 [info] <0.1063.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:10.044725+00:00 [info] <0.1059.0> connection 172.20.0.4:60942 -> 172.20.0.2:5672 - skitrak-ingest-leaderboard: user 'skitrak' authenticated and granted access to vhost '/'[0m
+rabbit-1  | 2026-12-01 20:18:10.047559+00:00 [info] <0.1063.0> connection 172.20.0.5:45026 -> 172.20.0.2:5672 - skitrak-ingest-leaderboard: user 'skitrak' authenticated and granted access to vhost '/'[0m
+rabbit-1  | [38;5;160m2026-12-01 20:18:10.061533+00:00 [error] <0.1094.0> Channel error on connection <0.1059.0> (172.20.0.4:60942 -> 172.20.0.2:5672, vhost: '/', user: 'skitrak'), channel 2:[0m
+rabbit-1  | [38;5;160m2026-12-01 20:18:10.061533+00:00 [error] <0.1094.0> operation queue.declare caused a channel exception not_found: no queue 'skitrak.leaderboard.snapshots' in vhost '/'[0m
+rabbit-1  | 2026-12-01 20:18:10.064904+00:00 [info] <0.1059.0> closing AMQP connection (172.20.0.4:60942 -> 172.20.0.2:5672 - skitrak-ingest-leaderboard, vhost: '/', user: 'skitrak', duration: '47ms')[0m
+rabbit-1  | 2026-12-01 20:18:10.073664+00:00 [info] <0.1105.0> accepting AMQP connection 172.20.0.5:45040 -> 172.20.0.2:5672[0m
+rabbit-1  | 2026-12-01 20:18:10.074390+00:00 [info] <0.1105.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:10.074989+00:00 [info] <0.1105.0> connection 172.20.0.5:45040 -> 172.20.0.2:5672: user 'skitrak' authenticated and granted access to vhost '/'[0m
+rabbit-1  | 2026-12-01 20:18:10.127152+00:00 [info] <0.1271.0> accepting AMQP connection 172.20.0.4:60952 -> 172.20.0.2:5672[0m
+rabbit-1  | 2026-12-01 20:18:10.128348+00:00 [info] <0.1271.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:10.128705+00:00 [info] <0.1271.0> connection 172.20.0.4:60952 -> 172.20.0.2:5672: user 'skitrak' authenticated and granted access to vhost '/'[0m
+rabbit-1  | [38;5;160m2026-12-01 20:18:10.297401+00:00 [error] <0.1407.0> Channel error on connection <0.1063.0> (172.20.0.5:45026 -> 172.20.0.2:5672, vhost: '/', user: 'skitrak'), channel 2:[0m
+rabbit-1  | [38;5;160m2026-12-01 20:18:10.297401+00:00 [error] <0.1407.0> operation queue.declare caused a channel exception not_found: no queue 'skitrak.leaderboard.snapshots' in vhost '/'[0m
+rabbit-1  | 2026-12-01 20:18:10.300090+00:00 [info] <0.1063.0> closing AMQP connection (172.20.0.5:45026 -> 172.20.0.2:5672 - skitrak-ingest-leaderboard, vhost: '/', user: 'skitrak', duration: '281ms')[0m
+rabbit-1  | 2026-12-01 20:18:10.558297+00:00 [info] <0.1418.0> accepting AMQP connection 172.20.0.6:56404 -> 172.20.0.2:5672[0m
+rabbit-1  | 2026-12-01 20:18:10.564318+00:00 [info] <0.1418.0> connection 172.20.0.6:56404 -> 172.20.0.2:5672 has a client-provided name: skitrak-consumer-v3[0m
+rabbit-1  | 2026-12-01 20:18:10.564373+00:00 [info] <0.1418.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:10.565453+00:00 [info] <0.1418.0> connection 172.20.0.6:56404 -> 172.20.0.2:5672 - skitrak-consumer-v3: user 'skitrak' authenticated and granted access to vhost '/'[0m
+rabbit-1  | 2026-12-01 20:18:13.066398+00:00 [info] <0.1489.0> accepting AMQP connection 172.20.0.4:56804 -> 172.20.0.2:5672[0m
+rabbit-1  | 2026-12-01 20:18:13.067475+00:00 [info] <0.1489.0> connection 172.20.0.4:56804 -> 172.20.0.2:5672 has a client-provided name: skitrak-ingest-leaderboard[0m
+rabbit-1  | 2026-12-01 20:18:13.067529+00:00 [info] <0.1489.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:13.067984+00:00 [info] <0.1489.0> connection 172.20.0.4:56804 -> 172.20.0.2:5672 - skitrak-ingest-leaderboard: user 'skitrak' authenticated and granted access to vhost '/'[0m
+rabbit-1  | 2026-12-01 20:18:13.304139+00:00 [info] <0.1518.0> accepting AMQP connection 172.20.0.5:51414 -> 172.20.0.2:5672[0m
+rabbit-1  | 2026-12-01 20:18:13.305684+00:00 [info] <0.1518.0> connection 172.20.0.5:51414 -> 172.20.0.2:5672 has a client-provided name: skitrak-ingest-leaderboard[0m
+rabbit-1  | 2026-12-01 20:18:13.305811+00:00 [info] <0.1518.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:13.306611+00:00 [info] <0.1518.0> connection 172.20.0.5:51414 -> 172.20.0.2:5672 - skitrak-ingest-leaderboard: user 'skitrak' authenticated and granted access to vhost '/'[0m
+rabbit-1  | 2026-12-01 20:18:13.812804+00:00 [info] <0.1546.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:13.890733+00:00 [info] <0.1418.0> closing AMQP connection (172.20.0.6:56404 -> 172.20.0.2:5672 - skitrak-consumer-v3, vhost: '/', user: 'skitrak', duration: '3s')[0m
+rabbit-1  | 2026-12-01 20:18:14.078074+00:00 [info] <0.1576.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:14.341445+00:00 [info] <0.1579.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:14.603240+00:00 [info] <0.1582.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:14.864953+00:00 [info] <0.1585.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:15.124408+00:00 [info] <0.1588.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:15.383662+00:00 [info] <0.1595.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:15.640745+00:00 [info] <0.1598.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:15.902320+00:00 [info] <0.1601.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:16.166647+00:00 [info] <0.1604.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:16.432580+00:00 [info] <0.1607.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:16.689306+00:00 [info] <0.1610.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:16.949205+00:00 [info] <0.1613.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:17.206221+00:00 [info] <0.1616.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:17.463600+00:00 [info] <0.1619.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:17.725727+00:00 [info] <0.1626.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:17.727777+00:00 [info] <0.1629.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:18.068365+00:00 [info] <0.1634.0> accepting AMQP connection 172.20.0.6:35344 -> 172.20.0.2:5672[0m
+rabbit-1  | 2026-12-01 20:18:18.074108+00:00 [info] <0.1634.0> connection 172.20.0.6:35344 -> 172.20.0.2:5672 has a client-provided name: skitrak-consumer-v3[0m
+rabbit-1  | 2026-12-01 20:18:18.074171+00:00 [info] <0.1634.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:18.074984+00:00 [info] <0.1634.0> connection 172.20.0.6:35344 -> 172.20.0.2:5672 - skitrak-consumer-v3: user 'skitrak' authenticated and granted access to vhost '/'[0m
+rabbit-1  | 2026-12-01 20:18:18.745213+00:00 [info] <0.1701.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:19.009470+00:00 [info] <0.1704.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:19.273116+00:00 [info] <0.1707.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:19.534613+00:00 [info] <0.1710.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:19.797850+00:00 [info] <0.1713.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:20.056597+00:00 [info] <0.1720.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:20.322541+00:00 [info] <0.1723.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:20.585330+00:00 [info] <0.1726.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:20.847314+00:00 [info] <0.1729.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:21.107490+00:00 [info] <0.1732.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:21.368969+00:00 [info] <0.1735.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:21.633188+00:00 [info] <0.1738.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:21.890396+00:00 [info] <0.1741.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:22.146055+00:00 [info] <0.1744.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:22.408638+00:00 [info] <0.1751.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:22.673591+00:00 [info] <0.1754.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:33.026642+00:00 [info] <0.1773.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:18:33.034002+00:00 [info] <0.1776.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:19:04.373919+00:00 [info] <0.1837.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:19:04.635803+00:00 [info] <0.1840.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:19:04.903589+00:00 [info] <0.1843.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:19:05.164476+00:00 [info] <0.1850.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:19:05.429723+00:00 [info] <0.1853.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:19:05.690571+00:00 [info] <0.1856.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:19:05.950582+00:00 [info] <0.1859.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:19:06.216271+00:00 [info] <0.1862.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:19:06.474749+00:00 [info] <0.1865.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:19:06.738717+00:00 [info] <0.1868.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:19:06.996296+00:00 [info] <0.1871.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:19:07.258205+00:00 [info] <0.1874.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:19:07.520952+00:00 [info] <0.1881.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:19:07.784710+00:00 [info] <0.1886.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-01 20:19:07.796860+00:00 [info] <0.1889.0> User 'skitrak' authenticated successfully[0m

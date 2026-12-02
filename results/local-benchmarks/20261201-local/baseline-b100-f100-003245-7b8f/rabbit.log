@@ -1,0 +1,1158 @@
+rabbit-1  | 2026-12-02 00:32:47.056133+00:00 [notice] <0.500.0> Application syslog exited with reason: stopped
+rabbit-1  | 2026-12-02 00:32:47.058223+00:00 [notice] <0.209.0> Logging: switching to configured handler(s); following messages may not be visible in this log output
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.058519+00:00 [notice] <0.209.0> Logging: configured log handlers are now ACTIVE[0m
+rabbit-1  | 2026-12-02 00:32:47.061187+00:00 [info] <0.209.0> ra: starting system coordination[0m
+rabbit-1  | 2026-12-02 00:32:47.061212+00:00 [info] <0.209.0> starting Ra system: coordination in directory: /var/lib/rabbitmq/mnesia/rabbit@2f6eb69c9262/coordination/rabbit@2f6eb69c9262[0m
+rabbit-1  | 2026-12-02 00:32:47.063895+00:00 [info] <0.506.0> ra_coordination_log_ets: in system coordination initialising. Mem table opts: [set,{write_concurrency,auto},public,{compressed,false}][0m
+rabbit-1  | 2026-12-02 00:32:47.080324+00:00 [info] <0.512.0> ra system 'coordination' running pre init for 0 registered servers[0m
+rabbit-1  | 2026-12-02 00:32:47.081056+00:00 [info] <0.513.0> ra: meta data store initialised for system coordination. 0 record(s) recovered[0m
+rabbit-1  | 2026-12-02 00:32:47.082689+00:00 [info] <0.519.0> segment_writer: upgrading segment file names to new format in dirctory /var/lib/rabbitmq/mnesia/rabbit@2f6eb69c9262/coordination/rabbit@2f6eb69c9262[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.087452+00:00 [notice] <0.521.0> WAL in coordination initialising with name ra_coordination_log_wal[0m
+rabbit-1  | 2026-12-02 00:32:47.091204+00:00 [info] <0.209.0> ra: starting system quorum_queues[0m
+rabbit-1  | 2026-12-02 00:32:47.091217+00:00 [info] <0.209.0> starting Ra system: quorum_queues in directory: /var/lib/rabbitmq/mnesia/rabbit@2f6eb69c9262/quorum/rabbit@2f6eb69c9262[0m
+rabbit-1  | 2026-12-02 00:32:47.091380+00:00 [info] <0.525.0> ra_log_ets: in system quorum_queues initialising. Mem table opts: [set,{write_concurrency,auto},public,{compressed,true}][0m
+rabbit-1  | 2026-12-02 00:32:47.091620+00:00 [info] <0.529.0> ra system 'quorum_queues' running pre init for 0 registered servers[0m
+rabbit-1  | 2026-12-02 00:32:47.091729+00:00 [info] <0.530.0> ra: meta data store initialised for system quorum_queues. 0 record(s) recovered[0m
+rabbit-1  | 2026-12-02 00:32:47.091779+00:00 [info] <0.536.0> segment_writer: upgrading segment file names to new format in dirctory /var/lib/rabbitmq/mnesia/rabbit@2f6eb69c9262/quorum/rabbit@2f6eb69c9262[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.092134+00:00 [notice] <0.538.0> WAL in quorum_queues initialising with name ra_log_wal[0m
+rabbit-1  | 2026-12-02 00:32:47.093458+00:00 [info] <0.540.0> ra_system_recover: ra system 'quorum_queues' server recovery strategy rabbit_quorum_queue:system_recover[0m
+rabbit-1  | 2026-12-02 00:32:47.093486+00:00 [info] <0.540.0> [rabbit_quorum_queue:system_recover/1] rabbit not booted, skipping queue recovery[0m
+rabbit-1  | 2026-12-02 00:32:47.093528+00:00 [info] <0.209.0> ra: starting system coordination[0m
+rabbit-1  | 2026-12-02 00:32:47.093540+00:00 [info] <0.209.0> starting Ra system: coordination in directory: /var/lib/rabbitmq/mnesia/rabbit@2f6eb69c9262/coordination/rabbit@2f6eb69c9262[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.139453+00:00 [notice] <0.542.0> RabbitMQ metadata store: candidate -> leader in term: 1 machine version: 4, last applied 0[0m
+rabbit-1  | 2026-12-02 00:32:47.139745+00:00 [info] <0.209.0> [0m
+rabbit-1  | 2026-12-02 00:32:47.139745+00:00 [info] <0.209.0>  Starting RabbitMQ 4.4.0 on Erlang 29.1.2 [jit][0m
+rabbit-1  | 2026-12-02 00:32:47.139745+00:00 [info] <0.209.0>  Copyright (c) 2007-2026 Broadcom Inc and/or its subsidiaries[0m
+rabbit-1  | 2026-12-02 00:32:47.139745+00:00 [info] <0.209.0>  Licensed under the MPL 2.0. Website: https://rabbitmq.com[0m
+rabbit-1  | 
+rabbit-1  |   ##  ##      RabbitMQ 4.4.0
+rabbit-1  |   ##  ##
+rabbit-1  |   ##########  Copyright (c) 2007-2026 Broadcom Inc and/or its subsidiaries
+rabbit-1  |   ######  ##
+rabbit-1  |   ##########  Licensed under the MPL 2.0. Website: https://rabbitmq.com
+rabbit-1  | 
+rabbit-1  |   Erlang:      29.1.2 [jit]
+rabbit-1  |   TLS Library: OpenSSL - OpenSSL 3.5.9 29 Sep 2026
+rabbit-1  |   Release series support status: see https://www.rabbitmq.com/release-information
+rabbit-1  | 
+rabbit-1  |   Doc guides:  https://www.rabbitmq.com/docs
+rabbit-1  |   Support:     https://www.rabbitmq.com/docs/contact
+rabbit-1  |   Tutorials:   https://www.rabbitmq.com/tutorials
+rabbit-1  |   Monitoring:  https://www.rabbitmq.com/docs/monitoring
+rabbit-1  |   Upgrading:   https://www.rabbitmq.com/docs/upgrade
+rabbit-1  | 
+rabbit-1  |   Logs: <stdout>
+rabbit-1  | 
+rabbit-1  |   Config file(s): /etc/rabbitmq/conf.d/10-defaults.conf
+rabbit-1  |                   /etc/rabbitmq/conf.d/30-benchmark.conf
+rabbit-1  | 
+rabbit-1  |   Starting broker...2026-12-02 00:32:47.141547+00:00 [info] <0.209.0> [0m
+rabbit-1  | 2026-12-02 00:32:47.141547+00:00 [info] <0.209.0>  node           : rabbit@2f6eb69c9262[0m
+rabbit-1  | 2026-12-02 00:32:47.141547+00:00 [info] <0.209.0>  home dir       : /var/lib/rabbitmq[0m
+rabbit-1  | 2026-12-02 00:32:47.141547+00:00 [info] <0.209.0>  config file(s) : /etc/rabbitmq/conf.d/10-defaults.conf[0m
+rabbit-1  | 2026-12-02 00:32:47.141547+00:00 [info] <0.209.0>                 : /etc/rabbitmq/conf.d/30-benchmark.conf[0m
+rabbit-1  | 2026-12-02 00:32:47.141547+00:00 [info] <0.209.0>  log(s)         : <stdout>[0m
+rabbit-1  | 2026-12-02 00:32:47.141547+00:00 [info] <0.209.0>  data dir       : /var/lib/rabbitmq/mnesia/rabbit@2f6eb69c9262[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.192407+00:00 [notice] <0.545.0> Feature flags: attempt to enable `detailed_queues_endpoint`...[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.194640+00:00 [notice] <0.545.0> Feature flags: `detailed_queues_endpoint` enabled[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.194660+00:00 [notice] <0.545.0> Feature flags: attempt to enable `khepri_db`...[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.210024+00:00 [notice] <0.545.0> Feature flags: `khepri_db` enabled[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.210039+00:00 [notice] <0.545.0> Feature flags: attempt to enable `message_containers_deaths_v2`...[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.212384+00:00 [notice] <0.545.0> Feature flags: `message_containers_deaths_v2` enabled[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.212398+00:00 [notice] <0.545.0> Feature flags: attempt to enable `quorum_queue_non_voters`...[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.214857+00:00 [notice] <0.545.0> Feature flags: `quorum_queue_non_voters` enabled[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.214871+00:00 [notice] <0.545.0> Feature flags: attempt to enable `rabbit_exchange_type_local_random`...[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.217706+00:00 [notice] <0.545.0> Feature flags: `rabbit_exchange_type_local_random` enabled[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.217722+00:00 [notice] <0.545.0> Feature flags: attempt to enable `rabbitmq_4.0.0`...[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.220308+00:00 [notice] <0.545.0> Feature flags: `rabbitmq_4.0.0` enabled[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.220319+00:00 [notice] <0.545.0> Feature flags: attempt to enable `rabbitmq_4.1.0`...[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.222674+00:00 [notice] <0.545.0> Feature flags: `rabbitmq_4.1.0` enabled[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.222687+00:00 [notice] <0.545.0> Feature flags: attempt to enable `rabbitmq_4.2.0`...[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.225637+00:00 [notice] <0.545.0> Feature flags: `rabbitmq_4.2.0` enabled[0m
+rabbit-1  | 2026-12-02 00:32:47.226897+00:00 [info] <0.209.0> Running boot step pre_boot defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.226920+00:00 [info] <0.209.0> Running boot step rabbit_global_counters defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.227053+00:00 [info] <0.209.0> Running boot step rabbit_osiris_metrics defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.227088+00:00 [info] <0.209.0> Running boot step rabbit_core_metrics defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.227384+00:00 [info] <0.209.0> Running boot step worker_pool defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.227420+00:00 [info] <0.544.0> Will use 12 processes for default worker pool[0m
+rabbit-1  | 2026-12-02 00:32:47.227435+00:00 [info] <0.544.0> Starting worker pool 'worker_pool' with 12 processes in it[0m
+rabbit-1  | 2026-12-02 00:32:47.229669+00:00 [info] <0.209.0> Running boot step rabbit_registry defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.229703+00:00 [info] <0.209.0> Running boot step database defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.229921+00:00 [info] <0.209.0> Peer discovery: configured backend: rabbit_peer_discovery_classic_config[0m
+rabbit-1  | 2026-12-02 00:32:47.229994+00:00 [info] <0.545.0> Feature flags: starting an unclustered node for the first time: all stable feature flags will be enabled by default[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.230123+00:00 [notice] <0.545.0> Feature flags: attempt to enable `tie_binding_to_dest_with_keep_while_cond`...[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.231057+00:00 [notice] <0.545.0> Feature flags: attempt to enable `rabbitmq_4.3.0`...[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.233432+00:00 [notice] <0.545.0> Feature flags: `rabbitmq_4.3.0` enabled[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.301267+00:00 [notice] <0.545.0> Feature flags: `tie_binding_to_dest_with_keep_while_cond` enabled[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.301293+00:00 [notice] <0.545.0> Feature flags: attempt to enable `track_qq_members_uids`...[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.303820+00:00 [notice] <0.545.0> Feature flags: `track_qq_members_uids` enabled[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.303854+00:00 [notice] <0.545.0> Feature flags: attempt to enable `rabbitmq_4.4.0`...[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.306467+00:00 [notice] <0.545.0> Feature flags: `rabbitmq_4.4.0` enabled[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.306497+00:00 [notice] <0.545.0> Feature flags: attempt to enable `topic_binding_projection_v5`...[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.307856+00:00 [notice] <0.545.0> Feature flags: attempt to enable `topic_binding_projection_v4`...[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.320910+00:00 [notice] <0.545.0> Feature flags: `topic_binding_projection_v4` enabled[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.325027+00:00 [notice] <0.545.0> Feature flags: `topic_binding_projection_v5` enabled[0m
+rabbit-1  | 2026-12-02 00:32:47.325098+00:00 [info] <0.209.0> DB: virgin node -> run peer discovery[0m
+rabbit-1  | [38;5;214m2026-12-02 00:32:47.325136+00:00 [warning] <0.209.0> Classic peer discovery backend: list of nodes does not contain the local node [][0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.325191+00:00 [notice] <0.209.0> Found the following metadata store members: [{rabbitmq_metadata,[0m
+rabbit-1  | [38;5;87m2026-12-02 00:32:47.325191+00:00 [notice] <0.209.0>                                               rabbit@2f6eb69c9262}][0m
+rabbit-1  | 2026-12-02 00:32:47.333546+00:00 [info] <0.209.0> Running boot step tracking_metadata_store defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.333579+00:00 [info] <0.811.0> Setting up a table for connection tracking on this node: tracked_connection[0m
+rabbit-1  | 2026-12-02 00:32:47.333595+00:00 [info] <0.811.0> Setting up a table for per-vhost connection counting on this node: tracked_connection_per_vhost[0m
+rabbit-1  | 2026-12-02 00:32:47.333618+00:00 [info] <0.811.0> Setting up a table for per-user connection counting on this node: tracked_connection_per_user[0m
+rabbit-1  | 2026-12-02 00:32:47.333640+00:00 [info] <0.811.0> Setting up a table for channel tracking on this node: tracked_channel[0m
+rabbit-1  | 2026-12-02 00:32:47.333650+00:00 [info] <0.811.0> Setting up a table for channel tracking on this node: tracked_channel_per_user[0m
+rabbit-1  | 2026-12-02 00:32:47.333674+00:00 [info] <0.209.0> Running boot step networking_metadata_store defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.333711+00:00 [info] <0.209.0> Running boot step feature_flags defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.333779+00:00 [info] <0.209.0> Running boot step rabbit_alarm defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.336753+00:00 [info] <0.816.0> Memory high watermark set to 4761 MiB (4992857702 bytes) of 7935 MiB (8321429504 bytes) total[0m
+rabbit-1  | 2026-12-02 00:32:47.337705+00:00 [info] <0.818.0> Enabling free disk space monitoring (disk free space: 924533440512, total memory: 8321429504)[0m
+rabbit-1  | 2026-12-02 00:32:47.337719+00:00 [info] <0.818.0> Disk free limit set to 50MB[0m
+rabbit-1  | 2026-12-02 00:32:47.338147+00:00 [info] <0.209.0> Running boot step auth_backend_plugins_check defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.338161+00:00 [info] <0.209.0> Running boot step codec_correctness_check defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.338172+00:00 [info] <0.209.0> Running boot step external_infrastructure defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.338184+00:00 [info] <0.209.0> Running boot step rabbit_event defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.338228+00:00 [info] <0.209.0> Running boot step rabbit_auth_mechanism_amqplain defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.338246+00:00 [info] <0.209.0> Running boot step rabbit_auth_mechanism_anonymous defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.338265+00:00 [info] <0.209.0> Running boot step rabbit_auth_mechanism_cr_demo defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.338286+00:00 [info] <0.209.0> Running boot step rabbit_auth_mechanism_plain defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.338303+00:00 [info] <0.209.0> Running boot step rabbit_exchange_type_direct defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.338325+00:00 [info] <0.209.0> Running boot step rabbit_exchange_type_fanout defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.338340+00:00 [info] <0.209.0> Running boot step rabbit_exchange_type_headers defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.338359+00:00 [info] <0.209.0> Running boot step rabbit_exchange_type_local_random defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.338370+00:00 [info] <0.209.0> Running boot step rabbit_exchange_type_modulus_hash defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.338387+00:00 [info] <0.209.0> Running boot step rabbit_exchange_type_topic defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.338395+00:00 [info] <0.209.0> Running boot step rabbit_priority_queue defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.338430+00:00 [info] <0.209.0> Priority queues enabled, real BQ is rabbit_variable_queue[0m
+rabbit-1  | 2026-12-02 00:32:47.338449+00:00 [info] <0.209.0> Running boot step kernel_ready defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.338455+00:00 [info] <0.209.0> Running boot step pg_local_amqp091_connection defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.341637+00:00 [info] <0.209.0> Running boot step pg_local_non_amqp_connection defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.341671+00:00 [info] <0.209.0> Running boot step pg_local_amqp091_channel defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.341707+00:00 [info] <0.209.0> Running boot step pg_local_amqp_connection defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.341729+00:00 [info] <0.209.0> Running boot step pg_local_amqp_session defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.341752+00:00 [info] <0.209.0> Running boot step rabbit_sysmon_minder defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.341791+00:00 [info] <0.209.0> Running boot step rabbit_epmd_monitor defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.342059+00:00 [info] <0.829.0> epmd monitor knows us, inter-node communication (distribution) port: 25672[0m
+rabbit-1  | 2026-12-02 00:32:47.342086+00:00 [info] <0.209.0> Running boot step guid_generator defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.342756+00:00 [info] <0.209.0> Running boot step rabbit_node_monitor defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.342786+00:00 [info] <0.833.0> Starting rabbit_node_monitor[0m
+rabbit-1  | 2026-12-02 00:32:47.342809+00:00 [info] <0.209.0> Running boot step delegate_sup defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.342971+00:00 [info] <0.209.0> Running boot step rabbit_chaos defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.342994+00:00 [info] <0.209.0> Running boot step rabbit_fifo_dlx_sup defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.343026+00:00 [info] <0.209.0> Running boot step core_initialized defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.343036+00:00 [info] <0.209.0> Running boot step rabbit_channel_tracking_handler defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.343055+00:00 [info] <0.209.0> Running boot step rabbit_classic_queue_type defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.343073+00:00 [info] <0.209.0> Running boot step rabbit_classic_queue defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.343087+00:00 [info] <0.209.0> Running boot step rabbit_connection_tracking_handler defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.343108+00:00 [info] <0.209.0> Running boot step rabbit_definitions_hashing defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.343121+00:00 [info] <0.209.0> Running boot step rabbit_exchange_parameters defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.343693+00:00 [info] <0.209.0> Running boot step rabbit_policies defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.343797+00:00 [info] <0.209.0> Running boot step rabbit_quorum_queue_type defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.343817+00:00 [info] <0.209.0> Running boot step rabbit_stream_queue defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.343831+00:00 [info] <0.209.0> Running boot step rabbit_policy defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.343844+00:00 [info] <0.209.0> Running boot step rabbit_quorum_event_subscriber defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.343868+00:00 [info] <0.209.0> Running boot step rabbit_quorum_queue defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.344022+00:00 [info] <0.209.0> Running boot step quorum_memory_alarm_handler defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.344038+00:00 [info] <0.209.0> Running boot step rabbit_stream_coordinator defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.344132+00:00 [info] <0.209.0> Running boot step rabbit_vhost_limit defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.344149+00:00 [info] <0.209.0> Running boot step rabbit_mgmt_reset_handler defined by app rabbitmq_management[0m
+rabbit-1  | 2026-12-02 00:32:47.344169+00:00 [info] <0.209.0> Running boot step rabbit_mgmt_db_handler defined by app rabbitmq_management_agent[0m
+rabbit-1  | 2026-12-02 00:32:47.344197+00:00 [info] <0.209.0> Management plugin: using rates mode 'basic'[0m
+rabbit-1  | 2026-12-02 00:32:47.344271+00:00 [info] <0.209.0> Running boot step recovery defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.344290+00:00 [info] <0.209.0> Running boot step channel_interceptor_priorities_check defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.344301+00:00 [info] <0.209.0> Running boot step rabbit_sole_conn defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.344355+00:00 [info] <0.209.0> Running boot step rabbit_observer_cli defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.344373+00:00 [info] <0.209.0> Running boot step rabbit_core_metrics_gc defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.344398+00:00 [info] <0.209.0> Running boot step background_gc defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.344417+00:00 [info] <0.209.0> Running boot step prevent_startup_if_node_was_reset defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.344428+00:00 [info] <0.209.0> Running boot step empty_db_check defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.344462+00:00 [info] <0.209.0> Will seed default virtual host and user...[0m
+rabbit-1  | 2026-12-02 00:32:47.344510+00:00 [info] <0.209.0> Adding vhost 'skitrak-a3' (description: 'Default virtual host', tags: [])[0m
+rabbit-1  | 2026-12-02 00:32:47.346617+00:00 [info] <0.866.0> Making sure data directory '/var/lib/rabbitmq/mnesia/rabbit@2f6eb69c9262/msg_stores/vhosts/8WO6VE3D2W437HI0BZ3F5XNUJ' for vhost 'skitrak-a3' exists[0m
+rabbit-1  | 2026-12-02 00:32:47.347024+00:00 [info] <0.866.0> Setting segment_entry_count for vhost 'skitrak-a3' with 0 queues to '2048'[0m
+rabbit-1  | 2026-12-02 00:32:47.350762+00:00 [info] <0.866.0> Starting message stores for vhost 'skitrak-a3'[0m
+rabbit-1  | 2026-12-02 00:32:47.351227+00:00 [info] <0.866.0> Started message store of type transient for vhost 'skitrak-a3'[0m
+rabbit-1  | [38;5;214m2026-12-02 00:32:47.358303+00:00 [warning] <0.878.0> Message store "8WO6VE3D2W437HI0BZ3F5XNUJ/msg_store_persistent": rebuilding indices from scratch[0m
+rabbit-1  | 2026-12-02 00:32:47.358602+00:00 [info] <0.866.0> Started message store of type persistent for vhost 'skitrak-a3'[0m
+rabbit-1  | 2026-12-02 00:32:47.358646+00:00 [info] <0.866.0> Recovering 0 queues of type rabbit_classic_queue took 10ms[0m
+rabbit-1  | 2026-12-02 00:32:47.358654+00:00 [info] <0.866.0> Recovering 0 queues of type rabbit_quorum_queue took 0ms[0m
+rabbit-1  | 2026-12-02 00:32:47.358669+00:00 [info] <0.866.0> Recovering 0 queues of type rabbit_stream_queue took 0ms[0m
+rabbit-1  | 2026-12-02 00:32:47.359083+00:00 [info] <0.209.0> Created user 'skitrak'[0m
+rabbit-1  | 2026-12-02 00:32:47.365705+00:00 [info] <0.209.0> Successfully set user tags for user 'skitrak' to [<<"administrator">>][0m
+rabbit-1  | 2026-12-02 00:32:47.369184+00:00 [info] <0.209.0> Successfully set permissions for user 'skitrak' in virtual host 'skitrak-a3' to '.*', '.*', '.*'[0m
+rabbit-1  | 2026-12-02 00:32:47.369203+00:00 [info] <0.209.0> Running boot step rabbit_observer_cli_classic_queues defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.369237+00:00 [info] <0.209.0> Running boot step rabbit_observer_cli_quorum_queues defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.369255+00:00 [info] <0.209.0> Running boot step routing_ready defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.369262+00:00 [info] <0.209.0> Running boot step pre_flight defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.369275+00:00 [info] <0.209.0> Running boot step direct_client defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.369343+00:00 [info] <0.209.0> Running boot step cluster_tags defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.370039+00:00 [info] <0.209.0> Running boot step rabbit_management_load_definitions defined by app rabbitmq_management[0m
+rabbit-1  | 2026-12-02 00:32:47.370049+00:00 [info] <0.209.0> Running boot step notify_cluster defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.370064+00:00 [info] <0.209.0> Running boot step networking defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.370071+00:00 [info] <0.209.0> Running boot step rabbit_quorum_queue_periodic_membership_reconciliation defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.370108+00:00 [info] <0.209.0> Running boot step definition_import_worker_pool defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.370121+00:00 [info] <0.544.0> Starting worker pool 'definition_import_pool' with 12 processes in it[0m
+rabbit-1  | 2026-12-02 00:32:47.370287+00:00 [info] <0.209.0> Running boot step cluster_name defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.370315+00:00 [info] <0.209.0> Initialising internal cluster ID to 'rabbitmq-cluster-id-lSozXrwwId4rNrG_OOYqBQ'[0m
+rabbit-1  | 2026-12-02 00:32:47.370667+00:00 [info] <0.209.0> Running boot step virtual_host_reconciliation defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.370709+00:00 [info] <0.209.0> Running boot step logger_exchange defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.370727+00:00 [info] <0.209.0> Running boot step queue_type_registrations defined by app rabbit[0m
+rabbit-1  | 2026-12-02 00:32:47.370775+00:00 [info] <0.913.0> Resetting node maintenance status[0m
+rabbit-1  | [38;5;214m2026-12-02 00:32:47.374539+00:00 [warning] <0.933.0> Deprecated features: `management_metrics_collection`: Feature `management_metrics_collection` is deprecated.[0m
+rabbit-1  | [38;5;214m2026-12-02 00:32:47.374539+00:00 [warning] <0.933.0> By default, this feature can still be used for now.[0m
+rabbit-1  | [38;5;214m2026-12-02 00:32:47.374539+00:00 [warning] <0.933.0> Its use will not be permitted by default in a future minor RabbitMQ version and the feature will be removed from a future major RabbitMQ version; actual versions to be determined.[0m
+rabbit-1  | [38;5;214m2026-12-02 00:32:47.374539+00:00 [warning] <0.933.0> To continue using this feature when it is not permitted by default, set the following parameter in your configuration:[0m
+rabbit-1  | [38;5;214m2026-12-02 00:32:47.374539+00:00 [warning] <0.933.0>     "deprecated_features.permit.management_metrics_collection = true"[0m
+rabbit-1  | [38;5;214m2026-12-02 00:32:47.374539+00:00 [warning] <0.933.0> To test RabbitMQ as if the feature was removed, set this in your configuration:[0m
+rabbit-1  | [38;5;214m2026-12-02 00:32:47.374539+00:00 [warning] <0.933.0>     "deprecated_features.permit.management_metrics_collection = false"[0m
+rabbit-1  | 2026-12-02 00:32:47.384257+00:00 [info] <0.969.0> Prometheus metrics: HTTP (non-TLS) listener started on port 15692[0m
+rabbit-1  | 2026-12-02 00:32:47.385501+00:00 [info] <0.997.0> Management plugin: HTTP (non-TLS) listener started on port 15672[0m
+rabbit-1  | 2026-12-02 00:32:47.385551+00:00 [info] <0.1025.0> Statistics database started.[0m
+rabbit-1  | 2026-12-02 00:32:47.385569+00:00 [info] <0.1024.0> Starting worker pool 'management_worker_pool' with 3 processes in it[0m
+rabbit-1  | 2026-12-02 00:32:47.385633+00:00 [info] <0.913.0> Ready to start client connection listeners[0m
+rabbit-1  | 2026-12-02 00:32:47.386061+00:00 [info] <0.1049.0> started TCP listener on [::]:5672[0m
+rabbit-1  | 2026-12-02 00:32:47.422387+00:00 [info] <0.913.0> Server startup complete; 4 plugins started.[0m
+rabbit-1  | 2026-12-02 00:32:47.422387+00:00 [info] <0.913.0>  * rabbitmq_management[0m
+rabbit-1  | 2026-12-02 00:32:47.422387+00:00 [info] <0.913.0>  * rabbitmq_prometheus[0m
+rabbit-1  | 2026-12-02 00:32:47.422387+00:00 [info] <0.913.0>  * rabbitmq_management_agent[0m
+rabbit-1  | 2026-12-02 00:32:47.422387+00:00 [info] <0.913.0>  * rabbitmq_web_dispatch[0m
+rabbit-1  |  completed with 4 plugins.
+rabbit-1  | 2026-12-02 00:32:47.571556+00:00 [info] <0.10.0> Time to start RabbitMQ: 1320 ms[0m
+rabbit-1  | 2026-12-02 00:32:49.788670+00:00 [info] <0.1059.0> accepting AMQP connection 172.20.0.5:38320 -> 172.20.0.3:5672[0m
+rabbit-1  | 2026-12-02 00:32:49.805327+00:00 [info] <0.1059.0> connection 172.20.0.5:38320 -> 172.20.0.3:5672 has a client-provided name: skitrak-ingest-leaderboard[0m
+rabbit-1  | 2026-12-02 00:32:49.805536+00:00 [info] <0.1059.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:32:49.807550+00:00 [info] <0.1059.0> connection 172.20.0.5:38320 -> 172.20.0.3:5672 - skitrak-ingest-leaderboard: user 'skitrak' authenticated and granted access to vhost 'skitrak-a3'[0m
+rabbit-1  | 2026-12-02 00:32:49.813674+00:00 [info] <0.1068.0> accepting AMQP connection 172.20.0.4:39506 -> 172.20.0.3:5672[0m
+rabbit-1  | [38;5;160m2026-12-02 00:32:49.828065+00:00 [error] <0.1081.0> Channel error on connection <0.1059.0> (172.20.0.5:38320 -> 172.20.0.3:5672, vhost: 'skitrak-a3', user: 'skitrak'), channel 2:[0m
+rabbit-1  | [38;5;160m2026-12-02 00:32:49.828065+00:00 [error] <0.1081.0> operation queue.declare caused a channel exception not_found: no queue 'skitrak.leaderboard.snapshots' in vhost 'skitrak-a3'[0m
+rabbit-1  | 2026-12-02 00:32:49.830891+00:00 [info] <0.1068.0> connection 172.20.0.4:39506 -> 172.20.0.3:5672 has a client-provided name: skitrak-ingest-leaderboard[0m
+rabbit-1  | 2026-12-02 00:32:49.830970+00:00 [info] <0.1068.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:32:49.830937+00:00 [info] <0.1059.0> closing AMQP connection (172.20.0.5:38320 -> 172.20.0.3:5672 - skitrak-ingest-leaderboard, vhost: 'skitrak-a3', user: 'skitrak', duration: '45ms')[0m
+rabbit-1  | 2026-12-02 00:32:49.833046+00:00 [info] <0.1068.0> connection 172.20.0.4:39506 -> 172.20.0.3:5672 - skitrak-ingest-leaderboard: user 'skitrak' authenticated and granted access to vhost 'skitrak-a3'[0m
+rabbit-1  | [38;5;160m2026-12-02 00:32:49.841837+00:00 [error] <0.1105.0> Channel error on connection <0.1068.0> (172.20.0.4:39506 -> 172.20.0.3:5672, vhost: 'skitrak-a3', user: 'skitrak'), channel 2:[0m
+rabbit-1  | [38;5;160m2026-12-02 00:32:49.841837+00:00 [error] <0.1105.0> operation queue.declare caused a channel exception not_found: no queue 'skitrak.leaderboard.snapshots' in vhost 'skitrak-a3'[0m
+rabbit-1  | 2026-12-02 00:32:49.843172+00:00 [info] <0.1113.0> accepting AMQP connection 172.20.0.5:38334 -> 172.20.0.3:5672[0m
+rabbit-1  | 2026-12-02 00:32:49.843853+00:00 [info] <0.1113.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:32:49.844273+00:00 [info] <0.1113.0> connection 172.20.0.5:38334 -> 172.20.0.3:5672: user 'skitrak' authenticated and granted access to vhost 'skitrak-a3'[0m
+rabbit-1  | 2026-12-02 00:32:49.845117+00:00 [info] <0.1068.0> closing AMQP connection (172.20.0.4:39506 -> 172.20.0.3:5672 - skitrak-ingest-leaderboard, vhost: 'skitrak-a3', user: 'skitrak', duration: '36ms')[0m
+rabbit-1  | 2026-12-02 00:32:49.897611+00:00 [info] <0.1282.0> accepting AMQP connection 172.20.0.4:39520 -> 172.20.0.3:5672[0m
+rabbit-1  | 2026-12-02 00:32:49.898284+00:00 [info] <0.1282.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:32:49.898633+00:00 [info] <0.1282.0> connection 172.20.0.4:39520 -> 172.20.0.3:5672: user 'skitrak' authenticated and granted access to vhost 'skitrak-a3'[0m
+rabbit-1  | 2026-12-02 00:32:50.293806+00:00 [info] <0.1418.0> accepting AMQP connection 172.20.0.6:34544 -> 172.20.0.3:5672[0m
+rabbit-1  | 2026-12-02 00:32:50.299445+00:00 [info] <0.1418.0> connection 172.20.0.6:34544 -> 172.20.0.3:5672 has a client-provided name: skitrak-consumer-v3[0m
+rabbit-1  | 2026-12-02 00:32:50.299501+00:00 [info] <0.1418.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:32:50.300499+00:00 [info] <0.1418.0> connection 172.20.0.6:34544 -> 172.20.0.3:5672 - skitrak-consumer-v3: user 'skitrak' authenticated and granted access to vhost 'skitrak-a3'[0m
+rabbit-1  | 2026-12-02 00:32:52.832643+00:00 [info] <0.1489.0> accepting AMQP connection 172.20.0.5:38338 -> 172.20.0.3:5672[0m
+rabbit-1  | 2026-12-02 00:32:52.833497+00:00 [info] <0.1489.0> connection 172.20.0.5:38338 -> 172.20.0.3:5672 has a client-provided name: skitrak-ingest-leaderboard[0m
+rabbit-1  | 2026-12-02 00:32:52.833549+00:00 [info] <0.1489.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:32:52.834070+00:00 [info] <0.1489.0> connection 172.20.0.5:38338 -> 172.20.0.3:5672 - skitrak-ingest-leaderboard: user 'skitrak' authenticated and granted access to vhost 'skitrak-a3'[0m
+rabbit-1  | 2026-12-02 00:32:52.846892+00:00 [info] <0.1514.0> accepting AMQP connection 172.20.0.4:39530 -> 172.20.0.3:5672[0m
+rabbit-1  | 2026-12-02 00:32:52.847588+00:00 [info] <0.1514.0> connection 172.20.0.4:39530 -> 172.20.0.3:5672 has a client-provided name: skitrak-ingest-leaderboard[0m
+rabbit-1  | 2026-12-02 00:32:52.847627+00:00 [info] <0.1514.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:32:52.847964+00:00 [info] <0.1514.0> connection 172.20.0.4:39530 -> 172.20.0.3:5672 - skitrak-ingest-leaderboard: user 'skitrak' authenticated and granted access to vhost 'skitrak-a3'[0m
+rabbit-1  | 2026-12-02 00:32:54.492951+00:00 [info] <0.1541.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:32:54.503482+00:00 [info] <0.1545.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:32:55.503833+00:00 [info] <0.1557.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:32:56.504342+00:00 [info] <0.1560.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:32:57.507433+00:00 [info] <0.1567.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:32:58.516494+00:00 [info] <0.1570.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:32:59.517519+00:00 [info] <0.1573.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:00.524064+00:00 [info] <0.1580.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:01.534394+00:00 [info] <0.1583.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:02.545616+00:00 [info] <0.1590.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:03.552955+00:00 [info] <0.1593.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:04.559994+00:00 [info] <0.1600.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:05.561473+00:00 [info] <0.1603.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:06.565334+00:00 [info] <0.1610.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:07.573580+00:00 [info] <0.1613.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:08.581669+00:00 [info] <0.1616.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:09.592683+00:00 [info] <0.1623.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:10.597113+00:00 [info] <0.1626.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:11.602903+00:00 [info] <0.1633.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:12.610941+00:00 [info] <0.1636.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:13.615309+00:00 [info] <0.1643.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:14.623492+00:00 [info] <0.1646.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:15.628506+00:00 [info] <0.1653.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:16.630739+00:00 [info] <0.1656.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:17.632470+00:00 [info] <0.1665.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:18.638401+00:00 [info] <0.1668.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:19.640780+00:00 [info] <0.1671.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:20.641880+00:00 [info] <0.1678.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:21.647098+00:00 [info] <0.1681.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:22.648603+00:00 [info] <0.1688.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:23.658232+00:00 [info] <0.1691.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:24.660384+00:00 [info] <0.1698.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:25.670721+00:00 [info] <0.1701.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:26.677749+00:00 [info] <0.1708.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:27.688352+00:00 [info] <0.1711.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:28.698544+00:00 [info] <0.1714.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:29.701335+00:00 [info] <0.1721.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:30.708546+00:00 [info] <0.1724.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:31.716472+00:00 [info] <0.1731.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:32.725562+00:00 [info] <0.1734.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:33.737213+00:00 [info] <0.1741.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:34.745594+00:00 [info] <0.1744.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:35.754058+00:00 [info] <0.1751.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:36.756879+00:00 [info] <0.1754.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:37.757993+00:00 [info] <0.1757.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:38.768262+00:00 [info] <0.1764.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:39.776076+00:00 [info] <0.1767.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:40.783497+00:00 [info] <0.1774.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:41.794103+00:00 [info] <0.1777.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:42.803482+00:00 [info] <0.1784.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:43.806200+00:00 [info] <0.1787.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:44.815487+00:00 [info] <0.1794.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:45.821034+00:00 [info] <0.1797.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:46.828178+00:00 [info] <0.1804.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:47.836314+00:00 [info] <0.1809.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:48.840729+00:00 [info] <0.1812.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:49.850507+00:00 [info] <0.1819.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:50.859385+00:00 [info] <0.1822.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:51.865850+00:00 [info] <0.1829.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:52.867300+00:00 [info] <0.1832.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:53.868714+00:00 [info] <0.1839.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:54.878619+00:00 [info] <0.1842.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:55.879308+00:00 [info] <0.1849.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:56.888770+00:00 [info] <0.1852.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:57.892121+00:00 [info] <0.1855.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:58.902572+00:00 [info] <0.1862.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:33:59.909870+00:00 [info] <0.1865.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:00.917692+00:00 [info] <0.1872.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:01.923786+00:00 [info] <0.1875.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:02.934180+00:00 [info] <0.1882.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:03.942648+00:00 [info] <0.1885.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:04.950609+00:00 [info] <0.1892.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:05.958609+00:00 [info] <0.1895.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:06.966472+00:00 [info] <0.1898.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:07.967607+00:00 [info] <0.1905.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:08.974646+00:00 [info] <0.1908.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:09.975346+00:00 [info] <0.1915.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:10.980520+00:00 [info] <0.1918.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:11.984731+00:00 [info] <0.1925.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:12.985021+00:00 [info] <0.1928.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:13.995341+00:00 [info] <0.1935.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:15.006606+00:00 [info] <0.1938.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:16.006479+00:00 [info] <0.1945.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:17.011934+00:00 [info] <0.1948.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:18.019878+00:00 [info] <0.1953.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:19.022420+00:00 [info] <0.1960.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:20.026260+00:00 [info] <0.1963.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:21.028537+00:00 [info] <0.1970.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:22.034657+00:00 [info] <0.1973.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:23.042636+00:00 [info] <0.1980.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:24.049878+00:00 [info] <0.1983.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:25.058972+00:00 [info] <0.1990.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:26.065212+00:00 [info] <0.1993.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:27.071282+00:00 [info] <0.1996.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:28.076529+00:00 [info] <0.2003.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:29.080756+00:00 [info] <0.2006.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:30.084265+00:00 [info] <0.2013.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:31.083174+00:00 [info] <0.2016.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:32.083998+00:00 [info] <0.2023.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:33.093046+00:00 [info] <0.2026.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:34.102474+00:00 [info] <0.2033.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:35.109657+00:00 [info] <0.2036.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:36.117250+00:00 [info] <0.2043.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:37.128330+00:00 [info] <0.2046.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:38.127735+00:00 [info] <0.2049.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:39.134461+00:00 [info] <0.2056.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:40.135746+00:00 [info] <0.2059.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:41.142545+00:00 [info] <0.2066.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:42.150455+00:00 [info] <0.2069.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:43.151364+00:00 [info] <0.2076.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:44.160132+00:00 [info] <0.2079.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:45.167379+00:00 [info] <0.2086.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:46.170507+00:00 [info] <0.2089.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:47.175166+00:00 [info] <0.2093.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:48.182539+00:00 [info] <0.2106.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:49.190415+00:00 [info] <0.2109.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:50.191809+00:00 [info] <0.2116.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:51.200999+00:00 [info] <0.2119.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:52.208481+00:00 [info] <0.2126.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:53.217512+00:00 [info] <0.2129.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:54.225548+00:00 [info] <0.2136.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:55.232531+00:00 [info] <0.2139.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:56.235481+00:00 [info] <0.2146.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:57.239468+00:00 [info] <0.2149.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:58.243548+00:00 [info] <0.2152.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:34:59.243870+00:00 [info] <0.2159.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:00.249963+00:00 [info] <0.2162.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:01.259047+00:00 [info] <0.2169.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:02.269539+00:00 [info] <0.2172.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:03.277438+00:00 [info] <0.2179.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:04.276667+00:00 [info] <0.2182.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:05.276212+00:00 [info] <0.2189.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:06.284817+00:00 [info] <0.2192.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:07.288464+00:00 [info] <0.2195.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:08.297479+00:00 [info] <0.2202.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:09.301343+00:00 [info] <0.2205.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:10.300838+00:00 [info] <0.2212.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:11.301664+00:00 [info] <0.2215.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:12.311419+00:00 [info] <0.2222.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:13.321445+00:00 [info] <0.2225.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:14.328791+00:00 [info] <0.2232.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:15.336748+00:00 [info] <0.2235.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:16.341838+00:00 [info] <0.2242.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:17.350108+00:00 [info] <0.2245.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:18.351579+00:00 [info] <0.2250.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:19.359499+00:00 [info] <0.2257.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:20.367761+00:00 [info] <0.2260.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:21.367704+00:00 [info] <0.2267.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:22.369326+00:00 [info] <0.2270.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:23.371097+00:00 [info] <0.2277.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:24.376443+00:00 [info] <0.2280.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:25.376281+00:00 [info] <0.2287.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:26.385293+00:00 [info] <0.2290.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:27.391822+00:00 [info] <0.2293.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:28.401564+00:00 [info] <0.2300.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:29.410048+00:00 [info] <0.2303.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:30.418551+00:00 [info] <0.2310.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:31.428466+00:00 [info] <0.2313.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:32.437338+00:00 [info] <0.2320.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:33.445247+00:00 [info] <0.2323.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:34.450323+00:00 [info] <0.2330.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:35.458345+00:00 [info] <0.2333.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:36.468030+00:00 [info] <0.2336.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:37.473742+00:00 [info] <0.2343.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:38.480458+00:00 [info] <0.2346.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:39.481915+00:00 [info] <0.2353.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:40.490739+00:00 [info] <0.2356.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:41.498298+00:00 [info] <0.2363.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:42.508977+00:00 [info] <0.2366.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:43.517334+00:00 [info] <0.2373.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:44.528232+00:00 [info] <0.2376.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:45.529193+00:00 [info] <0.2383.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:46.538195+00:00 [info] <0.2386.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:47.540531+00:00 [info] <0.2391.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:48.543178+00:00 [info] <0.2398.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:49.550824+00:00 [info] <0.2401.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:50.557495+00:00 [info] <0.2408.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:51.568247+00:00 [info] <0.2411.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:52.575117+00:00 [info] <0.2418.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:53.582645+00:00 [info] <0.2421.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:54.588778+00:00 [info] <0.2428.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:55.592853+00:00 [info] <0.2431.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:56.599749+00:00 [info] <0.2434.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:57.609274+00:00 [info] <0.2441.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:58.617036+00:00 [info] <0.2444.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:35:59.617814+00:00 [info] <0.2451.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:00.627733+00:00 [info] <0.2454.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:01.633764+00:00 [info] <0.2461.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:02.643444+00:00 [info] <0.2464.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:03.650536+00:00 [info] <0.2471.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:04.660270+00:00 [info] <0.2474.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:05.664761+00:00 [info] <0.2481.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:06.666855+00:00 [info] <0.2484.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:07.669727+00:00 [info] <0.2487.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:08.678186+00:00 [info] <0.2494.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:09.682114+00:00 [info] <0.2497.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:10.689047+00:00 [info] <0.2504.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:11.699417+00:00 [info] <0.2507.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:12.708670+00:00 [info] <0.2514.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:13.717511+00:00 [info] <0.2517.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:14.726875+00:00 [info] <0.2524.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:15.731640+00:00 [info] <0.2527.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:16.739531+00:00 [info] <0.2530.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:17.745117+00:00 [info] <0.2539.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:18.752630+00:00 [info] <0.2542.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:19.757848+00:00 [info] <0.2549.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:20.759258+00:00 [info] <0.2552.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:21.766667+00:00 [info] <0.2559.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:22.767311+00:00 [info] <0.2562.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:23.776520+00:00 [info] <0.2569.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:24.783140+00:00 [info] <0.2572.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:25.784056+00:00 [info] <0.2575.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:26.790895+00:00 [info] <0.2582.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:27.793287+00:00 [info] <0.2585.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:28.803154+00:00 [info] <0.2592.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:29.812159+00:00 [info] <0.2595.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:30.821356+00:00 [info] <0.2602.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:31.821610+00:00 [info] <0.2605.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:32.827242+00:00 [info] <0.2612.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:33.828502+00:00 [info] <0.2615.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:34.835814+00:00 [info] <0.2622.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:35.845932+00:00 [info] <0.2625.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:36.848412+00:00 [info] <0.2628.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:37.858956+00:00 [info] <0.2635.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:38.866833+00:00 [info] <0.2638.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:39.875921+00:00 [info] <0.2645.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:40.877382+00:00 [info] <0.2648.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:41.879659+00:00 [info] <0.2655.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:42.884640+00:00 [info] <0.2658.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:43.893821+00:00 [info] <0.2665.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:44.902309+00:00 [info] <0.2668.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:45.908806+00:00 [info] <0.2671.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:46.909300+00:00 [info] <0.2679.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:47.918652+00:00 [info] <0.2688.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:48.928551+00:00 [info] <0.2695.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:49.934036+00:00 [info] <0.2698.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:50.942260+00:00 [info] <0.2705.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:51.950127+00:00 [info] <0.2708.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:52.955727+00:00 [info] <0.2715.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:53.959462+00:00 [info] <0.2718.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:54.967759+00:00 [info] <0.2725.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:55.969032+00:00 [info] <0.2728.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:56.974985+00:00 [info] <0.2731.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:57.977056+00:00 [info] <0.2738.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:58.983308+00:00 [info] <0.2741.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:36:59.991721+00:00 [info] <0.2748.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:01.000986+00:00 [info] <0.2751.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:02.008086+00:00 [info] <0.2758.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:03.008877+00:00 [info] <0.2761.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:04.017988+00:00 [info] <0.2768.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:05.024378+00:00 [info] <0.2771.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:06.032528+00:00 [info] <0.2778.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:07.034955+00:00 [info] <0.2781.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:08.043920+00:00 [info] <0.2784.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:09.046131+00:00 [info] <0.2791.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:10.050713+00:00 [info] <0.2794.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:11.055029+00:00 [info] <0.2801.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:12.057411+00:00 [info] <0.2804.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:13.067910+00:00 [info] <0.2811.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:14.075650+00:00 [info] <0.2814.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:15.081030+00:00 [info] <0.2821.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:16.082932+00:00 [info] <0.2824.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:17.091405+00:00 [info] <0.2827.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:18.101926+00:00 [info] <0.2836.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:19.112036+00:00 [info] <0.2839.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:20.122304+00:00 [info] <0.2846.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:21.125941+00:00 [info] <0.2849.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:22.127025+00:00 [info] <0.2856.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:23.129740+00:00 [info] <0.2859.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:24.131204+00:00 [info] <0.2866.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:25.133708+00:00 [info] <0.2869.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:26.138454+00:00 [info] <0.2872.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:27.139554+00:00 [info] <0.2879.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:28.145786+00:00 [info] <0.2882.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:29.155956+00:00 [info] <0.2889.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:30.158113+00:00 [info] <0.2892.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:31.157891+00:00 [info] <0.2899.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:32.160604+00:00 [info] <0.2902.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:33.163447+00:00 [info] <0.2909.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:34.167545+00:00 [info] <0.2912.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:35.176501+00:00 [info] <0.2919.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:36.178949+00:00 [info] <0.2922.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:37.187440+00:00 [info] <0.2925.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:38.189796+00:00 [info] <0.2932.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:39.198619+00:00 [info] <0.2935.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:40.201021+00:00 [info] <0.2942.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:41.201288+00:00 [info] <0.2945.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:42.202024+00:00 [info] <0.2952.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:43.209568+00:00 [info] <0.2955.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:44.211759+00:00 [info] <0.2962.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:45.217831+00:00 [info] <0.2965.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:46.218207+00:00 [info] <0.2968.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:47.223365+00:00 [info] <0.2975.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:48.234240+00:00 [info] <0.2978.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:49.238680+00:00 [info] <0.2985.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:50.243931+00:00 [info] <0.2988.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:51.245266+00:00 [info] <0.2995.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:52.255928+00:00 [info] <0.2998.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:53.262420+00:00 [info] <0.3005.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:54.270006+00:00 [info] <0.3008.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:55.276207+00:00 [info] <0.3011.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:56.286912+00:00 [info] <0.3018.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:57.290781+00:00 [info] <0.3021.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:58.295533+00:00 [info] <0.3028.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:37:59.299093+00:00 [info] <0.3031.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:00.309161+00:00 [info] <0.3038.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:01.314329+00:00 [info] <0.3041.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:02.315661+00:00 [info] <0.3048.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:03.315791+00:00 [info] <0.3051.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:04.324506+00:00 [info] <0.3058.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:05.334149+00:00 [info] <0.3061.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:06.340809+00:00 [info] <0.3064.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:07.349641+00:00 [info] <0.3071.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:08.361184+00:00 [info] <0.3074.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:09.367149+00:00 [info] <0.3081.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:10.373349+00:00 [info] <0.3084.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:11.382823+00:00 [info] <0.3091.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:12.391054+00:00 [info] <0.3094.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:13.398503+00:00 [info] <0.3101.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:14.404492+00:00 [info] <0.3104.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:15.412690+00:00 [info] <0.3107.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:16.423891+00:00 [info] <0.3114.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:17.428260+00:00 [info] <0.3117.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:18.433643+00:00 [info] <0.3124.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:19.438157+00:00 [info] <0.3127.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:20.442430+00:00 [info] <0.3134.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:21.443079+00:00 [info] <0.3137.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:22.452591+00:00 [info] <0.3144.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:23.454734+00:00 [info] <0.3147.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:24.456119+00:00 [info] <0.3154.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:25.467865+00:00 [info] <0.3157.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:26.474716+00:00 [info] <0.3160.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:27.481949+00:00 [info] <0.3167.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:28.488162+00:00 [info] <0.3170.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:29.491598+00:00 [info] <0.3177.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:30.494500+00:00 [info] <0.3180.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:31.497562+00:00 [info] <0.3187.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:32.507990+00:00 [info] <0.3190.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:33.510535+00:00 [info] <0.3197.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:34.515823+00:00 [info] <0.3200.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:35.525340+00:00 [info] <0.3203.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:36.525099+00:00 [info] <0.3210.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:37.525892+00:00 [info] <0.3213.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:38.529461+00:00 [info] <0.3220.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:39.535091+00:00 [info] <0.3223.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:40.543658+00:00 [info] <0.3230.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:41.553202+00:00 [info] <0.3233.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:42.557676+00:00 [info] <0.3236.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:43.566096+00:00 [info] <0.3243.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:44.567646+00:00 [info] <0.3246.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:45.569287+00:00 [info] <0.3253.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:46.576731+00:00 [info] <0.3257.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:47.578271+00:00 [info] <0.3268.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:48.585893+00:00 [info] <0.3271.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:49.595795+00:00 [info] <0.3278.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:50.598447+00:00 [info] <0.3281.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:51.606017+00:00 [info] <0.3284.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:52.606074+00:00 [info] <0.3291.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:53.609236+00:00 [info] <0.3294.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:54.611275+00:00 [info] <0.3301.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:55.621568+00:00 [info] <0.3304.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:56.625001+00:00 [info] <0.3311.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:57.625305+00:00 [info] <0.3314.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:58.628095+00:00 [info] <0.3321.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:38:59.638020+00:00 [info] <0.3324.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:00.647813+00:00 [info] <0.3331.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:01.658154+00:00 [info] <0.3334.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:02.666410+00:00 [info] <0.3337.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:03.674346+00:00 [info] <0.3344.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:04.676288+00:00 [info] <0.3347.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:05.682945+00:00 [info] <0.3354.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:06.685290+00:00 [info] <0.3357.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:07.686356+00:00 [info] <0.3364.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:08.690368+00:00 [info] <0.3367.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:09.697945+00:00 [info] <0.3374.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:10.701811+00:00 [info] <0.3377.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:11.709159+00:00 [info] <0.3380.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:12.719344+00:00 [info] <0.3387.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:13.727891+00:00 [info] <0.3390.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:14.734453+00:00 [info] <0.3397.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:15.744479+00:00 [info] <0.3400.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:16.753806+00:00 [info] <0.3407.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:17.758479+00:00 [info] <0.3410.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:18.762983+00:00 [info] <0.3417.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:19.765420+00:00 [info] <0.3420.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:20.765784+00:00 [info] <0.3427.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:21.766333+00:00 [info] <0.3430.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:22.772729+00:00 [info] <0.3433.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:23.783246+00:00 [info] <0.3440.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:24.787660+00:00 [info] <0.3443.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:25.794092+00:00 [info] <0.3450.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:26.798895+00:00 [info] <0.3453.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:27.802145+00:00 [info] <0.3460.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:28.801923+00:00 [info] <0.3463.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:29.812215+00:00 [info] <0.3470.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:30.818993+00:00 [info] <0.3473.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:31.823766+00:00 [info] <0.3476.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:32.832412+00:00 [info] <0.3483.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:33.839782+00:00 [info] <0.3486.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:34.843266+00:00 [info] <0.3493.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:35.851393+00:00 [info] <0.3496.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:36.859115+00:00 [info] <0.3503.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:37.863461+00:00 [info] <0.3506.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:38.871563+00:00 [info] <0.3513.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:39.881976+00:00 [info] <0.3516.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:40.887910+00:00 [info] <0.3523.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:41.893185+00:00 [info] <0.3526.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:42.900935+00:00 [info] <0.3529.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:43.902958+00:00 [info] <0.3536.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:44.907317+00:00 [info] <0.3539.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:45.914973+00:00 [info] <0.3546.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:46.924179+00:00 [info] <0.3549.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:47.927522+00:00 [info] <0.3556.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:48.936455+00:00 [info] <0.3559.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:49.947014+00:00 [info] <0.3566.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:50.953071+00:00 [info] <0.3569.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:51.963681+00:00 [info] <0.3572.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:52.971279+00:00 [info] <0.3579.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:53.982734+00:00 [info] <0.3582.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:54.991098+00:00 [info] <0.3589.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:55.996774+00:00 [info] <0.3592.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:57.010754+00:00 [info] <0.3599.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:58.011199+00:00 [info] <0.3602.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:39:59.015050+00:00 [info] <0.3609.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:00.026870+00:00 [info] <0.3612.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:01.025072+00:00 [info] <0.3615.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:02.031340+00:00 [info] <0.3622.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:03.040870+00:00 [info] <0.3625.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:04.048375+00:00 [info] <0.3632.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:05.054945+00:00 [info] <0.3635.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:06.065428+00:00 [info] <0.3642.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:07.068744+00:00 [info] <0.3645.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:08.071673+00:00 [info] <0.3652.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:09.080963+00:00 [info] <0.3655.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:10.082287+00:00 [info] <0.3662.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:11.083858+00:00 [info] <0.3665.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:12.084855+00:00 [info] <0.3668.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:13.086443+00:00 [info] <0.3675.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:14.092656+00:00 [info] <0.3678.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:15.101365+00:00 [info] <0.3685.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:16.111462+00:00 [info] <0.3688.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:17.117773+00:00 [info] <0.3695.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:18.118990+00:00 [info] <0.3698.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:19.127121+00:00 [info] <0.3705.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:20.137378+00:00 [info] <0.3708.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:21.145587+00:00 [info] <0.3715.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:22.149561+00:00 [info] <0.3718.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:23.156354+00:00 [info] <0.3721.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:24.165123+00:00 [info] <0.3728.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:25.169156+00:00 [info] <0.3731.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:26.170034+00:00 [info] <0.3738.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:27.174645+00:00 [info] <0.3741.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:28.181519+00:00 [info] <0.3748.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:29.186831+00:00 [info] <0.3751.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:30.186927+00:00 [info] <0.3758.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:31.196500+00:00 [info] <0.3761.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:32.205243+00:00 [info] <0.3764.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:33.208042+00:00 [info] <0.3771.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:34.212541+00:00 [info] <0.3774.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:35.213926+00:00 [info] <0.3781.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:36.222816+00:00 [info] <0.3784.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:37.225181+00:00 [info] <0.3791.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:38.234787+00:00 [info] <0.3794.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:39.241280+00:00 [info] <0.3801.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:40.249241+00:00 [info] <0.3804.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:41.249230+00:00 [info] <0.3807.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:42.259143+00:00 [info] <0.3814.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:43.267659+00:00 [info] <0.3817.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:44.274674+00:00 [info] <0.3824.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:45.283536+00:00 [info] <0.3827.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:46.291722+00:00 [info] <0.3835.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:47.297364+00:00 [info] <0.3838.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:48.299421+00:00 [info] <0.3849.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:49.307917+00:00 [info] <0.3852.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:50.318472+00:00 [info] <0.3859.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:51.322277+00:00 [info] <0.3862.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:52.323840+00:00 [info] <0.3865.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:53.332550+00:00 [info] <0.3872.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:54.342304+00:00 [info] <0.3875.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:55.344318+00:00 [info] <0.3882.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:56.354873+00:00 [info] <0.3885.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:57.354110+00:00 [info] <0.3892.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:58.362426+00:00 [info] <0.3895.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:40:59.365888+00:00 [info] <0.3902.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:00.370193+00:00 [info] <0.3905.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:01.377373+00:00 [info] <0.3908.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:02.379020+00:00 [info] <0.3915.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:03.385572+00:00 [info] <0.3918.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:04.386108+00:00 [info] <0.3925.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:05.386736+00:00 [info] <0.3928.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:06.391494+00:00 [info] <0.3935.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:07.400343+00:00 [info] <0.3938.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:08.410174+00:00 [info] <0.3945.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:09.420342+00:00 [info] <0.3948.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:10.428012+00:00 [info] <0.3951.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:11.437540+00:00 [info] <0.3958.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:12.446341+00:00 [info] <0.3961.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:13.455491+00:00 [info] <0.3968.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:14.459016+00:00 [info] <0.3971.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:15.464249+00:00 [info] <0.3978.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:16.468104+00:00 [info] <0.3981.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:17.477921+00:00 [info] <0.3988.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:18.482727+00:00 [info] <0.3991.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:19.490549+00:00 [info] <0.3998.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:20.501882+00:00 [info] <0.4001.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:21.505875+00:00 [info] <0.4004.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:22.517159+00:00 [info] <0.4011.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:23.525097+00:00 [info] <0.4014.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:24.531218+00:00 [info] <0.4021.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:25.531678+00:00 [info] <0.4024.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:26.539560+00:00 [info] <0.4031.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:27.542771+00:00 [info] <0.4034.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:28.552400+00:00 [info] <0.4041.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:29.559904+00:00 [info] <0.4044.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:30.560052+00:00 [info] <0.4051.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:31.568771+00:00 [info] <0.4054.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:32.574673+00:00 [info] <0.4057.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:33.577768+00:00 [info] <0.4064.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:34.581630+00:00 [info] <0.4067.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:35.589966+00:00 [info] <0.4074.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:36.598011+00:00 [info] <0.4077.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:37.605521+00:00 [info] <0.4084.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:38.614121+00:00 [info] <0.4087.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:39.619694+00:00 [info] <0.4094.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:40.628469+00:00 [info] <0.4097.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:41.630923+00:00 [info] <0.4100.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:42.641958+00:00 [info] <0.4107.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:43.649758+00:00 [info] <0.4110.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:44.651724+00:00 [info] <0.4117.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:45.656081+00:00 [info] <0.4120.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:46.658774+00:00 [info] <0.4127.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:47.666186+00:00 [info] <0.4130.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:48.668073+00:00 [info] <0.4137.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:49.675961+00:00 [info] <0.4140.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:50.685255+00:00 [info] <0.4147.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:51.687386+00:00 [info] <0.4150.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:52.695667+00:00 [info] <0.4153.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:53.702972+00:00 [info] <0.4160.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:54.705548+00:00 [info] <0.4163.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:55.707692+00:00 [info] <0.4170.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:56.715133+00:00 [info] <0.4173.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:57.720634+00:00 [info] <0.4180.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:58.729315+00:00 [info] <0.4183.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:41:59.734551+00:00 [info] <0.4190.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:00.745878+00:00 [info] <0.4193.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:01.754690+00:00 [info] <0.4196.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:02.764030+00:00 [info] <0.4203.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:03.764508+00:00 [info] <0.4206.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:04.765518+00:00 [info] <0.4213.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:05.768224+00:00 [info] <0.4216.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:06.771833+00:00 [info] <0.4223.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:07.774954+00:00 [info] <0.4226.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:08.781259+00:00 [info] <0.4233.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:09.778373+00:00 [info] <0.4236.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:10.785707+00:00 [info] <0.4239.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:11.794177+00:00 [info] <0.4246.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:12.801132+00:00 [info] <0.4249.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:13.806570+00:00 [info] <0.4256.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:14.806788+00:00 [info] <0.4259.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:15.812962+00:00 [info] <0.4266.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:16.822066+00:00 [info] <0.4269.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:17.823978+00:00 [info] <0.4276.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:18.824139+00:00 [info] <0.4279.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:19.833331+00:00 [info] <0.4286.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:20.837023+00:00 [info] <0.4289.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:21.840305+00:00 [info] <0.4292.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:22.849636+00:00 [info] <0.4299.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:23.856944+00:00 [info] <0.4302.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:24.857750+00:00 [info] <0.4309.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:25.859723+00:00 [info] <0.4312.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:26.869617+00:00 [info] <0.4319.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:27.872935+00:00 [info] <0.4322.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:28.877314+00:00 [info] <0.4329.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:29.887337+00:00 [info] <0.4332.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:30.887604+00:00 [info] <0.4335.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:31.897263+00:00 [info] <0.4342.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:32.907873+00:00 [info] <0.4345.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:33.911952+00:00 [info] <0.4352.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:34.917970+00:00 [info] <0.4355.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:35.926051+00:00 [info] <0.4362.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:36.926500+00:00 [info] <0.4365.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:37.934261+00:00 [info] <0.4372.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:38.937647+00:00 [info] <0.4375.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:39.937747+00:00 [info] <0.4378.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:40.940530+00:00 [info] <0.4385.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:41.947966+00:00 [info] <0.4388.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:42.957256+00:00 [info] <0.4395.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:43.966995+00:00 [info] <0.4398.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:44.971074+00:00 [info] <0.4405.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:45.976209+00:00 [info] <0.4408.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:46.978774+00:00 [info] <0.4416.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:47.985216+00:00 [info] <0.4423.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:48.984899+00:00 [info] <0.4430.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:49.995040+00:00 [info] <0.4433.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:50.996185+00:00 [info] <0.4436.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:52.005941+00:00 [info] <0.4443.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:53.013977+00:00 [info] <0.4446.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:54.018956+00:00 [info] <0.4453.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:55.026785+00:00 [info] <0.4456.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:56.028852+00:00 [info] <0.4463.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:57.036595+00:00 [info] <0.4466.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:58.045195+00:00 [info] <0.4473.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:42:59.047115+00:00 [info] <0.4476.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:00.047683+00:00 [info] <0.4479.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:01.054085+00:00 [info] <0.4486.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:02.055759+00:00 [info] <0.4489.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:03.060246+00:00 [info] <0.4496.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:04.066621+00:00 [info] <0.4499.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:05.071854+00:00 [info] <0.4506.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:06.073646+00:00 [info] <0.4509.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:07.074702+00:00 [info] <0.4516.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:08.076225+00:00 [info] <0.4519.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:09.082360+00:00 [info] <0.4526.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:10.089349+00:00 [info] <0.4529.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:11.099033+00:00 [info] <0.4532.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:12.105896+00:00 [info] <0.4539.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:13.114032+00:00 [info] <0.4542.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:14.123822+00:00 [info] <0.4549.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:15.135353+00:00 [info] <0.4552.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:16.137719+00:00 [info] <0.4559.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:17.146893+00:00 [info] <0.4562.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:18.148006+00:00 [info] <0.4569.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:19.148253+00:00 [info] <0.4572.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:20.157174+00:00 [info] <0.4575.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:21.160639+00:00 [info] <0.4582.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:22.167894+00:00 [info] <0.4585.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:23.172377+00:00 [info] <0.4592.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:24.182519+00:00 [info] <0.4595.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:25.191046+00:00 [info] <0.4602.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:26.199182+00:00 [info] <0.4605.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:27.207525+00:00 [info] <0.4612.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:28.215800+00:00 [info] <0.4615.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:29.216137+00:00 [info] <0.4618.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:30.222812+00:00 [info] <0.4625.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:31.234261+00:00 [info] <0.4628.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:32.241511+00:00 [info] <0.4635.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:33.249344+00:00 [info] <0.4638.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:34.258598+00:00 [info] <0.4645.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:35.265725+00:00 [info] <0.4648.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:36.269334+00:00 [info] <0.4655.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:37.274300+00:00 [info] <0.4658.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:38.282314+00:00 [info] <0.4665.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:39.288797+00:00 [info] <0.4668.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:40.292395+00:00 [info] <0.4671.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:41.297942+00:00 [info] <0.4678.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:42.307618+00:00 [info] <0.4681.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:43.313380+00:00 [info] <0.4688.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:44.323368+00:00 [info] <0.4691.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:45.329881+00:00 [info] <0.4698.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:46.335225+00:00 [info] <0.4701.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:47.344441+00:00 [info] <0.4708.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:48.348647+00:00 [info] <0.4711.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:49.358998+00:00 [info] <0.4718.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:50.369605+00:00 [info] <0.4721.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:51.377438+00:00 [info] <0.4724.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:52.387915+00:00 [info] <0.4731.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:53.397130+00:00 [info] <0.4734.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:54.400431+00:00 [info] <0.4741.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:55.401337+00:00 [info] <0.4744.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:56.403690+00:00 [info] <0.4751.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:57.411121+00:00 [info] <0.4754.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:58.419107+00:00 [info] <0.4761.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:43:59.428657+00:00 [info] <0.4764.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:00.433119+00:00 [info] <0.4767.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:01.440700+00:00 [info] <0.4774.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:02.451430+00:00 [info] <0.4777.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:03.452632+00:00 [info] <0.4784.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:04.462237+00:00 [info] <0.4787.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:05.469023+00:00 [info] <0.4794.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:06.479698+00:00 [info] <0.4797.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:07.487853+00:00 [info] <0.4804.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:08.492778+00:00 [info] <0.4807.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:09.498667+00:00 [info] <0.4814.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:10.508250+00:00 [info] <0.4817.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:11.517227+00:00 [info] <0.4820.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:12.520024+00:00 [info] <0.4827.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:13.528504+00:00 [info] <0.4830.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:14.528846+00:00 [info] <0.4837.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:15.534058+00:00 [info] <0.4840.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:16.538299+00:00 [info] <0.4847.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:17.542269+00:00 [info] <0.4850.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:18.548654+00:00 [info] <0.4857.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:19.558795+00:00 [info] <0.4860.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:20.568214+00:00 [info] <0.4863.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:21.572780+00:00 [info] <0.4870.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:22.580435+00:00 [info] <0.4873.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:23.586919+00:00 [info] <0.4880.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:24.588699+00:00 [info] <0.4883.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:25.589644+00:00 [info] <0.4890.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:26.593988+00:00 [info] <0.4893.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:27.600884+00:00 [info] <0.4900.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:28.610362+00:00 [info] <0.4903.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:29.617247+00:00 [info] <0.4910.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:30.625584+00:00 [info] <0.4913.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:31.633694+00:00 [info] <0.4916.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:32.634450+00:00 [info] <0.4923.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:33.634414+00:00 [info] <0.4926.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:34.634762+00:00 [info] <0.4933.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:35.639831+00:00 [info] <0.4936.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:36.649361+00:00 [info] <0.4943.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:37.658005+00:00 [info] <0.4946.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:38.667766+00:00 [info] <0.4953.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:39.674933+00:00 [info] <0.4956.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:40.679139+00:00 [info] <0.4959.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:41.685573+00:00 [info] <0.4966.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:42.688383+00:00 [info] <0.4969.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:43.697843+00:00 [info] <0.4976.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:44.700492+00:00 [info] <0.4979.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:45.708845+00:00 [info] <0.4986.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:46.717608+00:00 [info] <0.4990.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:47.725999+00:00 [info] <0.5001.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:48.734175+00:00 [info] <0.5004.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:49.735437+00:00 [info] <0.5011.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:50.739379+00:00 [info] <0.5014.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:51.746590+00:00 [info] <0.5017.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:52.750445+00:00 [info] <0.5024.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:53.759088+00:00 [info] <0.5027.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:54.760033+00:00 [info] <0.5034.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:55.762897+00:00 [info] <0.5037.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:56.765324+00:00 [info] <0.5044.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:57.768833+00:00 [info] <0.5047.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:58.775395+00:00 [info] <0.5054.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:44:59.783719+00:00 [info] <0.5057.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:00.783838+00:00 [info] <0.5060.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:01.793143+00:00 [info] <0.5067.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:02.795508+00:00 [info] <0.5070.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:03.801816+00:00 [info] <0.5077.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:04.803295+00:00 [info] <0.5080.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:05.812913+00:00 [info] <0.5087.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:06.815629+00:00 [info] <0.5090.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:07.825404+00:00 [info] <0.5097.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:08.833972+00:00 [info] <0.5100.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:09.843162+00:00 [info] <0.5103.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:10.853742+00:00 [info] <0.5110.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:11.855163+00:00 [info] <0.5113.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:12.863245+00:00 [info] <0.5120.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:13.864036+00:00 [info] <0.5123.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:14.873027+00:00 [info] <0.5130.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:15.873338+00:00 [info] <0.5133.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:16.883105+00:00 [info] <0.5140.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:17.891372+00:00 [info] <0.5143.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:18.894486+00:00 [info] <0.5150.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:19.896671+00:00 [info] <0.5153.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:20.899420+00:00 [info] <0.5156.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:21.908205+00:00 [info] <0.5163.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:22.909048+00:00 [info] <0.5166.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:23.914586+00:00 [info] <0.5173.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:24.922559+00:00 [info] <0.5176.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:25.923330+00:00 [info] <0.5183.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:26.928771+00:00 [info] <0.5186.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:27.933458+00:00 [info] <0.5193.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:28.935634+00:00 [info] <0.5196.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:29.939919+00:00 [info] <0.5199.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:30.943805+00:00 [info] <0.5206.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:31.951352+00:00 [info] <0.5209.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:32.957260+00:00 [info] <0.5216.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:33.967675+00:00 [info] <0.5219.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:34.976203+00:00 [info] <0.5226.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:35.986622+00:00 [info] <0.5229.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:36.994817+00:00 [info] <0.5236.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:38.004688+00:00 [info] <0.5239.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:39.008455+00:00 [info] <0.5246.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:40.009407+00:00 [info] <0.5249.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:41.011286+00:00 [info] <0.5252.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:42.020483+00:00 [info] <0.5259.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:43.021479+00:00 [info] <0.5262.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:44.027982+00:00 [info] <0.5269.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:45.033449+00:00 [info] <0.5272.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:46.041610+00:00 [info] <0.5279.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:47.051073+00:00 [info] <0.5282.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:48.057354+00:00 [info] <0.5289.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:49.065335+00:00 [info] <0.5292.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:50.068285+00:00 [info] <0.5295.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:51.078713+00:00 [info] <0.5302.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:52.087854+00:00 [info] <0.5305.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:53.096992+00:00 [info] <0.5312.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:54.099427+00:00 [info] <0.5315.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:55.108792+00:00 [info] <0.5322.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:56.109854+00:00 [info] <0.5325.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:57.117225+00:00 [info] <0.5332.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:58.117683+00:00 [info] <0.5335.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:45:59.118502+00:00 [info] <0.5338.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:00.126891+00:00 [info] <0.5345.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:01.136411+00:00 [info] <0.5348.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:02.138918+00:00 [info] <0.5355.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:03.140630+00:00 [info] <0.5358.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:04.147826+00:00 [info] <0.5365.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:05.155565+00:00 [info] <0.5368.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:06.161588+00:00 [info] <0.5375.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:07.165665+00:00 [info] <0.5378.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:08.174106+00:00 [info] <0.5385.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:09.185292+00:00 [info] <0.5388.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:10.185303+00:00 [info] <0.5391.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:11.188271+00:00 [info] <0.5398.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:12.191502+00:00 [info] <0.5401.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:13.196667+00:00 [info] <0.5408.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:14.197029+00:00 [info] <0.5411.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:15.207113+00:00 [info] <0.5418.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:16.214223+00:00 [info] <0.5421.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:17.221779+00:00 [info] <0.5428.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:18.227808+00:00 [info] <0.5431.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:19.229570+00:00 [info] <0.5434.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:20.234329+00:00 [info] <0.5441.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:21.238471+00:00 [info] <0.5444.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:22.244456+00:00 [info] <0.5451.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:23.249829+00:00 [info] <0.5454.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:24.250600+00:00 [info] <0.5461.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:25.258949+00:00 [info] <0.5464.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:26.259967+00:00 [info] <0.5471.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:27.269853+00:00 [info] <0.5474.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:28.278200+00:00 [info] <0.5477.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:29.287670+00:00 [info] <0.5484.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:30.292930+00:00 [info] <0.5487.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:31.303288+00:00 [info] <0.5494.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:32.309962+00:00 [info] <0.5497.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:33.321345+00:00 [info] <0.5504.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:34.327849+00:00 [info] <0.5507.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:35.334189+00:00 [info] <0.5514.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:36.338056+00:00 [info] <0.5517.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:37.338421+00:00 [info] <0.5524.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:38.339568+00:00 [info] <0.5527.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:39.347490+00:00 [info] <0.5530.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:40.353700+00:00 [info] <0.5537.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:41.360805+00:00 [info] <0.5540.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:42.363224+00:00 [info] <0.5547.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:43.371677+00:00 [info] <0.5550.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:44.373107+00:00 [info] <0.5557.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:45.375441+00:00 [info] <0.5560.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:46.382933+00:00 [info] <0.5568.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:47.392958+00:00 [info] <0.5575.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:48.396128+00:00 [info] <0.5578.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:49.401138+00:00 [info] <0.5585.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:50.404156+00:00 [info] <0.5588.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:51.414058+00:00 [info] <0.5595.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:52.421310+00:00 [info] <0.5598.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:53.427828+00:00 [info] <0.5605.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:54.436590+00:00 [info] <0.5608.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:55.442257+00:00 [info] <0.5615.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:56.447034+00:00 [info] <0.5618.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:57.455789+00:00 [info] <0.5625.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:58.465174+00:00 [info] <0.5628.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:46:59.474928+00:00 [info] <0.5631.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:00.481141+00:00 [info] <0.5638.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:01.485871+00:00 [info] <0.5641.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:02.489898+00:00 [info] <0.5648.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:03.499882+00:00 [info] <0.5651.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:04.509189+00:00 [info] <0.5658.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:05.511589+00:00 [info] <0.5661.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:06.511718+00:00 [info] <0.5668.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:07.514168+00:00 [info] <0.5671.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:08.516905+00:00 [info] <0.5674.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:09.520019+00:00 [info] <0.5681.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:10.522081+00:00 [info] <0.5684.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:11.524470+00:00 [info] <0.5691.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:12.532969+00:00 [info] <0.5694.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:13.533103+00:00 [info] <0.5701.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:14.537348+00:00 [info] <0.5704.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:15.537096+00:00 [info] <0.5711.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:16.541664+00:00 [info] <0.5714.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:17.543166+00:00 [info] <0.5717.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:18.544263+00:00 [info] <0.5724.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:19.551345+00:00 [info] <0.5727.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:20.553729+00:00 [info] <0.5734.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:21.563509+00:00 [info] <0.5737.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:22.573024+00:00 [info] <0.5744.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:23.583948+00:00 [info] <0.5747.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:24.591736+00:00 [info] <0.5754.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:25.603062+00:00 [info] <0.5757.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:26.605710+00:00 [info] <0.5764.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:27.616457+00:00 [info] <0.5767.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:28.624002+00:00 [info] <0.5770.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:29.634939+00:00 [info] <0.5777.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:30.634614+00:00 [info] <0.5780.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:31.634403+00:00 [info] <0.5787.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:32.640644+00:00 [info] <0.5790.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:33.642966+00:00 [info] <0.5797.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:34.651991+00:00 [info] <0.5800.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:35.654044+00:00 [info] <0.5807.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:36.660352+00:00 [info] <0.5810.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:37.663158+00:00 [info] <0.5813.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:38.664604+00:00 [info] <0.5820.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:39.675289+00:00 [info] <0.5823.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:40.680476+00:00 [info] <0.5830.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:41.691470+00:00 [info] <0.5833.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:42.697989+00:00 [info] <0.5840.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:43.703946+00:00 [info] <0.5843.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:44.706945+00:00 [info] <0.5850.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:45.716708+00:00 [info] <0.5853.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:46.716332+00:00 [info] <0.5856.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:47.727316+00:00 [info] <0.5863.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:48.725637+00:00 [info] <0.5866.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:49.738577+00:00 [info] <0.5873.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:50.747653+00:00 [info] <0.5876.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:51.753899+00:00 [info] <0.5883.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:52.754367+00:00 [info] <0.5886.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:53.767885+00:00 [info] <0.5893.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:54.768459+00:00 [info] <0.5896.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:55.768549+00:00 [info] <0.5903.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:56.771076+00:00 [info] <0.5906.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:57.779470+00:00 [info] <0.5909.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:58.784461+00:00 [info] <0.5916.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:59.795328+00:00 [info] <0.5919.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:47:59.909343+00:00 [info] <0.5922.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:48:00.804146+00:00 [info] <0.5929.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:48:01.815544+00:00 [info] <0.5932.0> User 'skitrak' authenticated successfully[0m
+rabbit-1  | 2026-12-02 00:48:31.745722+00:00 [info] <0.1418.0> closing AMQP connection (172.20.0.6:34544 -> 172.20.0.3:5672 - skitrak-consumer-v3, vhost: 'skitrak-a3', user: 'skitrak', duration: '15M, 41s')[0m

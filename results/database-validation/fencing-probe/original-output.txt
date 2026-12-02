@@ -1,0 +1,9 @@
+Started skitrak-db-validation-113cecfd7ce6 (e232f0c615f9c4a1cd7fffc64bbbda8e14c198cd73f64afbc9b7cbb222f63acf) with a fresh anonymous volume and no network.
+PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+Image ID: sha256:87c8b42f423b45d5247e6aa8fdb2e7762fec164c68a50fe3eb07e7bfcaf4dbcf
+Initialized skitrak_swipe_test: schema, batch write function, then query functions.
+Removed isolated test container skitrak-db-validation-113cecfd7ce6 and its anonymous volume.
+PASS: two writers staged real record_swipes transactions concurrently while both held FOR SHARE.
+PASS: takeover waited until both old writers committed.
+PASS: the old transaction that began before takeover but acquired its lock afterward observed generation 2.
+PASS: the post-transition recovery snapshot contained generation 2, both committed IDs, and totals of 2 runs / 274 ft.

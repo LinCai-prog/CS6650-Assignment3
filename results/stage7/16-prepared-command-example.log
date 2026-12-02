@@ -1,0 +1,20 @@
+{
+  "client": {
+    "LOAD_DAY_ID": "31",
+    "LOAD_TOTAL_EVENTS": "896000",
+    "TARGET_RPS": "480",
+    "WARMUP_TARGET_RPS": "300",
+    "SKITRAK_REPORT_METRICS": "true"
+  },
+  "total": 896000,
+  "idealPacedSeconds": 1906.7,
+  "batch": {
+    "id": "b500-f100",
+    "batchSize": 500,
+    "flushMs": 100
+  }
+}
+Configure SKITRAK_BATCH_SIZE=500 SKITRAK_FLUSH_MS=100 on the consumer.
+Set HTTP_BASE_URL and WS_BASE_URL explicitly, confirm fresh queue samples and an empty test window.
+mkdir /private/tmp/a3-dry-plan && cd /private/tmp/a3-dry-plan
+test -n "$HTTP_BASE_URL" && test -n "$WS_BASE_URL" && LOAD_DAY_ID=31 LOAD_TOTAL_EVENTS=896000 TARGET_RPS=480 WARMUP_TARGET_RPS=300 SKITRAK_REPORT_METRICS=true python3 /Users/lincai/Desktop/CS6650/Assignment3/monitoring/guarded_client.py --queues /private/tmp/a3-queues.jsonl --output-dir /private/tmp/a3-dry-plan/guard -- java -cp /Users/lincai/Desktop/CS6650/Assignment3/client-part2/target/classes LoadClient full 30 96 32 > client.log 2>&1

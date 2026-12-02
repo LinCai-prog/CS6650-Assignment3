@@ -1,0 +1,10 @@
+[
+  {"eventId":"8ff00880-e928-4f20-a748-000000000001","resortID":"1","dayID":"017","skierID":"00042","liftID":"2","vertical":74,"time":101,"timestamp":"2099-01-17T09:00:05Z","serverId":"synthetic-a3-fixture"},
+  {"eventId":"8ff00880-e928-4f20-a748-000000000002","resortID":"1","dayID":"017","skierID":"00042","liftID":"2","vertical":74,"time":102,"timestamp":"2099-01-17T10:00:05.500+01:00","serverId":"synthetic-a3-fixture"},
+  {"eventId":"8ff00880-e928-4f20-a748-000000000003","resortID":"1","dayID":"017","skierID":"00042","liftID":"1","vertical":167,"time":103,"timestamp":"2099-01-17T09:00:20Z","serverId":"synthetic-a3-fixture"},
+  {"eventId":"8ff00880-e928-4f20-a748-000000000004","resortID":"1","dayID":"017","skierID":"00042","liftID":"1","vertical":167,"time":104,"timestamp":"2099-01-17T09:01:00Z","serverId":"synthetic-a3-fixture"},
+  {"eventId":"8ff00880-e928-4f20-a748-000000000005","resortID":"1","dayID":"017","skierID":"00073","liftID":"24","vertical":200,"time":105,"timestamp":"2099-01-17T09:01:06Z","serverId":"synthetic-a3-fixture"},
+  {"eventId":"8ff00880-e928-4f20-a748-000000000006","resortID":"2","dayID":"017","skierID":"00042","liftID":"3","vertical":344,"time":106,"timestamp":"2099-01-17T09:01:40Z","serverId":"synthetic-a3-fixture"},
+  {"eventId":"8ff00880-e928-4f20-a748-000000000007","resortID":"1","dayID":"018","skierID":"00042","liftID":"7","vertical":104,"time":107,"timestamp":"2099-01-18T09:00:05Z","serverId":"synthetic-a3-fixture"},
+  {"eventId":"8ff00880-e928-4f20-a748-000000000001","resortID":"1","dayID":"017","skierID":"00042","liftID":"2","vertical":74,"time":101,"timestamp":"2099-01-17T09:00:05Z","serverId":"synthetic-a3-fixture"}
+]

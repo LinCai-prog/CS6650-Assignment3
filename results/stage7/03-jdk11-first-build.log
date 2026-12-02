@@ -1,0 +1,602 @@
+openjdk version "11.0.32.1" 2026-08-18 LTS
+OpenJDK Runtime Environment Corretto-11.0.32.12.1 (build 11.0.32.1+12-LTS)
+OpenJDK 64-Bit Server VM Corretto-11.0.32.12.1 (build 11.0.32.1+12-LTS, mixed mode)
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] leaderboard-common                                                 [jar]
+[INFO] ski-servlet                                                        [war]
+[INFO] consumer                                                           [jar]
+[INFO] client-part1                                                       [jar]
+[INFO] consumer-v3                                                        [jar]
+[INFO] assignment2                                                        [pom]
+[INFO] 
+[INFO] -------------------< cs6650.lab2:leaderboard-common >-------------------
+[INFO] Building leaderboard-common 1.0-SNAPSHOT                           [1/6]
+[INFO]   from leaderboard-common/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ leaderboard-common ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running model.LeaderboardUpdateTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in model.LeaderboardUpdateTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ leaderboard-common ---
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:ski-servlet >-----------------------
+[INFO] Building ski-servlet 1.0-SNAPSHOT                                  [2/6]
+[INFO]   from server-v2/pom.xml
+[INFO] --------------------------------[ war ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ ski-servlet ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ ski-servlet ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 23 source files with javac [debug release 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ ski-servlet ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/server-v2/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ ski-servlet ---
+[INFO] Changes detected - recompiling the module! :dependency
+[INFO] Compiling 2 source files with javac [debug release 11] to target/test-classes
+[INFO] /Users/lincai/Desktop/CS6650/Assignment3/server-v2/src/test/java/leaderboard/LeaderboardSessionsTest.java: /Users/lincai/Desktop/CS6650/Assignment3/server-v2/src/test/java/leaderboard/LeaderboardSessionsTest.java uses unchecked or unsafe operations.
+[INFO] /Users/lincai/Desktop/CS6650/Assignment3/server-v2/src/test/java/leaderboard/LeaderboardSessionsTest.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ ski-servlet ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running leaderboard.LeaderboardSessionsTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.320 s -- in leaderboard.LeaderboardSessionsTest
+[INFO] Running leaderboard.RabbitGenerationProbeTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 s -- in leaderboard.RabbitGenerationProbeTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[WARNING] Tests run: 12, Failures: 0, Errors: 0, Skipped: 1
+[INFO] 
+[INFO] 
+[INFO] --- war:3.3.2:war (default-war) @ ski-servlet ---
+[INFO] Packaging webapp
+[INFO] Assembling webapp [ski-servlet] in [/Users/lincai/Desktop/CS6650/Assignment3/server-v2/target/ski-servlet-1.0-SNAPSHOT]
+[INFO] Processing war project
+[INFO] Copying webapp resources [/Users/lincai/Desktop/CS6650/Assignment3/server-v2/web]
+[INFO] Building war: /Users/lincai/Desktop/CS6650/Assignment3/server-v2/target/ski-servlet-1.0-SNAPSHOT.war
+[INFO] 
+[INFO] ------------------------< cs6650.lab2:consumer >------------------------
+[INFO] Building consumer 1.0-SNAPSHOT                                     [3/6]
+[INFO]   from consumer/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ consumer ---
+[INFO] Copying 0 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ consumer ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ consumer ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ consumer ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ consumer ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running websocket.LeaderboardPipelineTest
+WebSocket connected: a78bd425-1263-40ce-8914-d9b748f92966
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.578 s -- in websocket.LeaderboardPipelineTest
+[INFO] Running websocket.LeaderboardWebSocketServerTest
+WebSocket connected: 04902dc3-4ae5-40ef-bc81-ad96a4f1a046
+WebSocket connected: 959a80c0-1600-47ae-a879-a1de245859c9
+Leaderboard update broadcast for resort:3:day:1
+WebSocket connected: fca60075-e1c6-4c6b-bfa7-9e30be9fed4b
+WebSocket disconnected: fca60075-e1c6-4c6b-bfa7-9e30be9fed4b
+WebSocket connected: e91fb151-1c03-411a-bf30-1586bb04bbf7
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+WebSocket connected: 02efd070-1a3c-47f0-a83b-b201fa25e460
+WebSocket connected: ea405d53-97af-482f-88db-dd09bf858973
+Failed to send leaderboard update to ea405d53-97af-482f-88db-dd09bf858973: java.lang.IllegalStateException: temporary send failure
+Leaderboard update broadcast for resort:3:day:1
+WebSocket connected: bb5b04e0-e0e5-46ff-82cb-9adeaa8cf249
+WebSocket connected: 2338dd0e-1a60-4e44-96c0-1a82f6792cfd
+WebSocket connected: 0bff4757-c6f8-4fb9-acc6-015f2f65cd7e
+Leaderboard update broadcast for resort:3:day:1
+WebSocket connected: ed9126f9-5131-4e63-b991-187e874b574f
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.033 s -- in websocket.LeaderboardWebSocketServerTest
+[INFO] Running websocket.SubscriptionManagerTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in websocket.SubscriptionManagerTest
+[INFO] Running rabbitmq.LeaderboardUpdatePublisherTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.071 s -- in rabbitmq.LeaderboardUpdatePublisherTest
+[INFO] Running rabbitmq.ResortConsumerPublisherTest
+Listening on queue: resort.3
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in rabbitmq.ResortConsumerPublisherTest
+[INFO] Running rabbitmq.ResortConsumerBatchTest
+Listening on queue: resort.1
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.025 s -- in rabbitmq.ResortConsumerBatchTest
+[INFO] Running rabbitmq.ResortConsumerShutdownTest
+Listening on queue: resort.3
+Task not accepted for resort 3 (shutdown or worker rejection).
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in rabbitmq.ResortConsumerShutdownTest
+[INFO] Running rabbitmq.ResortConsumerPostCommitTest
+Listening on queue: resort.3
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in rabbitmq.ResortConsumerPostCommitTest
+[INFO] Running rabbitmq.BatchAcknowledgementsTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.084 s -- in rabbitmq.BatchAcknowledgementsTest
+[INFO] Running rabbitmq.LeaderboardUpdateSubscriberTest
+Listening for leaderboard updates on: ws-one
+Listening for leaderboard updates on: ws-two
+Listening for leaderboard updates on: ws-one
+Invalid leaderboard notification: java.lang.NullPointerException
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.090 s -- in rabbitmq.LeaderboardUpdateSubscriberTest
+[INFO] Running rabbitmq.ReceiptTimingTest
+Listening on queue: resort.1
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in rabbitmq.ReceiptTimingTest
+[INFO] Running rabbitmq.LeaderboardSnapshotResponderTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in rabbitmq.LeaderboardSnapshotResponderTest
+[INFO] Running storage.InMemoryLeaderboardStoreTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in storage.InMemoryLeaderboardStoreTest
+[INFO] Running storage.BatchTransactionTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in storage.BatchTransactionTest
+[INFO] Running storage.SqliteLeaderboardStoreTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.067 s -- in storage.SqliteLeaderboardStoreTest
+[INFO] Running storage.LeaderboardChangeTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 s -- in storage.LeaderboardChangeTest
+[INFO] Running storage.BackgroundCheckpointTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.065 s -- in storage.BackgroundCheckpointTest
+[INFO] Running concurrency.ConsumerWorkerPoolIntegrationTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in concurrency.ConsumerWorkerPoolIntegrationTest
+[INFO] Running concurrency.TaskAdmissionGateTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in concurrency.TaskAdmissionGateTest
+[INFO] Running concurrency.ResortSerialExecutorTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in concurrency.ResortSerialExecutorTest
+[INFO] Running service.StageLatencyTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in service.StageLatencyTest
+[INFO] Running service.BatchingSwipeProcessorTest
+Database batch retry 1: SQLException
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.066 s -- in service.BatchingSwipeProcessorTest
+[INFO] Running service.AggregationMetricsTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in service.AggregationMetricsTest
+[INFO] Running service.LeaderboardAggregatorTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in service.LeaderboardAggregatorTest
+[INFO] Running validation.SwipeEventValidatorTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in validation.SwipeEventValidatorTest
+[INFO] Running validation.MessageFailureClassifierTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in validation.MessageFailureClassifierTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 75, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ consumer ---
+[INFO] 
+[INFO] --- shade:3.6.0:shade (default) @ consumer ---
+[INFO] Including cs6650.lab2:leaderboard-common:jar:1.0-SNAPSHOT in the shaded jar.
+[INFO] Including com.rabbitmq:amqp-client:jar:5.37.0 in the shaded jar.
+[INFO] Including org.slf4j:slf4j-api:jar:1.7.36 in the shaded jar.
+[INFO] Including io.netty:netty-transport:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-common:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-buffer:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-resolver:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-base:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-compression:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-protobuf:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-marshalling:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-handler:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-transport-native-unix-common:jar:4.2.18.Final in the shaded jar.
+[INFO] Including com.google.code.gson:gson:jar:2.10.1 in the shaded jar.
+[INFO] Including org.slf4j:slf4j-simple:jar:1.7.36 in the shaded jar.
+[INFO] Including org.xerial:sqlite-jdbc:jar:3.49.1.0 in the shaded jar.
+[INFO] Including org.java-websocket:Java-WebSocket:jar:1.6.0 in the shaded jar.
+[WARNING] consumer-1.0-SNAPSHOT.jar, netty-common-4.2.18.Final.jar define 662 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/io.netty/netty-common/pom.properties
+[WARNING]   - META-INF/maven/io.netty/netty-common/pom.xml
+[WARNING]   - META-INF/maven/org.jctools/jctools-core-jdk11/pom.properties
+[WARNING]   - META-INF/maven/org.jctools/jctools-core-jdk11/pom.xml
+[WARNING]   - META-INF/maven/org.jctools/jctools-core/pom.properties
+[WARNING]   - META-INF/maven/org.jctools/jctools-core/pom.xml
+[WARNING]   - META-INF/native-image/io.netty/netty-common/native-image.properties
+[WARNING]   - META-INF/native-image/io.netty/netty-common/reflect-config.json
+[WARNING]   - META-INF/services/reactor.blockhound.integration.BlockHoundIntegration
+[WARNING]   - io.netty.util.AbstractConstant
+[WARNING]   - 652 more...
+[WARNING] Java-WebSocket-1.6.0.jar, amqp-client-5.37.0.jar, consumer-1.0-SNAPSHOT.jar, gson-2.10.1.jar, leaderboard-common-1.0-SNAPSHOT.jar, netty-buffer-4.2.18.Final.jar, netty-codec-4.2.18.Final.jar, netty-codec-base-4.2.18.Final.jar, netty-codec-compression-4.2.18.Final.jar, netty-codec-marshalling-4.2.18.Final.jar, netty-codec-protobuf-4.2.18.Final.jar, netty-common-4.2.18.Final.jar, netty-handler-4.2.18.Final.jar, netty-resolver-4.2.18.Final.jar, netty-transport-4.2.18.Final.jar, netty-transport-native-unix-common-4.2.18.Final.jar, slf4j-api-1.7.36.jar, slf4j-simple-1.7.36.jar, sqlite-jdbc-3.49.1.0.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/MANIFEST.MF
+[WARNING] Java-WebSocket-1.6.0.jar, consumer-1.0-SNAPSHOT.jar define 89 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/org.java-websocket/Java-WebSocket/pom.properties
+[WARNING]   - META-INF/maven/org.java-websocket/Java-WebSocket/pom.xml
+[WARNING]   - org.java_websocket.AbstractWebSocket
+[WARNING]   - org.java_websocket.AbstractWebSocket$1
+[WARNING]   - org.java_websocket.AbstractWrappedByteChannel
+[WARNING]   - org.java_websocket.SSLSocketChannel
+[WARNING]   - org.java_websocket.SSLSocketChannel$1
+[WARNING]   - org.java_websocket.SSLSocketChannel2
+[WARNING]   - org.java_websocket.SocketChannelIOHelper
+[WARNING]   - org.java_websocket.WebSocket
+[WARNING]   - 79 more...
+[WARNING] consumer-1.0-SNAPSHOT.jar, netty-buffer-4.2.18.Final.jar define 179 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/io.netty/netty-buffer/pom.properties
+[WARNING]   - META-INF/maven/io.netty/netty-buffer/pom.xml
+[WARNING]   - META-INF/native-image/io.netty/netty-buffer/native-image.properties
+[WARNING]   - META-INF/native-image/io.netty/netty-buffer/reflect-config.json
+[WARNING]   - io.netty.buffer.AbstractAllocatorEvent
+[WARNING]   - io.netty.buffer.AbstractBufferEvent
+[WARNING]   - io.netty.buffer.AbstractByteBuf
+[WARNING]   - io.netty.buffer.AbstractByteBufAllocator
+[WARNING]   - io.netty.buffer.AbstractChunkEvent
+[WARNING]   - io.netty.buffer.AbstractDerivedByteBuf
+[WARNING]   - 169 more...
+[WARNING] consumer-1.0-SNAPSHOT.jar, slf4j-api-1.7.36.jar define 36 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/org.slf4j/slf4j-api/pom.properties
+[WARNING]   - META-INF/maven/org.slf4j/slf4j-api/pom.xml
+[WARNING]   - org.slf4j.ILoggerFactory
+[WARNING]   - org.slf4j.IMarkerFactory
+[WARNING]   - org.slf4j.Logger
+[WARNING]   - org.slf4j.LoggerFactory
+[WARNING]   - org.slf4j.MDC
+[WARNING]   - org.slf4j.MDC$1
+[WARNING]   - org.slf4j.MDC$MDCCloseable
+[WARNING]   - org.slf4j.Marker
+[WARNING]   - 26 more...
+[WARNING] Java-WebSocket-1.6.0.jar, consumer-1.0-SNAPSHOT.jar, gson-2.10.1.jar, sqlite-jdbc-3.49.1.0.jar define 1 overlapping classes: 
+[WARNING]   - META-INF.versions.9.module-info
+[WARNING] consumer-1.0-SNAPSHOT.jar, slf4j-simple-1.7.36.jar define 12 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/org.slf4j/slf4j-simple/pom.properties
+[WARNING]   - META-INF/maven/org.slf4j/slf4j-simple/pom.xml
+[WARNING]   - org.slf4j.impl.OutputChoice
+[WARNING]   - org.slf4j.impl.OutputChoice$1
+[WARNING]   - org.slf4j.impl.OutputChoice$OutputChoiceType
+[WARNING]   - org.slf4j.impl.SimpleLogger
+[WARNING]   - org.slf4j.impl.SimpleLoggerConfiguration
+[WARNING]   - org.slf4j.impl.SimpleLoggerConfiguration$1
+[WARNING]   - org.slf4j.impl.SimpleLoggerFactory
+[WARNING]   - org.slf4j.impl.StaticLoggerBinder
+[WARNING]   - 2 more...
+[WARNING] consumer-1.0-SNAPSHOT.jar, netty-codec-protobuf-4.2.18.Final.jar define 9 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/io.netty/netty-codec-protobuf/pom.properties
+[WARNING]   - META-INF/maven/io.netty/netty-codec-protobuf/pom.xml
+[WARNING]   - META-INF/native-image/io.netty/netty-codec-protobuf/generated/handlers/reflect-config.json
+[WARNING]   - io.netty.handler.codec.protobuf.ProtobufDecoder
+[WARNING]   - io.netty.handler.codec.protobuf.ProtobufDecoderNano
+[WARNING]   - io.netty.handler.codec.protobuf.ProtobufEncoder
+[WARNING]   - io.netty.handler.codec.protobuf.ProtobufEncoderNano
+[WARNING]   - io.netty.handler.codec.protobuf.ProtobufVarint32FrameDecoder
+[WARNING]   - io.netty.handler.codec.protobuf.ProtobufVarint32LengthFieldPrepender
+[WARNING] consumer-1.0-SNAPSHOT.jar, leaderboard-common-1.0-SNAPSHOT.jar define 3 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/cs6650.lab2/leaderboard-common/pom.properties
+[WARNING]   - META-INF/maven/cs6650.lab2/leaderboard-common/pom.xml
+[WARNING]   - model.LeaderboardUpdate
+[WARNING] consumer-1.0-SNAPSHOT.jar, netty-handler-4.2.18.Final.jar define 344 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/io.netty/netty-handler/pom.properties
+[WARNING]   - META-INF/maven/io.netty/netty-handler/pom.xml
+[WARNING]   - META-INF/native-image/io.netty/netty-handler/generated/handlers/reflect-config.json
+[WARNING]   - META-INF/native-image/io.netty/netty-handler/native-image.properties
+[WARNING]   - META-INF/native-image/io.netty/netty-handler/reflect-config.json
+[WARNING]   - io.netty.handler.address.DynamicAddressConnectHandler
+[WARNING]   - io.netty.handler.address.ResolveAddressHandler
+[WARNING]   - io.netty.handler.flow.FlowControlHandler
+[WARNING]   - io.netty.handler.flow.FlowControlHandler$1
+[WARNING]   - io.netty.handler.flow.FlowControlHandler$RecyclableArrayDeque
+[WARNING]   - 334 more...
+[WARNING] consumer-1.0-SNAPSHOT.jar, netty-codec-compression-4.2.18.Final.jar define 138 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/io.netty/netty-codec-compression/pom.properties
+[WARNING]   - META-INF/maven/io.netty/netty-codec-compression/pom.xml
+[WARNING]   - META-INF/native-image/io.netty/netty-codec-compression/generated/handlers/reflect-config.json
+[WARNING]   - META-INF/native-image/io.netty/netty-codec-compression/native-image.properties
+[WARNING]   - io.netty.handler.codec.compression.Brotli
+[WARNING]   - io.netty.handler.codec.compression.BrotliDecoder
+[WARNING]   - io.netty.handler.codec.compression.BrotliDecoder$1
+[WARNING]   - io.netty.handler.codec.compression.BrotliDecoder$State
+[WARNING]   - io.netty.handler.codec.compression.BrotliDecompressor
+[WARNING]   - io.netty.handler.codec.compression.BrotliDecompressor$1
+[WARNING]   - 128 more...
+[WARNING] consumer-1.0-SNAPSHOT.jar, netty-buffer-4.2.18.Final.jar, netty-codec-4.2.18.Final.jar, netty-codec-base-4.2.18.Final.jar, netty-codec-compression-4.2.18.Final.jar, netty-codec-marshalling-4.2.18.Final.jar, netty-codec-protobuf-4.2.18.Final.jar, netty-common-4.2.18.Final.jar, netty-handler-4.2.18.Final.jar, netty-resolver-4.2.18.Final.jar, netty-transport-4.2.18.Final.jar, netty-transport-native-unix-common-4.2.18.Final.jar define 2 overlapping class and resource: 
+[WARNING]   - META-INF.versions.11.module-info
+[WARNING]   - META-INF/io.netty.versions.properties
+[WARNING] consumer-1.0-SNAPSHOT.jar, sqlite-jdbc-3.49.1.0.jar define 160 overlapping classes and resources: 
+[WARNING]   - META-INF.versions.9.org.sqlite.nativeimage.SqliteJdbcFeature
+[WARNING]   - META-INF.versions.9.org.sqlite.nativeimage.SqliteJdbcFeature$1
+[WARNING]   - META-INF.versions.9.org.sqlite.nativeimage.SqliteJdbcFeature$SqliteJdbcFeatureException
+[WARNING]   - META-INF/maven/org.xerial/sqlite-jdbc/LICENSE
+[WARNING]   - META-INF/maven/org.xerial/sqlite-jdbc/LICENSE.zentus
+[WARNING]   - META-INF/maven/org.xerial/sqlite-jdbc/VERSION
+[WARNING]   - META-INF/maven/org.xerial/sqlite-jdbc/pom.properties
+[WARNING]   - META-INF/maven/org.xerial/sqlite-jdbc/pom.xml
+[WARNING]   - META-INF/native-image/org.xerial/sqlite-jdbc/native-image.properties
+[WARNING]   - META-INF/services/java.sql.Driver
+[WARNING]   - 150 more...
+[WARNING] consumer-1.0-SNAPSHOT.jar, netty-resolver-4.2.18.Final.jar define 24 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/io.netty/netty-resolver/pom.properties
+[WARNING]   - META-INF/maven/io.netty/netty-resolver/pom.xml
+[WARNING]   - io.netty.resolver.AbstractAddressResolver
+[WARNING]   - io.netty.resolver.AddressResolver
+[WARNING]   - io.netty.resolver.AddressResolverGroup
+[WARNING]   - io.netty.resolver.CompositeNameResolver
+[WARNING]   - io.netty.resolver.DefaultAddressResolverGroup
+[WARNING]   - io.netty.resolver.DefaultHostsFileEntriesResolver
+[WARNING]   - io.netty.resolver.DefaultHostsFileEntriesResolver$1
+[WARNING]   - io.netty.resolver.DefaultNameResolver
+[WARNING]   - 14 more...
+[WARNING] consumer-1.0-SNAPSHOT.jar, netty-transport-native-unix-common-4.2.18.Final.jar define 34 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/io.netty/netty-transport-native-unix-common/pom.properties
+[WARNING]   - META-INF/maven/io.netty/netty-transport-native-unix-common/pom.xml
+[WARNING]   - io.netty.channel.unix.Buffer
+[WARNING]   - io.netty.channel.unix.DatagramSocketAddress
+[WARNING]   - io.netty.channel.unix.DomainDatagramChannel
+[WARNING]   - io.netty.channel.unix.DomainDatagramChannelConfig
+[WARNING]   - io.netty.channel.unix.DomainDatagramPacket
+[WARNING]   - io.netty.channel.unix.DomainDatagramSocketAddress
+[WARNING]   - io.netty.channel.unix.DomainSocketAddress
+[WARNING]   - io.netty.channel.unix.DomainSocketChannel
+[WARNING]   - 24 more...
+[WARNING] consumer-1.0-SNAPSHOT.jar, gson-2.10.1.jar define 219 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/com.google.code.gson/gson/pom.properties
+[WARNING]   - META-INF/maven/com.google.code.gson/gson/pom.xml
+[WARNING]   - com.google.gson.ExclusionStrategy
+[WARNING]   - com.google.gson.FieldAttributes
+[WARNING]   - com.google.gson.FieldNamingPolicy
+[WARNING]   - com.google.gson.FieldNamingPolicy$1
+[WARNING]   - com.google.gson.FieldNamingPolicy$2
+[WARNING]   - com.google.gson.FieldNamingPolicy$3
+[WARNING]   - com.google.gson.FieldNamingPolicy$4
+[WARNING]   - com.google.gson.FieldNamingPolicy$5
+[WARNING]   - 209 more...
+[WARNING] consumer-1.0-SNAPSHOT.jar, netty-codec-marshalling-4.2.18.Final.jar define 18 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/io.netty/netty-codec-marshalling/pom.properties
+[WARNING]   - META-INF/maven/io.netty/netty-codec-marshalling/pom.xml
+[WARNING]   - META-INF/native-image/io.netty/netty-codec-marshalling/generated/handlers/reflect-config.json
+[WARNING]   - io.netty.handler.codec.marshalling.ChannelBufferByteInput
+[WARNING]   - io.netty.handler.codec.marshalling.ChannelBufferByteOutput
+[WARNING]   - io.netty.handler.codec.marshalling.CompatibleMarshallingDecoder
+[WARNING]   - io.netty.handler.codec.marshalling.CompatibleMarshallingEncoder
+[WARNING]   - io.netty.handler.codec.marshalling.ContextBoundUnmarshallerProvider
+[WARNING]   - io.netty.handler.codec.marshalling.DefaultMarshallerProvider
+[WARNING]   - io.netty.handler.codec.marshalling.DefaultUnmarshallerProvider
+[WARNING]   - 8 more...
+[WARNING] consumer-1.0-SNAPSHOT.jar, netty-codec-4.2.18.Final.jar define 2 overlapping resources: 
+[WARNING]   - META-INF/maven/io.netty/netty-codec/pom.properties
+[WARNING]   - META-INF/maven/io.netty/netty-codec/pom.xml
+[WARNING] consumer-1.0-SNAPSHOT.jar, netty-codec-base-4.2.18.Final.jar define 99 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/io.netty/netty-codec-base/pom.properties
+[WARNING]   - META-INF/maven/io.netty/netty-codec-base/pom.xml
+[WARNING]   - META-INF/native-image/io.netty/netty-codec-base/generated/handlers/reflect-config.json
+[WARNING]   - io.netty.handler.codec.AdaptiveCumulator
+[WARNING]   - io.netty.handler.codec.AsciiHeadersEncoder
+[WARNING]   - io.netty.handler.codec.AsciiHeadersEncoder$1
+[WARNING]   - io.netty.handler.codec.AsciiHeadersEncoder$NewlineType
+[WARNING]   - io.netty.handler.codec.AsciiHeadersEncoder$SeparatorType
+[WARNING]   - io.netty.handler.codec.ByteToMessageCodec
+[WARNING]   - io.netty.handler.codec.ByteToMessageCodec$1
+[WARNING]   - 89 more...
+[WARNING] consumer-1.0-SNAPSHOT.jar, netty-transport-4.2.18.Final.jar define 392 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/io.netty/netty-transport/pom.properties
+[WARNING]   - META-INF/maven/io.netty/netty-transport/pom.xml
+[WARNING]   - META-INF/native-image/io.netty/netty-transport/generated/handlers/reflect-config.json
+[WARNING]   - META-INF/native-image/io.netty/netty-transport/reflect-config.json
+[WARNING]   - io.netty.bootstrap.AbstractBootstrap
+[WARNING]   - io.netty.bootstrap.AbstractBootstrap$1
+[WARNING]   - io.netty.bootstrap.AbstractBootstrap$PendingRegistrationPromise
+[WARNING]   - io.netty.bootstrap.AbstractBootstrapConfig
+[WARNING]   - io.netty.bootstrap.Bootstrap
+[WARNING]   - io.netty.bootstrap.Bootstrap$1
+[WARNING]   - 382 more...
+[WARNING] amqp-client-5.37.0.jar, consumer-1.0-SNAPSHOT.jar define 586 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/com.rabbitmq/amqp-client/pom.properties
+[WARNING]   - META-INF/maven/com.rabbitmq/amqp-client/pom.xml
+[WARNING]   - META-INF/native-image/com.rabbitmq/amqp-client/native-image.properties
+[WARNING]   - com.rabbitmq.client.AMQP
+[WARNING]   - com.rabbitmq.client.AMQP$Access
+[WARNING]   - com.rabbitmq.client.AMQP$Access$Request
+[WARNING]   - com.rabbitmq.client.AMQP$Access$Request$Builder
+[WARNING]   - com.rabbitmq.client.AMQP$Access$RequestOk
+[WARNING]   - com.rabbitmq.client.AMQP$Access$RequestOk$Builder
+[WARNING]   - com.rabbitmq.client.AMQP$Basic
+[WARNING]   - 576 more...
+[WARNING] maven-shade-plugin has detected that some files are
+[WARNING] present in two or more JARs. When this happens, only one
+[WARNING] single version of the file is copied to the uber jar.
+[WARNING] Usually this is not harmful and you can skip these warnings,
+[WARNING] otherwise try to manually exclude artifacts based on
+[WARNING] mvn dependency:tree -Ddetail=true and the above output.
+[WARNING] See https://maven.apache.org/plugins/maven-shade-plugin/
+[INFO] Replacing original artifact with shaded artifact.
+[INFO] Replacing /Users/lincai/Desktop/CS6650/Assignment3/consumer/target/consumer-1.0-SNAPSHOT.jar with /Users/lincai/Desktop/CS6650/Assignment3/consumer/target/consumer-1.0-SNAPSHOT-shaded.jar
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:client-part1 >----------------------
+[INFO] Building client-part1 1.0-SNAPSHOT                                 [4/6]
+[INFO]   from client-part2/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ client-part1 ---
+[INFO] Copying 0 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ client-part1 ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 13 source files with javac [debug target 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ client-part1 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/client-part2/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ client-part1 ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 4 source files with javac [debug target 11] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ client-part1 ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ client-part1 ---
+[INFO] Building jar: /Users/lincai/Desktop/CS6650/Assignment3/client-part2/target/client-part1-1.0-SNAPSHOT.jar
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:consumer-v3 >-----------------------
+[INFO] Building consumer-v3 1.0-SNAPSHOT                                  [5/6]
+[INFO]   from consumer-v3/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ consumer-v3 ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 32 source files with javac [debug release 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ consumer-v3 ---
+[INFO] Changes detected - recompiling the module! :dependency
+[INFO] Compiling 17 source files with javac [debug release 11] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ consumer-v3 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running skitrak.consumer.v3.pipeline.ResortSerialExecutorTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in skitrak.consumer.v3.pipeline.ResortSerialExecutorTest
+[INFO] Running skitrak.consumer.v3.pipeline.AckProgressTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in skitrak.consumer.v3.pipeline.AckProgressTest
+[INFO] Running skitrak.consumer.v3.pipeline.SwipeBatchSchedulerPostgresTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 s -- in skitrak.consumer.v3.pipeline.SwipeBatchSchedulerPostgresTest
+[INFO] Running skitrak.consumer.v3.pipeline.SwipeBatchSchedulerTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.126 s -- in skitrak.consumer.v3.pipeline.SwipeBatchSchedulerTest
+[INFO] Running skitrak.consumer.v3.pipeline.ConsumerPipelineTest
+[INFO] Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in skitrak.consumer.v3.pipeline.ConsumerPipelineTest
+[INFO] Running skitrak.consumer.v3.pipeline.DatabaseCircuitBreakerTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in skitrak.consumer.v3.pipeline.DatabaseCircuitBreakerTest
+[INFO] Running skitrak.consumer.v3.pipeline.ValidatedSwipeTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in skitrak.consumer.v3.pipeline.ValidatedSwipeTest
+[INFO] Running skitrak.consumer.v3.LeaderboardVersionTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in skitrak.consumer.v3.LeaderboardVersionTest
+[INFO] Running skitrak.consumer.v3.rabbitmq.ConsumerRecoveryPostgresTest
+[WARNING] Tests run: 10, Failures: 0, Errors: 0, Skipped: 10, Time elapsed: 0 s -- in skitrak.consumer.v3.rabbitmq.ConsumerRecoveryPostgresTest
+[INFO] Running skitrak.consumer.v3.rabbitmq.RabbitSwipeRestartPostgresTest
+[WARNING] Tests run: 2, Failures: 0, Errors: 0, Skipped: 2, Time elapsed: 0 s -- in skitrak.consumer.v3.rabbitmq.RabbitSwipeRestartPostgresTest
+[INFO] Running skitrak.consumer.v3.rabbitmq.RabbitSwipeSettlementPostgresTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 s -- in skitrak.consumer.v3.rabbitmq.RabbitSwipeSettlementPostgresTest
+[INFO] Running skitrak.consumer.v3.leaderboard.LeaderboardCorrectionPostgresTest
+[WARNING] Tests run: 2, Failures: 0, Errors: 0, Skipped: 2, Time elapsed: 0 s -- in skitrak.consumer.v3.leaderboard.LeaderboardCorrectionPostgresTest
+[INFO] Running skitrak.consumer.v3.leaderboard.BoardTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in skitrak.consumer.v3.leaderboard.BoardTest
+[INFO] Running skitrak.consumer.v3.leaderboard.RabbitLeaderboardTransportTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 s -- in skitrak.consumer.v3.leaderboard.RabbitLeaderboardTransportTest
+[INFO] Running skitrak.consumer.v3.leaderboard.LiveLeaderboardPostgresTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 s -- in skitrak.consumer.v3.leaderboard.LiveLeaderboardPostgresTest
+[INFO] Running skitrak.consumer.v3.leaderboard.OrderedPublicationTest
+Dec 01, 2026 12:11:23 PM skitrak.consumer.v3.leaderboard.OrderedPublication publishHead
+WARNING: Leaderboard publication failed: IOException
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in skitrak.consumer.v3.leaderboard.OrderedPublicationTest
+[INFO] Running skitrak.consumer.v3.storage.PostgresConsumerStoreTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 s -- in skitrak.consumer.v3.storage.PostgresConsumerStoreTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[WARNING] Tests run: 73, Failures: 0, Errors: 0, Skipped: 19
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ consumer-v3 ---
+[INFO] Building jar: /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/target/consumer-v3-1.0-SNAPSHOT.jar
+[INFO] 
+[INFO] --- shade:3.6.0:shade (default) @ consumer-v3 ---
+[INFO] Including cs6650.lab2:leaderboard-common:jar:1.0-SNAPSHOT in the shaded jar.
+[INFO] Including com.rabbitmq:amqp-client:jar:5.37.0 in the shaded jar.
+[INFO] Including org.slf4j:slf4j-api:jar:1.7.36 in the shaded jar.
+[INFO] Including io.netty:netty-transport:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-common:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-buffer:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-resolver:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-base:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-compression:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-protobuf:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-marshalling:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-handler:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-transport-native-unix-common:jar:4.2.18.Final in the shaded jar.
+[INFO] Including org.slf4j:slf4j-simple:jar:1.7.36 in the shaded jar.
+[INFO] Including com.zaxxer:HikariCP:jar:5.1.0 in the shaded jar.
+[INFO] Including com.google.code.gson:gson:jar:2.10.1 in the shaded jar.
+[INFO] Including org.postgresql:postgresql:jar:42.7.15 in the shaded jar.
+[INFO] Including org.checkerframework:checker-qual:jar:3.55.1 in the shaded jar.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] netty-buffer-4.2.18.Final.jar, netty-codec-4.2.18.Final.jar, netty-codec-base-4.2.18.Final.jar, netty-codec-compression-4.2.18.Final.jar, netty-codec-marshalling-4.2.18.Final.jar, netty-codec-protobuf-4.2.18.Final.jar, netty-common-4.2.18.Final.jar, netty-handler-4.2.18.Final.jar, netty-resolver-4.2.18.Final.jar, netty-transport-4.2.18.Final.jar, netty-transport-native-unix-common-4.2.18.Final.jar define 2 overlapping class and resource: 
+[WARNING]   - META-INF.versions.11.module-info
+[WARNING]   - META-INF/io.netty.versions.properties
+[WARNING] HikariCP-5.1.0.jar, amqp-client-5.37.0.jar, checker-qual-3.55.1.jar, consumer-v3-1.0-SNAPSHOT.jar, gson-2.10.1.jar, leaderboard-common-1.0-SNAPSHOT.jar, netty-buffer-4.2.18.Final.jar, netty-codec-4.2.18.Final.jar, netty-codec-base-4.2.18.Final.jar, netty-codec-compression-4.2.18.Final.jar, netty-codec-marshalling-4.2.18.Final.jar, netty-codec-protobuf-4.2.18.Final.jar, netty-common-4.2.18.Final.jar, netty-handler-4.2.18.Final.jar, netty-resolver-4.2.18.Final.jar, netty-transport-4.2.18.Final.jar, netty-transport-native-unix-common-4.2.18.Final.jar, postgresql-42.7.15.jar, slf4j-api-1.7.36.jar, slf4j-simple-1.7.36.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/MANIFEST.MF
+[WARNING] maven-shade-plugin has detected that some files are
+[WARNING] present in two or more JARs. When this happens, only one
+[WARNING] single version of the file is copied to the uber jar.
+[WARNING] Usually this is not harmful and you can skip these warnings,
+[WARNING] otherwise try to manually exclude artifacts based on
+[WARNING] mvn dependency:tree -Ddetail=true and the above output.
+[WARNING] See https://maven.apache.org/plugins/maven-shade-plugin/
+[INFO] Attaching shaded artifact.
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:assignment2 >-----------------------
+[INFO] Building assignment2 1.0-SNAPSHOT                                  [6/6]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for assignment2 1.0-SNAPSHOT:
+[INFO] 
+[INFO] leaderboard-common ................................. SUCCESS [  0.578 s]
+[INFO] ski-servlet ........................................ SUCCESS [  1.156 s]
+[INFO] consumer ........................................... SUCCESS [  2.474 s]
+[INFO] client-part1 ....................................... SUCCESS [  0.157 s]
+[INFO] consumer-v3 ........................................ SUCCESS [  1.134 s]
+[INFO] assignment2 ........................................ SUCCESS [  0.001 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.531 s
+[INFO] Finished at: 2026-12-01T12:11:23-08:00
+[INFO] ------------------------------------------------------------------------

@@ -1,0 +1,4 @@
+{
+  "status": "FAIL",
+  "error": "AssertionError('Timed out waiting for ingest health. Last transient error: HTTP Error 503: ')"
+}

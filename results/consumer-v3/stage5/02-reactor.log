@@ -1,0 +1,347 @@
+openjdk version "11.0.32.1" 2026-08-18 LTS
+OpenJDK Runtime Environment Corretto-11.0.32.12.1 (build 11.0.32.1+12-LTS)
+OpenJDK 64-Bit Server VM Corretto-11.0.32.12.1 (build 11.0.32.1+12-LTS, mixed mode)
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] leaderboard-common                                                 [jar]
+[INFO] ski-servlet                                                        [war]
+[INFO] consumer                                                           [jar]
+[INFO] client-part1                                                       [jar]
+[INFO] consumer-v3                                                        [jar]
+[INFO] 
+[INFO] -------------------< cs6650.lab2:leaderboard-common >-------------------
+[INFO] Building leaderboard-common 1.0-SNAPSHOT                           [1/5]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ leaderboard-common ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running model.LeaderboardUpdateTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in model.LeaderboardUpdateTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ leaderboard-common ---
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:ski-servlet >-----------------------
+[INFO] Building ski-servlet 1.0-SNAPSHOT                                  [2/5]
+[INFO]   from /Users/lincai/Desktop/CS6650/Assignment3/server-v2/pom.xml
+[INFO] --------------------------------[ war ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ ski-servlet ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ ski-servlet ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ ski-servlet ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/server-v2/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ ski-servlet ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ ski-servlet ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running leaderboard.LeaderboardSessionsTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.325 s -- in leaderboard.LeaderboardSessionsTest
+[INFO] Running leaderboard.RabbitGenerationProbeTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 s -- in leaderboard.RabbitGenerationProbeTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[WARNING] Tests run: 12, Failures: 0, Errors: 0, Skipped: 1
+[INFO] 
+[INFO] 
+[INFO] --- war:3.3.2:war (default-war) @ ski-servlet ---
+[INFO] Packaging webapp
+[INFO] Assembling webapp [ski-servlet] in [/Users/lincai/Desktop/CS6650/Assignment3/server-v2/target/ski-servlet-1.0-SNAPSHOT]
+[INFO] Processing war project
+[INFO] Copying webapp resources [/Users/lincai/Desktop/CS6650/Assignment3/server-v2/web]
+[INFO] Building war: /Users/lincai/Desktop/CS6650/Assignment3/server-v2/target/ski-servlet-1.0-SNAPSHOT.war
+[INFO] 
+[INFO] ------------------------< cs6650.lab2:consumer >------------------------
+[INFO] Building consumer 1.0-SNAPSHOT                                     [3/5]
+[INFO]   from /Users/lincai/Desktop/CS6650/Assignment3/consumer/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ consumer ---
+[INFO] Copying 0 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ consumer ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ consumer ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ consumer ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ consumer ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running websocket.LeaderboardPipelineTest
+WebSocket connected: ed616576-263a-43c5-95e9-56c2c1e3f0cc
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.565 s -- in websocket.LeaderboardPipelineTest
+[INFO] Running websocket.LeaderboardWebSocketServerTest
+WebSocket connected: d30777cf-c3a2-45f9-ae31-e414e8786fe3
+WebSocket connected: 53c69da8-ae7b-4004-9c3b-72e5aa449a8b
+Leaderboard update broadcast for resort:3:day:1
+WebSocket connected: 3727da8c-d218-4f31-b3be-5d33ff4e7a12
+WebSocket disconnected: 3727da8c-d218-4f31-b3be-5d33ff4e7a12
+WebSocket connected: f28ef826-70ab-4d8e-826c-b56e7de832d9
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+WebSocket connected: 8c4b07a7-59d2-4719-954b-0c945f92de2f
+WebSocket connected: 3a34b5f6-5867-4f32-9e50-b6b40eb1a1b8
+Failed to send leaderboard update to 3a34b5f6-5867-4f32-9e50-b6b40eb1a1b8: java.lang.IllegalStateException: temporary send failure
+Leaderboard update broadcast for resort:3:day:1
+WebSocket connected: f3709cca-aad3-4a2b-b87e-80b87ac7f3e6
+WebSocket connected: 00abae7e-6cac-4333-94f7-3844b19097ec
+WebSocket connected: 8e40be23-d0ad-43da-84c7-d2a7799077a4
+Leaderboard update broadcast for resort:3:day:1
+WebSocket connected: 680e85f3-8879-46a7-b2e8-33311c28a200
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+Leaderboard update broadcast for resort:3:day:1
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.033 s -- in websocket.LeaderboardWebSocketServerTest
+[INFO] Running websocket.SubscriptionManagerTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in websocket.SubscriptionManagerTest
+[INFO] Running rabbitmq.LeaderboardUpdatePublisherTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.070 s -- in rabbitmq.LeaderboardUpdatePublisherTest
+[INFO] Running rabbitmq.ResortConsumerPublisherTest
+Listening on queue: resort.3
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in rabbitmq.ResortConsumerPublisherTest
+[INFO] Running rabbitmq.ResortConsumerBatchTest
+Listening on queue: resort.1
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.026 s -- in rabbitmq.ResortConsumerBatchTest
+[INFO] Running rabbitmq.ResortConsumerShutdownTest
+Listening on queue: resort.3
+Task not accepted for resort 3 (shutdown or worker rejection).
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in rabbitmq.ResortConsumerShutdownTest
+[INFO] Running rabbitmq.ResortConsumerPostCommitTest
+Listening on queue: resort.3
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in rabbitmq.ResortConsumerPostCommitTest
+[INFO] Running rabbitmq.BatchAcknowledgementsTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.087 s -- in rabbitmq.BatchAcknowledgementsTest
+[INFO] Running rabbitmq.LeaderboardUpdateSubscriberTest
+Listening for leaderboard updates on: ws-one
+Listening for leaderboard updates on: ws-two
+Listening for leaderboard updates on: ws-one
+Invalid leaderboard notification: java.lang.NullPointerException
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.090 s -- in rabbitmq.LeaderboardUpdateSubscriberTest
+[INFO] Running rabbitmq.ReceiptTimingTest
+Listening on queue: resort.1
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in rabbitmq.ReceiptTimingTest
+[INFO] Running rabbitmq.LeaderboardSnapshotResponderTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in rabbitmq.LeaderboardSnapshotResponderTest
+[INFO] Running storage.InMemoryLeaderboardStoreTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in storage.InMemoryLeaderboardStoreTest
+[INFO] Running storage.BatchTransactionTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in storage.BatchTransactionTest
+[INFO] Running storage.SqliteLeaderboardStoreTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.067 s -- in storage.SqliteLeaderboardStoreTest
+[INFO] Running storage.LeaderboardChangeTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 s -- in storage.LeaderboardChangeTest
+[INFO] Running storage.BackgroundCheckpointTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.061 s -- in storage.BackgroundCheckpointTest
+[INFO] Running concurrency.ConsumerWorkerPoolIntegrationTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in concurrency.ConsumerWorkerPoolIntegrationTest
+[INFO] Running concurrency.TaskAdmissionGateTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in concurrency.TaskAdmissionGateTest
+[INFO] Running concurrency.ResortSerialExecutorTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in concurrency.ResortSerialExecutorTest
+[INFO] Running service.StageLatencyTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in service.StageLatencyTest
+[INFO] Running service.BatchingSwipeProcessorTest
+Database batch retry 1: SQLException
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.065 s -- in service.BatchingSwipeProcessorTest
+[INFO] Running service.AggregationMetricsTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in service.AggregationMetricsTest
+[INFO] Running service.LeaderboardAggregatorTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in service.LeaderboardAggregatorTest
+[INFO] Running validation.SwipeEventValidatorTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in validation.SwipeEventValidatorTest
+[INFO] Running validation.MessageFailureClassifierTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in validation.MessageFailureClassifierTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 75, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ consumer ---
+[INFO] Building jar: /Users/lincai/Desktop/CS6650/Assignment3/consumer/target/consumer-1.0-SNAPSHOT.jar
+[INFO] 
+[INFO] --- shade:3.6.0:shade (default) @ consumer ---
+[INFO] Including cs6650.lab2:leaderboard-common:jar:1.0-SNAPSHOT in the shaded jar.
+[INFO] Including com.rabbitmq:amqp-client:jar:5.37.0 in the shaded jar.
+[INFO] Including org.slf4j:slf4j-api:jar:1.7.36 in the shaded jar.
+[INFO] Including io.netty:netty-transport:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-common:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-buffer:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-resolver:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-base:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-compression:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-protobuf:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-marshalling:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-handler:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-transport-native-unix-common:jar:4.2.18.Final in the shaded jar.
+[INFO] Including com.google.code.gson:gson:jar:2.10.1 in the shaded jar.
+[INFO] Including org.slf4j:slf4j-simple:jar:1.7.36 in the shaded jar.
+[INFO] Including org.xerial:sqlite-jdbc:jar:3.49.1.0 in the shaded jar.
+[INFO] Including org.java-websocket:Java-WebSocket:jar:1.6.0 in the shaded jar.
+[WARNING] Java-WebSocket-1.6.0.jar, amqp-client-5.37.0.jar, consumer-1.0-SNAPSHOT.jar, gson-2.10.1.jar, leaderboard-common-1.0-SNAPSHOT.jar, netty-buffer-4.2.18.Final.jar, netty-codec-4.2.18.Final.jar, netty-codec-base-4.2.18.Final.jar, netty-codec-compression-4.2.18.Final.jar, netty-codec-marshalling-4.2.18.Final.jar, netty-codec-protobuf-4.2.18.Final.jar, netty-common-4.2.18.Final.jar, netty-handler-4.2.18.Final.jar, netty-resolver-4.2.18.Final.jar, netty-transport-4.2.18.Final.jar, netty-transport-native-unix-common-4.2.18.Final.jar, slf4j-api-1.7.36.jar, slf4j-simple-1.7.36.jar, sqlite-jdbc-3.49.1.0.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/MANIFEST.MF
+[WARNING] Java-WebSocket-1.6.0.jar, gson-2.10.1.jar, sqlite-jdbc-3.49.1.0.jar define 1 overlapping classes: 
+[WARNING]   - META-INF.versions.9.module-info
+[WARNING] netty-buffer-4.2.18.Final.jar, netty-codec-4.2.18.Final.jar, netty-codec-base-4.2.18.Final.jar, netty-codec-compression-4.2.18.Final.jar, netty-codec-marshalling-4.2.18.Final.jar, netty-codec-protobuf-4.2.18.Final.jar, netty-common-4.2.18.Final.jar, netty-handler-4.2.18.Final.jar, netty-resolver-4.2.18.Final.jar, netty-transport-4.2.18.Final.jar, netty-transport-native-unix-common-4.2.18.Final.jar define 2 overlapping class and resource: 
+[WARNING]   - META-INF.versions.11.module-info
+[WARNING]   - META-INF/io.netty.versions.properties
+[WARNING] maven-shade-plugin has detected that some files are
+[WARNING] present in two or more JARs. When this happens, only one
+[WARNING] single version of the file is copied to the uber jar.
+[WARNING] Usually this is not harmful and you can skip these warnings,
+[WARNING] otherwise try to manually exclude artifacts based on
+[WARNING] mvn dependency:tree -Ddetail=true and the above output.
+[WARNING] See https://maven.apache.org/plugins/maven-shade-plugin/
+[INFO] Replacing original artifact with shaded artifact.
+[INFO] Replacing /Users/lincai/Desktop/CS6650/Assignment3/consumer/target/consumer-1.0-SNAPSHOT.jar with /Users/lincai/Desktop/CS6650/Assignment3/consumer/target/consumer-1.0-SNAPSHOT-shaded.jar
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:client-part1 >----------------------
+[INFO] Building client-part1 1.0-SNAPSHOT                                 [4/5]
+[INFO]   from /Users/lincai/Desktop/CS6650/Assignment3/client-part2/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ client-part1 ---
+[INFO] Copying 0 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ client-part1 ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ client-part1 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/client-part2/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ client-part1 ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ client-part1 ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ client-part1 ---
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:consumer-v3 >-----------------------
+[INFO] Building consumer-v3 1.0-SNAPSHOT                                  [5/5]
+[INFO]   from /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ consumer-v3 ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 13 source files with javac [debug release 11] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ consumer-v3 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running skitrak.consumer.v3.pipeline.ResortSerialExecutorTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in skitrak.consumer.v3.pipeline.ResortSerialExecutorTest
+[INFO] Running skitrak.consumer.v3.pipeline.SwipeBatchSchedulerPostgresTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 s -- in skitrak.consumer.v3.pipeline.SwipeBatchSchedulerPostgresTest
+[INFO] Running skitrak.consumer.v3.pipeline.SwipeBatchSchedulerTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.121 s -- in skitrak.consumer.v3.pipeline.SwipeBatchSchedulerTest
+[INFO] Running skitrak.consumer.v3.pipeline.ConsumerPipelineTest
+[INFO] Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in skitrak.consumer.v3.pipeline.ConsumerPipelineTest
+[INFO] Running skitrak.consumer.v3.pipeline.ValidatedSwipeTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in skitrak.consumer.v3.pipeline.ValidatedSwipeTest
+[INFO] Running skitrak.consumer.v3.LeaderboardVersionTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in skitrak.consumer.v3.LeaderboardVersionTest
+[INFO] Running skitrak.consumer.v3.rabbitmq.RabbitSwipeSettlementPostgresTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 s -- in skitrak.consumer.v3.rabbitmq.RabbitSwipeSettlementPostgresTest
+[INFO] Running skitrak.consumer.v3.leaderboard.LeaderboardCorrectionPostgresTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 s -- in skitrak.consumer.v3.leaderboard.LeaderboardCorrectionPostgresTest
+[INFO] Running skitrak.consumer.v3.leaderboard.BoardTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in skitrak.consumer.v3.leaderboard.BoardTest
+[INFO] Running skitrak.consumer.v3.leaderboard.RabbitLeaderboardTransportTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 s -- in skitrak.consumer.v3.leaderboard.RabbitLeaderboardTransportTest
+[INFO] Running skitrak.consumer.v3.leaderboard.LiveLeaderboardPostgresTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 s -- in skitrak.consumer.v3.leaderboard.LiveLeaderboardPostgresTest
+[INFO] Running skitrak.consumer.v3.leaderboard.OrderedPublicationTest
+Dec 01, 2026 10:16:57 AM skitrak.consumer.v3.leaderboard.OrderedPublication publishHead
+WARNING: Leaderboard publication failed: IOException
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in skitrak.consumer.v3.leaderboard.OrderedPublicationTest
+[INFO] Running skitrak.consumer.v3.storage.PostgresConsumerStoreTest
+[WARNING] Tests run: 1, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0 s -- in skitrak.consumer.v3.storage.PostgresConsumerStoreTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[WARNING] Tests run: 48, Failures: 0, Errors: 0, Skipped: 6
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ consumer-v3 ---
+[INFO] Building jar: /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/target/consumer-v3-1.0-SNAPSHOT.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for leaderboard-common 1.0-SNAPSHOT:
+[INFO] 
+[INFO] leaderboard-common ................................. SUCCESS [  0.574 s]
+[INFO] ski-servlet ........................................ SUCCESS [  0.730 s]
+[INFO] consumer ........................................... SUCCESS [  2.468 s]
+[INFO] client-part1 ....................................... SUCCESS [  0.048 s]
+[INFO] consumer-v3 ........................................ SUCCESS [  0.919 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.772 s
+[INFO] Finished at: 2026-12-01T10:16:57-08:00
+[INFO] ------------------------------------------------------------------------

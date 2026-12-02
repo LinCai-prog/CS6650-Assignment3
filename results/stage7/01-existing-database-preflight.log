@@ -1,0 +1,10 @@
+ current_database | owner_table | recovery_table | other_client_sessions 
+------------------+-------------+----------------+-----------------------
+ skitrak          |             |                |                     0
+(1 row)
+
+ swipe_count 
+-------------
+           0
+(1 row)
+

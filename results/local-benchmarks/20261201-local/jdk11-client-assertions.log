@@ -1,0 +1,7 @@
+openjdk version "11.0.32.1" 2026-08-18 LTS
+OpenJDK Runtime Environment Corretto-11.0.32.12.1 (build 11.0.32.1+12-LTS)
+OpenJDK 64-Bit Server VM Corretto-11.0.32.12.1 (build 11.0.32.1+12-LTS, mixed mode)
+Request allocation checks passed for 64/128/256/512 threads
+Global request pacing concurrency checks passed
+Shared workload preserved all 1,000 unique event IDs under unequal sender latency
+LeaderboardUpdateTracker checks passed

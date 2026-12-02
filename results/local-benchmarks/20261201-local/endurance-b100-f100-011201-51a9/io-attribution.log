@@ -1,0 +1,37 @@
+BEGIN
+         sampled_utc          | shared_buffers 
+------------------------------+----------------
+ 2026-12-02 01:43:58.92539+00 | 128MB
+(1 row)
+
+         relname         | heap_blks_read | heap_blks_hit | idx_blks_read | idx_blks_hit 
+-------------------------+----------------+---------------+---------------+--------------
+ consumer_owner          |              1 |         41692 |             6 |        21806
+ consumer_recovery_probe |              1 |             1 |             2 |            3
+ skier_daily_totals      |         454482 |       5889255 |        778649 |     16280115
+ swipe_events            |         191930 |       3917191 |       1406227 |     18587672
+(4 rows)
+
+         relname         |         indexrelname          | idx_blks_read | idx_blks_hit 
+-------------------------+-------------------------------+---------------+--------------
+ swipe_events            | swipe_events_pkey             |        729587 |     11300712
+ swipe_events            | swipe_events_skier_resort_idx |        676619 |      4970793
+ skier_daily_totals      | skier_daily_totals_rank_idx   |        557924 |      5164571
+ skier_daily_totals      | skier_daily_totals_pkey       |        220725 |     11115544
+ swipe_events            | swipe_events_time_skier_idx   |            21 |      2316167
+ consumer_owner          | consumer_owner_pkey           |             6 |        21806
+ consumer_recovery_probe | consumer_recovery_probe_pkey  |             2 |            3
+(7 rows)
+
+    backend_type     |  object  | context  |  reads  | writes  | evictions | read_time | write_time 
+---------------------+----------+----------+---------+---------+-----------+-----------+------------
+ client backend      | relation | normal   | 2577633 | 1980552 |   2641740 |  16981.39 |  14404.233
+ autovacuum worker   | relation | vacuum   |  260692 |   90413 |      6731 |  1344.458 |    494.119
+ autovacuum worker   | relation | normal   |    2431 |    1321 |      2158 |    25.847 |      9.801
+ standalone backend  | relation | normal   |     537 |    1023 |         0 |         0 |          0
+ client backend      | relation | bulkread |     928 |       0 |         0 |     2.419 |          0
+ standalone backend  | relation | vacuum   |       9 |       0 |         0 |         0 |          0
+ autovacuum launcher | relation | normal   |       1 |       0 |         0 |     0.004 |          0
+(7 rows)
+
+ROLLBACK

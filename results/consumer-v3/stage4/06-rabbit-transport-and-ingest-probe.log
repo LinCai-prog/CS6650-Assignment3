@@ -1,0 +1,20 @@
+openjdk version "11.0.32.1" 2026-08-18 LTS
+OpenJDK Runtime Environment Corretto-11.0.32.12.1 (build 11.0.32.1+12-LTS)
+OpenJDK 64-Bit Server VM Corretto-11.0.32.12.1 (build 11.0.32.1+12-LTS, mixed mode)
+Error response from daemon: No such container: 7fbce46e94119cb0dbf8157bfbc771dd5648e40a396787be7f101b9b07bcb101
+Error response from daemon: No such container: 7fbce46e94119cb0dbf8157bfbc771dd5648e40a396787be7f101b9b07bcb101
+Removed disposable RabbitMQ broker skitrak-v3-stage4-edf506a55826 and its volume.
+Traceback (most recent call last):
+  File "/Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/test-stage4-rabbit.py", line 55, in <module>
+    main()
+    ~~~~^^
+  File "/Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/test-stage4-rabbit.py", line 34, in main
+    run("docker", "logs", container, timeout=10)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/test-stage4-rabbit.py", line 15, in run
+    return subprocess.run(command, cwd=ROOT, text=True, check=True, **options)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '('docker', 'logs', '7fbce46e94119cb0dbf8157bfbc771dd5648e40a396787be7f101b9b07bcb101')' returned non-zero exit status 1.

@@ -1,0 +1,15 @@
+[Unit]
+Description=SkiTrak Assignment 3 Consumer v3
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=ec2-user
+WorkingDirectory=/opt/cs6650/processing
+EnvironmentFile=/etc/cs6650/consumer-v3.env
+ExecStart=/usr/bin/java -jar /opt/cs6650/processing/consumer-v3-all.jar
+TimeoutStopSec=45
+Restart=no
+
+[Install]
+WantedBy=multi-user.target

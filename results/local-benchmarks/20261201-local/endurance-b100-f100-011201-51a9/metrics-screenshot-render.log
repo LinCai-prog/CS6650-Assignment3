@@ -1,0 +1,8 @@
+[92152:9471036:1201/174739.393853:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[92152:9471036:1201/174739.394666:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[92152:9471036:1201/174739.394724:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[92152:9471036:1201/174739.394763:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+Trying to load the allocator multiple times. This is *not* supported.
+138963 bytes written to file /Users/lincai/Desktop/CS6650/Assignment3/results/local-benchmarks/20261201-local/endurance-b100-f100-011201-51a9/metrics-api-log.png
+[92148:9470995:1201/174739.518400:ERROR:base/process/process_mac.cc:45] task_policy_set TASK_CATEGORY_POLICY: (os/kern) invalid argument (4)
+[92148:9470995:1201/174739.518408:ERROR:base/process/process_mac.cc:90] task_policy_set TASK_SUPPRESSION_POLICY: (os/kern) invalid argument (4)

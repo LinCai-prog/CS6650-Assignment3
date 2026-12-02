@@ -1,0 +1,93 @@
+{
+  "containers": [
+    "consumer /a3-bench-b2fb7364c5f1-consumer-1 sha256:3f51c96554bca19e754c8a75f7b33a393add65e47c7da25a1deae4b829a6fc88 tomcat:9.0-jdk17-temurin",
+    "edge /a3-bench-b2fb7364c5f1-edge-1 sha256:901e593c95dc85f5a729f5765516321366ef4ac401821431d408897e95287d0a nginx:stable-alpine",
+    "ingest-a /a3-bench-b2fb7364c5f1-ingest-a-1 sha256:3f51c96554bca19e754c8a75f7b33a393add65e47c7da25a1deae4b829a6fc88 tomcat:9.0-jdk17-temurin",
+    "ingest-b /a3-bench-b2fb7364c5f1-ingest-b-1 sha256:3f51c96554bca19e754c8a75f7b33a393add65e47c7da25a1deae4b829a6fc88 tomcat:9.0-jdk17-temurin",
+    "postgres /a3-bench-b2fb7364c5f1-postgres-1 sha256:87c8b42f423b45d5247e6aa8fdb2e7762fec164c68a50fe3eb07e7bfcaf4dbcf postgres:17",
+    "rabbit /a3-bench-b2fb7364c5f1-rabbit-1 sha256:753099a19b577c322117f793f864b3129cbba96d40317221a69d73976e3c843c rabbitmq:4-management"
+  ],
+  "endpoints": [
+    "http://127.0.0.1:54981/server-v2",
+    "http://127.0.0.1:54957/server-v2",
+    "http://127.0.0.1:54956/server-v2"
+  ],
+  "docker": "12 CPUs, 8321429504 bytes, 6.12.76-linuxkit, Docker Desktop",
+  "serviceSettings": [
+    [
+      "consumer",
+      "SKITRAK_GLOBAL_CAPACITY=12000"
+    ],
+    [
+      "consumer",
+      "SKITRAK_REPORT_MS=2000"
+    ],
+    [
+      "consumer",
+      "SKITRAK_WRITE_CONNECTIONS=6"
+    ],
+    [
+      "consumer",
+      "SKITRAK_PREFETCH=1200"
+    ],
+    [
+      "consumer",
+      "SKITRAK_BATCH_SIZE=5000"
+    ],
+    [
+      "consumer",
+      "SKITRAK_JDBC_URL=jdbc:postgresql://postgres:5432/skitrak"
+    ],
+    [
+      "consumer",
+      "SKITRAK_AGGREGATION_THREADS=4"
+    ],
+    [
+      "consumer",
+      "SKITRAK_RESORT_CAPACITY=1200"
+    ],
+    [
+      "consumer",
+      "SKITRAK_WRITERS=4"
+    ],
+    [
+      "consumer",
+      "SKITRAK_BATCH_MODE=MIXED"
+    ],
+    [
+      "consumer",
+      "SKITRAK_FLUSH_MS=500"
+    ],
+    [
+      "consumer",
+      "SKITRAK_INTAKE_THREADS=4"
+    ],
+    [
+      "ingest-a",
+      "SKITRAK_GENERATION_PROBE_INTERVAL_MS=5000"
+    ],
+    [
+      "ingest-a",
+      "SKITRAK_DECLARE_SWIPE_TOPOLOGY=true"
+    ],
+    [
+      "ingest-a",
+      "SKITRAK_SWIPE_QUEUE_TTL_MS=0"
+    ],
+    [
+      "ingest-a",
+      "SKITRAK_JDBC_URL=jdbc:postgresql://postgres:5432/skitrak"
+    ],
+    [
+      "ingest-a",
+      "SKITRAK_READ_CONNECTIONS=4"
+    ],
+    [
+      "ingest-a",
+      "SKITRAK_LEADERBOARD_GENERATION_PROBES=true"
+    ]
+  ],
+  "postgresSettings": "autovacuum|on|\ncheckpoint_timeout|300|s\ndeadlock_timeout|200|ms\neffective_cache_size|524288|8kB\nfsync|on|\nlog_lock_waits|on|\nmax_connections|100|\nmax_wal_size|1024|MB\nshared_buffers|16384|8kB\nshared_preload_libraries|pg_stat_statements|\nsynchronous_commit|on|\ntrack_io_timing|on|\nwal_level|replica|\nwork_mem|4096|kB",
+  "rabbitVersion": "4.4.0",
+  "serverJava": "openjdk version \"17.0.21\" 2026-10-20\nOpenJDK Runtime Environment Temurin-17.0.21+9 (build 17.0.21+9)\nOpenJDK 64-Bit Server VM Temurin-17.0.21+9 (build 17.0.21+9, mixed mode, sharing)\n"
+}

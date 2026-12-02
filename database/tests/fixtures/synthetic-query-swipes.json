@@ -1,0 +1,5 @@
+[
+  {"eventId":"8ff00880-e928-4f20-a748-000000000101","resortID":"1","dayID":"017","skierID":"00073","liftID":"10","vertical":183,"time":108,"timestamp":"2099-01-17T09:00:40Z","serverId":"synthetic-a3-query-fixture"},
+  {"eventId":"8ff00880-e928-4f20-a748-000000000102","resortID":"1","dayID":"017","skierID":"00073","liftID":"30","vertical":99,"time":109,"timestamp":"2099-01-17T09:00:50Z","serverId":"synthetic-a3-query-fixture"},
+  {"eventId":"8ff00880-e928-4f20-a748-000000000103","resortID":"2","dayID":"018","skierID":"00042","liftID":"7","vertical":104,"time":110,"timestamp":"2099-01-18T01:00:00+01:00","serverId":"synthetic-a3-query-fixture"}
+]

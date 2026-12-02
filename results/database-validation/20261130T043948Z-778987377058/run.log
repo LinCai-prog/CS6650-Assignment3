@@ -1,0 +1,22 @@
+Started at 2026-11-30T04:39:48+00:00 with --all.
+Started skitrak-db-validation-778987377058 (8b1eef02b0c40ed8999ca48e669bf5dee2dfb79e8d280ee5cf6136b91b92d392) with a fresh anonymous volume and no network.
+PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+Image ID: sha256:87c8b42f423b45d5247e6aa8fdb2e7762fec164c68a50fe3eb07e7bfcaf4dbcf
+Initialized skitrak_swipe_test: schema, batch write function, then query functions.
+NOTICE:  Independent parser: all nine expected values and types matched; a missing field became NULL
+NOTICE:  Full fixture: expected 7 inserted and 7 stored, actual 7 and 7; all totals matched
+NOTICE:  Same-batch, separate-batch and mixed duplicates: expected inserts 4/0/3, actual 4/0/3; 7 raw rows and 4 totals matched
+NOTICE:  Invalid values, all nine missing fields, malformed JSON and invalid duplicate payloads were rejected; state matched expectations
+NOTICE:  Forced aggregate failure rolled back the raw insert
+NOTICE:  Committed batch and full-fixture replays: expected 0/0 inserts and 7 raw rows, actual 0/0 and 7; all totals matched
+ERROR:  22023: Invalid or missing eventId in A2 swipe at array position 1
+CONTEXT:  PL/pgSQL function skitrak.record_swipes(jsonb) line 47 at RAISE
+LOCATION:  exec_stmt_raise, pl_exec.c:3913
+Observed the second writer blocked by the first writer in pg_blocking_pids().
+NOTICE:  A separate connection verified the rollback and concurrent commits: one race event, one run, 74 vertical
+PASS: JSON parser, batch inserts, idempotency, aggregation, rollback, and concurrent writers.
+Initialized skitrak_query_test: schema, batch write function, then query functions.
+PASS: 36 query correctness cases.
+PASS: collected EXPLAIN ANALYZE and buffers for the 500,000-swipe workload.
+Removed isolated test container skitrak-db-validation-778987377058 and its anonymous volume.
+PASS: database validation.

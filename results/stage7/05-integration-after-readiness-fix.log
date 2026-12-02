@@ -1,0 +1,61 @@
+Local integration evidence: /Users/lincai/Desktop/CS6650/Assignment3/results/stage7/runs/20261201T201520Z-0a8d88
+ Network a3-it-382574d826_default Creating 
+ Network a3-it-382574d826_default Created 
+ Volume a3-it-382574d826_rabbit_data Creating 
+ Volume a3-it-382574d826_rabbit_data Created 
+ Volume a3-it-382574d826_postgres_data Creating 
+ Volume a3-it-382574d826_postgres_data Created 
+ Container a3-it-382574d826-postgres-1 Creating 
+ Container a3-it-382574d826-rabbit-1 Creating 
+ Container a3-it-382574d826-rabbit-1 Created 
+ Container a3-it-382574d826-postgres-1 Created 
+ Container a3-it-382574d826-postgres-1 Starting 
+ Container a3-it-382574d826-rabbit-1 Starting 
+ Container a3-it-382574d826-rabbit-1 Started 
+ Container a3-it-382574d826-postgres-1 Started 
+ Container a3-it-382574d826-rabbit-1 Waiting 
+ Container a3-it-382574d826-postgres-1 Waiting 
+ Container a3-it-382574d826-postgres-1 Healthy 
+ Container a3-it-382574d826-rabbit-1 Healthy 
+ Container a3-it-382574d826-ingest-b-1 Creating 
+ Container a3-it-382574d826-ingest-a-1 Creating 
+ Container a3-it-382574d826-ingest-a-1 Created 
+ Container a3-it-382574d826-ingest-b-1 Created 
+ Container a3-it-382574d826-ingest-b-1 Starting 
+ Container a3-it-382574d826-ingest-a-1 Starting 
+ Container a3-it-382574d826-ingest-a-1 Started 
+ Container a3-it-382574d826-ingest-b-1 Started 
+ Container a3-it-382574d826-ingest-b-1 Stopping 
+ Container a3-it-382574d826-ingest-a-1 Stopping 
+ Container a3-it-382574d826-postgres-1 Stopping 
+ Container a3-it-382574d826-rabbit-1 Stopping 
+ Container a3-it-382574d826-postgres-1 Stopped 
+ Container a3-it-382574d826-postgres-1 Removing 
+ Container a3-it-382574d826-postgres-1 Removed 
+ Container a3-it-382574d826-ingest-b-1 Stopped 
+ Container a3-it-382574d826-ingest-b-1 Removing 
+ Container a3-it-382574d826-ingest-b-1 Removed 
+ Container a3-it-382574d826-ingest-a-1 Stopped 
+ Container a3-it-382574d826-ingest-a-1 Removing 
+ Container a3-it-382574d826-ingest-a-1 Removed 
+ Container a3-it-382574d826-rabbit-1 Stopped 
+ Container a3-it-382574d826-rabbit-1 Removing 
+ Container a3-it-382574d826-rabbit-1 Removed 
+ Volume a3-it-382574d826_rabbit_data Removing 
+ Network a3-it-382574d826_default Removing 
+ Volume a3-it-382574d826_postgres_data Removing 
+ Volume a3-it-382574d826_rabbit_data Removed 
+ Volume a3-it-382574d826_postgres_data Removed 
+ Network a3-it-382574d826_default Removed 
+Traceback (most recent call last):
+  File "/Users/lincai/Desktop/CS6650/Assignment3/load-tests/integration.py", line 341, in <module>
+    if __name__ == "__main__":
+        ^^^^^^
+  File "/Users/lincai/Desktop/CS6650/Assignment3/load-tests/integration.py", line 317, in main
+    try:
+    
+  File "/Users/lincai/Desktop/CS6650/Assignment3/load-tests/integration.py", line 90, in start
+    # SkierServlet initializes lazily. This GET opens its publisher and declares the swipe queues.
+  File "/Users/lincai/Desktop/CS6650/Assignment3/load-tests/integration.py", line 47, in wait
+    raise AssertionError(f"Timed out waiting for {label}. Last transient error: {last}")
+AssertionError: Timed out waiting for ingest health. Last transient error: HTTP Error 503: 

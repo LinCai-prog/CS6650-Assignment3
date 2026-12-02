@@ -1,0 +1,8 @@
+{
+  "sourceRun": "step-b100-f100-010802-872e",
+  "highestDemonstratedCommitPerSec": 1300.1562177166836,
+  "highestOfferedRpsThatQualified": 1300,
+  "fraction": 0.8,
+  "target": 1040,
+  "isCeiling": false
+}

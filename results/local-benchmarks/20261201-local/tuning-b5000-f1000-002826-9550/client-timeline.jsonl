@@ -1,0 +1,19 @@
+{"utc":"2026-12-02T00:28:35.931283Z","line":"========== CS6650 LOAD TEST =========="}
+{"utc":"2026-12-02T00:28:36.023229Z","line":"========== WARMUP PHASE =========="}
+{"utc":"2026-12-02T00:30:22.727742Z","line":"========== MAIN PHASE =========="}
+{"utc":"2026-12-02T00:32:16.114353Z","line":"========== OVERALL PERFORMANCE =========="}
+{"utc":"2026-12-02T00:32:16.121902Z","line":"========== VALIDATION =========="}
+{"utc":"2026-12-02T00:32:16.122188Z","line":"========== EXPORTING CSV =========="}
+{"utc":"2026-12-02T00:32:16.274174Z","line":"========== WEBSOCKET: BEFORE DRAIN =========="}
+{"utc":"2026-12-02T00:32:16.274225Z","line":"========== WEBSOCKET PERFORMANCE METRICS =========="}
+{"utc":"2026-12-02T00:32:16.278050Z","line":"========== PUSH LATENCY STATISTICS =========="}
+{"utc":"2026-12-02T00:32:16.278580Z","line":"========== WEBSOCKET DRAIN =========="}
+{"utc":"2026-12-02T00:32:32.288820Z","line":"========== WEBSOCKET: AFTER DRAIN =========="}
+{"utc":"2026-12-02T00:32:32.288930Z","line":"========== WEBSOCKET PERFORMANCE METRICS =========="}
+{"utc":"2026-12-02T00:32:32.290644Z","line":"========== PUSH LATENCY STATISTICS =========="}
+{"utc":"2026-12-02T00:32:32.291069Z","line":"========== STATISTICAL ANALYSIS =========="}
+{"utc":"2026-12-02T00:32:32.309526Z","line":"========== INGEST LATENCY STATISTICS =========="}
+{"utc":"2026-12-02T00:32:32.355208Z","line":"========== HTTP STATUS DISTRIBUTION =========="}
+{"utc":"2026-12-02T00:32:32.362443Z","line":"========== THROUGHPUT PER RESORT =========="}
+{"utc":"2026-12-02T00:32:32.578251Z","line":"PERSISTED_METRICS HTTP 200"}
+{"utc":"2026-12-02T00:32:32.578604Z","line":"========== LOAD TEST FINISHED =========="}

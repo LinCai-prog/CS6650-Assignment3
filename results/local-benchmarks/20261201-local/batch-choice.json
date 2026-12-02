@@ -1,0 +1,26 @@
+{
+  "id": "b100-f100",
+  "run": "tuning-b100-f100-001143-16ba",
+  "sustainableCandidates": [
+    "tuning-b100-f100-001143-16ba",
+    "tuning-b1000-f500-002005-23c1",
+    "tuning-b500-f100-001554-2f2d",
+    "tuning-b5000-f1000-002826-9550",
+    "tuning-b5000-f500-002416-973e"
+  ],
+  "nearFastest": [
+    "tuning-b100-f100-001143-16ba",
+    "tuning-b1000-f500-002005-23c1",
+    "tuning-b500-f100-001554-2f2d",
+    "tuning-b5000-f1000-002826-9550",
+    "tuning-b5000-f500-002416-973e"
+  ],
+  "scoresMs": {
+    "tuning-b100-f100-001143-16ba": 58.71682649553098,
+    "tuning-b1000-f500-002005-23c1": 283.3742462679186,
+    "tuning-b500-f100-001554-2f2d": 58.805707663489805,
+    "tuning-b5000-f1000-002826-9550": 533.728295336235,
+    "tuning-b5000-f500-002416-973e": 283.55055630252264
+  },
+  "rule": "Meet sustainable-load gates, retain runs within 2% of fastest commits/s, minimize mean buffer wait plus upper p95 JDBC transaction latency. Tie by fewer batches."
+}

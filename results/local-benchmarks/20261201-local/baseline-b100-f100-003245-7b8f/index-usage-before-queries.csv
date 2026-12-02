@@ -1,0 +1,7 @@
+consumer_owner,consumer_owner_pkey,9544,9543,16384
+consumer_recovery_probe,consumer_recovery_probe_pkey,1,0,16384
+skier_daily_totals,skier_daily_totals_pkey,499979,530998,17727488
+skier_daily_totals,skier_daily_totals_rank_idx,0,0,22339584
+swipe_events,swipe_events_pkey,500001,500000,38002688
+swipe_events,swipe_events_skier_resort_idx,0,0,20267008
+swipe_events,swipe_events_time_skier_idx,0,0,15671296

@@ -1,0 +1,8 @@
+String 500000 58.43 MiB heap delta (61265696 bytes)
+String 1000000 116.07 MiB heap delta (121708040 bytes)
+String 5000000 567.45 MiB heap delta (595014264 bytes)
+String 10000000 1133.72 MiB heap delta (1188789528 bytes)
+UUID 500000 35.57 MiB heap delta (37302080 bytes)
+UUID 1000000 70.36 MiB heap delta (73780856 bytes)
+UUID 5000000 338.61 MiB heap delta (355056096 bytes)
+UUID 10000000 675.83 MiB heap delta (708654688 bytes)

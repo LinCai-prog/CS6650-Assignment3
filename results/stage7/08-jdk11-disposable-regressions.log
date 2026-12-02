@@ -1,0 +1,1583 @@
+openjdk version "11.0.32.1" 2026-08-18 LTS
+OpenJDK Runtime Environment Corretto-11.0.32.12.1 (build 11.0.32.1+12-LTS)
+OpenJDK 64-Bit Server VM Corretto-11.0.32.12.1 (build 11.0.32.1+12-LTS, mixed mode)
+Request allocation checks passed for 64/128/256/512 threads
+Global request pacing concurrency checks passed
+Shared workload preserved all 1,000 unique event IDs under unequal sender latency
+LeaderboardUpdateTracker checks passed
+Started disposable PostgreSQL container skitrak-v3-stage1-6903779ea712 (25033ca303ed9145a43c865149711866d7cb88fab67f4713d87cf5bab42ce111).
+                                                          version                                                           
+----------------------------------------------------------------------------------------------------------------------------
+ PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+(1 row)
+
+BEGIN
+CREATE SCHEMA
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE TABLE
+INSERT 0 1
+CREATE TABLE
+INSERT 0 1
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+COMMIT
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] leaderboard-common                                                 [jar]
+[INFO] consumer-v3                                                        [jar]
+[INFO] 
+[INFO] -------------------< cs6650.lab2:leaderboard-common >-------------------
+[INFO] Building leaderboard-common 1.0-SNAPSHOT                           [1/2]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ leaderboard-common ---
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ leaderboard-common ---
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:consumer-v3 >-----------------------
+[INFO] Building consumer-v3 1.0-SNAPSHOT                                  [2/2]
+[INFO]   from /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ consumer-v3 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running skitrak.consumer.v3.LeaderboardVersionTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in skitrak.consumer.v3.LeaderboardVersionTest
+[INFO] Running skitrak.consumer.v3.storage.PostgresConsumerStoreTest
+PASS: two JDBC writers held the fence concurrently; takeover waited and hydrated both commits.
+PASS: stale writer was rejected before record_swipes and latched inactive.
+PASS: Stage 2 intake and writer gates closed on the same PostgreSQL owner latch.
+PASS: committed replay changed nothing, case variants retained exact identity, invalid write rolled back.
+PASS: read-only REPEATABLE READ hydration excluded a commit made between the two reads.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.340 s -- in skitrak.consumer.v3.storage.PostgresConsumerStoreTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ consumer-v3 ---
+[INFO] 
+[INFO] --- shade:3.6.0:shade (default) @ consumer-v3 ---
+[INFO] Including cs6650.lab2:leaderboard-common:jar:1.0-SNAPSHOT in the shaded jar.
+[INFO] Including com.rabbitmq:amqp-client:jar:5.37.0 in the shaded jar.
+[INFO] Including org.slf4j:slf4j-api:jar:1.7.36 in the shaded jar.
+[INFO] Including io.netty:netty-transport:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-common:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-buffer:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-resolver:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-base:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-compression:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-protobuf:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-marshalling:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-handler:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-transport-native-unix-common:jar:4.2.18.Final in the shaded jar.
+[INFO] Including org.slf4j:slf4j-simple:jar:1.7.36 in the shaded jar.
+[INFO] Including com.zaxxer:HikariCP:jar:5.1.0 in the shaded jar.
+[INFO] Including com.google.code.gson:gson:jar:2.10.1 in the shaded jar.
+[INFO] Including org.postgresql:postgresql:jar:42.7.15 in the shaded jar.
+[INFO] Including org.checkerframework:checker-qual:jar:3.55.1 in the shaded jar.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] netty-buffer-4.2.18.Final.jar, netty-codec-4.2.18.Final.jar, netty-codec-base-4.2.18.Final.jar, netty-codec-compression-4.2.18.Final.jar, netty-codec-marshalling-4.2.18.Final.jar, netty-codec-protobuf-4.2.18.Final.jar, netty-common-4.2.18.Final.jar, netty-handler-4.2.18.Final.jar, netty-resolver-4.2.18.Final.jar, netty-transport-4.2.18.Final.jar, netty-transport-native-unix-common-4.2.18.Final.jar define 2 overlapping class and resource: 
+[WARNING]   - META-INF.versions.11.module-info
+[WARNING]   - META-INF/io.netty.versions.properties
+[WARNING] HikariCP-5.1.0.jar, amqp-client-5.37.0.jar, checker-qual-3.55.1.jar, consumer-v3-1.0-SNAPSHOT.jar, gson-2.10.1.jar, leaderboard-common-1.0-SNAPSHOT.jar, netty-buffer-4.2.18.Final.jar, netty-codec-4.2.18.Final.jar, netty-codec-base-4.2.18.Final.jar, netty-codec-compression-4.2.18.Final.jar, netty-codec-marshalling-4.2.18.Final.jar, netty-codec-protobuf-4.2.18.Final.jar, netty-common-4.2.18.Final.jar, netty-handler-4.2.18.Final.jar, netty-resolver-4.2.18.Final.jar, netty-transport-4.2.18.Final.jar, netty-transport-native-unix-common-4.2.18.Final.jar, postgresql-42.7.15.jar, slf4j-api-1.7.36.jar, slf4j-simple-1.7.36.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/MANIFEST.MF
+[WARNING] maven-shade-plugin has detected that some files are
+[WARNING] present in two or more JARs. When this happens, only one
+[WARNING] single version of the file is copied to the uber jar.
+[WARNING] Usually this is not harmful and you can skip these warnings,
+[WARNING] otherwise try to manually exclude artifacts based on
+[WARNING] mvn dependency:tree -Ddetail=true and the above output.
+[WARNING] See https://maven.apache.org/plugins/maven-shade-plugin/
+[INFO] Attaching shaded artifact.
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for leaderboard-common 1.0-SNAPSHOT:
+[INFO] 
+[INFO] leaderboard-common ................................. SUCCESS [  0.344 s]
+[INFO] consumer-v3 ........................................ SUCCESS [  0.965 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.342 s
+[INFO] Finished at: 2026-12-01T12:20:14-08:00
+[INFO] ------------------------------------------------------------------------
+Removed disposable PostgreSQL container skitrak-v3-stage1-6903779ea712 and its volume.
+Started disposable PostgreSQL container skitrak-v3-stage1-97d0ccd6cd98 (3774d67efcf921a17444e746894153968d30c911a58dbedededc598a38cdf8f2).
+                                                          version                                                           
+----------------------------------------------------------------------------------------------------------------------------
+ PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+(1 row)
+
+BEGIN
+CREATE SCHEMA
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE TABLE
+INSERT 0 1
+CREATE TABLE
+INSERT 0 1
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+COMMIT
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] leaderboard-common                                                 [jar]
+[INFO] consumer-v3                                                        [jar]
+[INFO] 
+[INFO] -------------------< cs6650.lab2:leaderboard-common >-------------------
+[INFO] Building leaderboard-common 1.0-SNAPSHOT                           [1/2]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ leaderboard-common ---
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ leaderboard-common ---
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:consumer-v3 >-----------------------
+[INFO] Building consumer-v3 1.0-SNAPSHOT                                  [2/2]
+[INFO]   from /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ consumer-v3 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running skitrak.consumer.v3.pipeline.SwipeBatchSchedulerPostgresTest
+[main] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+[main] INFO com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@5c7933ad
+[main] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+PASS: two scheduled transactions used distinct pooled PostgreSQL connections while another reserved write was enqueued.
+PASS: pre-commit failure retained claims; lost commit reply remained unresolved; zero-insert replay confirmed six runs and 1200 vertical without reapplying.
+PASS: a stale writer posted ownership loss, retained both claims, and inserted no rows. JDBC checkout and transaction samples were distinct.
+[main] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+[main] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.271 s -- in skitrak.consumer.v3.pipeline.SwipeBatchSchedulerPostgresTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ consumer-v3 ---
+[INFO] 
+[INFO] --- shade:3.6.0:shade (default) @ consumer-v3 ---
+[INFO] Including cs6650.lab2:leaderboard-common:jar:1.0-SNAPSHOT in the shaded jar.
+[INFO] Including com.rabbitmq:amqp-client:jar:5.37.0 in the shaded jar.
+[INFO] Including org.slf4j:slf4j-api:jar:1.7.36 in the shaded jar.
+[INFO] Including io.netty:netty-transport:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-common:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-buffer:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-resolver:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-base:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-compression:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-protobuf:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-marshalling:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-handler:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-transport-native-unix-common:jar:4.2.18.Final in the shaded jar.
+[INFO] Including org.slf4j:slf4j-simple:jar:1.7.36 in the shaded jar.
+[INFO] Including com.zaxxer:HikariCP:jar:5.1.0 in the shaded jar.
+[INFO] Including com.google.code.gson:gson:jar:2.10.1 in the shaded jar.
+[INFO] Including org.postgresql:postgresql:jar:42.7.15 in the shaded jar.
+[INFO] Including org.checkerframework:checker-qual:jar:3.55.1 in the shaded jar.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] netty-buffer-4.2.18.Final.jar, netty-codec-4.2.18.Final.jar, netty-codec-base-4.2.18.Final.jar, netty-codec-compression-4.2.18.Final.jar, netty-codec-marshalling-4.2.18.Final.jar, netty-codec-protobuf-4.2.18.Final.jar, netty-common-4.2.18.Final.jar, netty-handler-4.2.18.Final.jar, netty-resolver-4.2.18.Final.jar, netty-transport-4.2.18.Final.jar, netty-transport-native-unix-common-4.2.18.Final.jar define 2 overlapping class and resource: 
+[WARNING]   - META-INF.versions.11.module-info
+[WARNING]   - META-INF/io.netty.versions.properties
+[WARNING] HikariCP-5.1.0.jar, amqp-client-5.37.0.jar, checker-qual-3.55.1.jar, consumer-v3-1.0-SNAPSHOT.jar, gson-2.10.1.jar, leaderboard-common-1.0-SNAPSHOT.jar, netty-buffer-4.2.18.Final.jar, netty-codec-4.2.18.Final.jar, netty-codec-base-4.2.18.Final.jar, netty-codec-compression-4.2.18.Final.jar, netty-codec-marshalling-4.2.18.Final.jar, netty-codec-protobuf-4.2.18.Final.jar, netty-common-4.2.18.Final.jar, netty-handler-4.2.18.Final.jar, netty-resolver-4.2.18.Final.jar, netty-transport-4.2.18.Final.jar, netty-transport-native-unix-common-4.2.18.Final.jar, postgresql-42.7.15.jar, slf4j-api-1.7.36.jar, slf4j-simple-1.7.36.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/MANIFEST.MF
+[WARNING] maven-shade-plugin has detected that some files are
+[WARNING] present in two or more JARs. When this happens, only one
+[WARNING] single version of the file is copied to the uber jar.
+[WARNING] Usually this is not harmful and you can skip these warnings,
+[WARNING] otherwise try to manually exclude artifacts based on
+[WARNING] mvn dependency:tree -Ddetail=true and the above output.
+[WARNING] See https://maven.apache.org/plugins/maven-shade-plugin/
+[INFO] Attaching shaded artifact.
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for leaderboard-common 1.0-SNAPSHOT:
+[INFO] 
+[INFO] leaderboard-common ................................. SUCCESS [  0.279 s]
+[INFO] consumer-v3 ........................................ SUCCESS [  0.794 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.104 s
+[INFO] Finished at: 2026-12-01T12:20:17-08:00
+[INFO] ------------------------------------------------------------------------
+Removed disposable PostgreSQL container skitrak-v3-stage1-97d0ccd6cd98 and its volume.
+Started disposable PostgreSQL container skitrak-v3-stage1-1798f62160cb (08b28c5d3b9185b69ac3915147df525caff63a942ad729587ef5fe92e6c87ca8).
+                                                          version                                                           
+----------------------------------------------------------------------------------------------------------------------------
+ PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+(1 row)
+
+BEGIN
+CREATE SCHEMA
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE TABLE
+INSERT 0 1
+CREATE TABLE
+INSERT 0 1
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+COMMIT
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] leaderboard-common                                                 [jar]
+[INFO] consumer-v3                                                        [jar]
+[INFO] 
+[INFO] -------------------< cs6650.lab2:leaderboard-common >-------------------
+[INFO] Building leaderboard-common 1.0-SNAPSHOT                           [1/2]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ leaderboard-common ---
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ leaderboard-common ---
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:consumer-v3 >-----------------------
+[INFO] Building consumer-v3 1.0-SNAPSHOT                                  [2/2]
+[INFO]   from /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ consumer-v3 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running skitrak.consumer.v3.leaderboard.LiveLeaderboardPostgresTest
+Dec 01, 2026 12:20:20 PM skitrak.consumer.v3.leaderboard.OrderedPublication publishHead
+WARNING: Leaderboard publication failed: IOException
+PASS: a real transaction waited at the commit gate while live versions advanced and publication progressed. Database completion then finished while the publisher was blocked.
+PASS: the waiting duplicate and conflicting payload added no vertical or version. Commit preserved the live frame and the next owner recovered 600 feet.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.321 s -- in skitrak.consumer.v3.leaderboard.LiveLeaderboardPostgresTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ consumer-v3 ---
+[INFO] 
+[INFO] --- shade:3.6.0:shade (default) @ consumer-v3 ---
+[INFO] Including cs6650.lab2:leaderboard-common:jar:1.0-SNAPSHOT in the shaded jar.
+[INFO] Including com.rabbitmq:amqp-client:jar:5.37.0 in the shaded jar.
+[INFO] Including org.slf4j:slf4j-api:jar:1.7.36 in the shaded jar.
+[INFO] Including io.netty:netty-transport:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-common:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-buffer:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-resolver:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-base:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-compression:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-protobuf:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-marshalling:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-handler:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-transport-native-unix-common:jar:4.2.18.Final in the shaded jar.
+[INFO] Including org.slf4j:slf4j-simple:jar:1.7.36 in the shaded jar.
+[INFO] Including com.zaxxer:HikariCP:jar:5.1.0 in the shaded jar.
+[INFO] Including com.google.code.gson:gson:jar:2.10.1 in the shaded jar.
+[INFO] Including org.postgresql:postgresql:jar:42.7.15 in the shaded jar.
+[INFO] Including org.checkerframework:checker-qual:jar:3.55.1 in the shaded jar.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] netty-buffer-4.2.18.Final.jar, netty-codec-4.2.18.Final.jar, netty-codec-base-4.2.18.Final.jar, netty-codec-compression-4.2.18.Final.jar, netty-codec-marshalling-4.2.18.Final.jar, netty-codec-protobuf-4.2.18.Final.jar, netty-common-4.2.18.Final.jar, netty-handler-4.2.18.Final.jar, netty-resolver-4.2.18.Final.jar, netty-transport-4.2.18.Final.jar, netty-transport-native-unix-common-4.2.18.Final.jar define 2 overlapping class and resource: 
+[WARNING]   - META-INF.versions.11.module-info
+[WARNING]   - META-INF/io.netty.versions.properties
+[WARNING] HikariCP-5.1.0.jar, amqp-client-5.37.0.jar, checker-qual-3.55.1.jar, consumer-v3-1.0-SNAPSHOT.jar, gson-2.10.1.jar, leaderboard-common-1.0-SNAPSHOT.jar, netty-buffer-4.2.18.Final.jar, netty-codec-4.2.18.Final.jar, netty-codec-base-4.2.18.Final.jar, netty-codec-compression-4.2.18.Final.jar, netty-codec-marshalling-4.2.18.Final.jar, netty-codec-protobuf-4.2.18.Final.jar, netty-common-4.2.18.Final.jar, netty-handler-4.2.18.Final.jar, netty-resolver-4.2.18.Final.jar, netty-transport-4.2.18.Final.jar, netty-transport-native-unix-common-4.2.18.Final.jar, postgresql-42.7.15.jar, slf4j-api-1.7.36.jar, slf4j-simple-1.7.36.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/MANIFEST.MF
+[WARNING] maven-shade-plugin has detected that some files are
+[WARNING] present in two or more JARs. When this happens, only one
+[WARNING] single version of the file is copied to the uber jar.
+[WARNING] Usually this is not harmful and you can skip these warnings,
+[WARNING] otherwise try to manually exclude artifacts based on
+[WARNING] mvn dependency:tree -Ddetail=true and the above output.
+[WARNING] See https://maven.apache.org/plugins/maven-shade-plugin/
+[INFO] Attaching shaded artifact.
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for leaderboard-common 1.0-SNAPSHOT:
+[INFO] 
+[INFO] leaderboard-common ................................. SUCCESS [  0.284 s]
+[INFO] consumer-v3 ........................................ SUCCESS [  0.888 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.204 s
+[INFO] Finished at: 2026-12-01T12:20:20-08:00
+[INFO] ------------------------------------------------------------------------
+Removed disposable PostgreSQL container skitrak-v3-stage1-1798f62160cb and its volume.
+Started disposable PostgreSQL container skitrak-v3-stage1-fab650f2470d (962906a96f752c772db5cadac80ff5b9b546578231acccaf7c894671ff7be7fe).
+                                                          version                                                           
+----------------------------------------------------------------------------------------------------------------------------
+ PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+(1 row)
+
+BEGIN
+CREATE SCHEMA
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE TABLE
+INSERT 0 1
+CREATE TABLE
+INSERT 0 1
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+COMMIT
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] leaderboard-common                                                 [jar]
+[INFO] consumer-v3                                                        [jar]
+[INFO] 
+[INFO] -------------------< cs6650.lab2:leaderboard-common >-------------------
+[INFO] Building leaderboard-common 1.0-SNAPSHOT                           [1/2]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ leaderboard-common ---
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ leaderboard-common ---
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:consumer-v3 >-----------------------
+[INFO] Building consumer-v3 1.0-SNAPSHOT                                  [2/2]
+[INFO]   from /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ consumer-v3 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running skitrak.consumer.v3.leaderboard.LeaderboardCorrectionPostgresTest
+PASS: an uncertain real commit survived a later definite failure, replay confirmed it, and a different permanent failure emitted one newer correction.
+[WARNING] Tests run: 2, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.199 s -- in skitrak.consumer.v3.leaderboard.LeaderboardCorrectionPostgresTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[WARNING] Tests run: 2, Failures: 0, Errors: 0, Skipped: 1
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ consumer-v3 ---
+[INFO] 
+[INFO] --- shade:3.6.0:shade (default) @ consumer-v3 ---
+[INFO] Including cs6650.lab2:leaderboard-common:jar:1.0-SNAPSHOT in the shaded jar.
+[INFO] Including com.rabbitmq:amqp-client:jar:5.37.0 in the shaded jar.
+[INFO] Including org.slf4j:slf4j-api:jar:1.7.36 in the shaded jar.
+[INFO] Including io.netty:netty-transport:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-common:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-buffer:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-resolver:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-base:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-compression:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-protobuf:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-marshalling:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-handler:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-transport-native-unix-common:jar:4.2.18.Final in the shaded jar.
+[INFO] Including org.slf4j:slf4j-simple:jar:1.7.36 in the shaded jar.
+[INFO] Including com.zaxxer:HikariCP:jar:5.1.0 in the shaded jar.
+[INFO] Including com.google.code.gson:gson:jar:2.10.1 in the shaded jar.
+[INFO] Including org.postgresql:postgresql:jar:42.7.15 in the shaded jar.
+[INFO] Including org.checkerframework:checker-qual:jar:3.55.1 in the shaded jar.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] netty-buffer-4.2.18.Final.jar, netty-codec-4.2.18.Final.jar, netty-codec-base-4.2.18.Final.jar, netty-codec-compression-4.2.18.Final.jar, netty-codec-marshalling-4.2.18.Final.jar, netty-codec-protobuf-4.2.18.Final.jar, netty-common-4.2.18.Final.jar, netty-handler-4.2.18.Final.jar, netty-resolver-4.2.18.Final.jar, netty-transport-4.2.18.Final.jar, netty-transport-native-unix-common-4.2.18.Final.jar define 2 overlapping class and resource: 
+[WARNING]   - META-INF.versions.11.module-info
+[WARNING]   - META-INF/io.netty.versions.properties
+[WARNING] HikariCP-5.1.0.jar, amqp-client-5.37.0.jar, checker-qual-3.55.1.jar, consumer-v3-1.0-SNAPSHOT.jar, gson-2.10.1.jar, leaderboard-common-1.0-SNAPSHOT.jar, netty-buffer-4.2.18.Final.jar, netty-codec-4.2.18.Final.jar, netty-codec-base-4.2.18.Final.jar, netty-codec-compression-4.2.18.Final.jar, netty-codec-marshalling-4.2.18.Final.jar, netty-codec-protobuf-4.2.18.Final.jar, netty-common-4.2.18.Final.jar, netty-handler-4.2.18.Final.jar, netty-resolver-4.2.18.Final.jar, netty-transport-4.2.18.Final.jar, netty-transport-native-unix-common-4.2.18.Final.jar, postgresql-42.7.15.jar, slf4j-api-1.7.36.jar, slf4j-simple-1.7.36.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/MANIFEST.MF
+[WARNING] maven-shade-plugin has detected that some files are
+[WARNING] present in two or more JARs. When this happens, only one
+[WARNING] single version of the file is copied to the uber jar.
+[WARNING] Usually this is not harmful and you can skip these warnings,
+[WARNING] otherwise try to manually exclude artifacts based on
+[WARNING] mvn dependency:tree -Ddetail=true and the above output.
+[WARNING] See https://maven.apache.org/plugins/maven-shade-plugin/
+[INFO] Attaching shaded artifact.
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for leaderboard-common 1.0-SNAPSHOT:
+[INFO] 
+[INFO] leaderboard-common ................................. SUCCESS [  0.255 s]
+[INFO] consumer-v3 ........................................ SUCCESS [  0.748 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.034 s
+[INFO] Finished at: 2026-12-01T12:20:23-08:00
+[INFO] ------------------------------------------------------------------------
+Removed disposable PostgreSQL container skitrak-v3-stage1-fab650f2470d and its volume.
+Started disposable broker container skitrak-v3-stage4-152bdf6b6891 (26d53bb75bc333acd1f9e3e302119ce11e0596971976a8c046bf941ff2fb5bd5).
+4.4.0
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] leaderboard-common                                                 [jar]
+[INFO] ski-servlet                                                        [war]
+[INFO] consumer-v3                                                        [jar]
+[INFO] 
+[INFO] -------------------< cs6650.lab2:leaderboard-common >-------------------
+[INFO] Building leaderboard-common 1.0-SNAPSHOT                           [1/3]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ leaderboard-common ---
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:ski-servlet >-----------------------
+[INFO] Building ski-servlet 1.0-SNAPSHOT                                  [2/3]
+[INFO]   from /Users/lincai/Desktop/CS6650/Assignment3/server-v2/pom.xml
+[INFO] --------------------------------[ war ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ ski-servlet ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ ski-servlet ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ ski-servlet ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/server-v2/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ ski-servlet ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ ski-servlet ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running leaderboard.RabbitGenerationProbeTest
+Leaderboard backplane ready: amq.gen-GQxuYGlXR664AIyzQbqRbw
+PASS: ingest sent one probe at a time and ignored the expired correlation ID.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.161 s -- in leaderboard.RabbitGenerationProbeTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:consumer-v3 >-----------------------
+[INFO] Building consumer-v3 1.0-SNAPSHOT                                  [3/3]
+[INFO]   from /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ consumer-v3 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running skitrak.consumer.v3.leaderboard.RabbitLeaderboardTransportTest
+PASS: RabbitMQ confirmed ordered notifications, correlated the snapshot and probe RPC replies, and blocked a locally fenced send.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.080 s -- in skitrak.consumer.v3.leaderboard.RabbitLeaderboardTransportTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for leaderboard-common 1.0-SNAPSHOT:
+[INFO] 
+[INFO] leaderboard-common ................................. SUCCESS [  0.193 s]
+[INFO] ski-servlet ........................................ SUCCESS [  2.450 s]
+[INFO] consumer-v3 ........................................ SUCCESS [  0.314 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.993 s
+[INFO] Finished at: 2026-12-01T12:20:29-08:00
+[INFO] ------------------------------------------------------------------------
+Removed disposable RabbitMQ broker skitrak-v3-stage4-152bdf6b6891 and its volume.
+Started disposable broker container skitrak-v3-stage4-1d565ca33d74 (d17d9ea05ae287d7bd53abfa2a542537901e204169091ada68ea2b1ed30145ee).
+4.4.0
+Started disposable PostgreSQL container skitrak-v3-stage1-f565d8c0ea69 (2f7c4891c7cf739a107fa191d4dfcedb86a422c481c662356c89cc27a93404d1).
+                                                          version                                                           
+----------------------------------------------------------------------------------------------------------------------------
+ PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+(1 row)
+
+BEGIN
+CREATE SCHEMA
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE TABLE
+INSERT 0 1
+CREATE TABLE
+INSERT 0 1
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+COMMIT
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] leaderboard-common                                                 [jar]
+[INFO] consumer-v3                                                        [jar]
+[INFO] 
+[INFO] -------------------< cs6650.lab2:leaderboard-common >-------------------
+[INFO] Building leaderboard-common 1.0-SNAPSHOT                           [1/2]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ leaderboard-common ---
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ leaderboard-common ---
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:consumer-v3 >-----------------------
+[INFO] Building consumer-v3 1.0-SNAPSHOT                                  [2/2]
+[INFO]   from /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ consumer-v3 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running skitrak.consumer.v3.rabbitmq.RabbitSwipeSettlementPostgresTest
+PASS: real broker tag 2 committed first, and no ACK crossed tag 1. Both were settled by one cumulative frame.
+Dec 01, 2026 12:20:35 PM skitrak.consumer.v3.rabbitmq.RabbitSwipeIntake$Lane run
+WARNING: Swipe channel stopped for resort 1: IOException
+PASS: uncertain ACK closed its channel. RabbitMQ redelivered the committed event on a fresh generation, and replay added no write or version.
+PASS: a lost channel redelivered an in-flight event to the same claim. Only the new generation ACKed it after commit.
+PASS: ACK metrics distinguished the commit gap from blocked I/O, tracked local prefetch, and counted six deliveries over five ACK frames.
+PASS: an ACK blocked in the transport while another claim committed, reached ACK_READY and released its permit. Only one ACK was in flight.
+PASS: four unsettled deliveries filled actual broker prefetch. Closing the ACK gap freed credit and RabbitMQ delivered the waiting fifth swipe.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.149 s -- in skitrak.consumer.v3.rabbitmq.RabbitSwipeSettlementPostgresTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ consumer-v3 ---
+[INFO] 
+[INFO] --- shade:3.6.0:shade (default) @ consumer-v3 ---
+[INFO] Including cs6650.lab2:leaderboard-common:jar:1.0-SNAPSHOT in the shaded jar.
+[INFO] Including com.rabbitmq:amqp-client:jar:5.37.0 in the shaded jar.
+[INFO] Including org.slf4j:slf4j-api:jar:1.7.36 in the shaded jar.
+[INFO] Including io.netty:netty-transport:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-common:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-buffer:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-resolver:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-base:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-compression:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-protobuf:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-marshalling:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-handler:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-transport-native-unix-common:jar:4.2.18.Final in the shaded jar.
+[INFO] Including org.slf4j:slf4j-simple:jar:1.7.36 in the shaded jar.
+[INFO] Including com.zaxxer:HikariCP:jar:5.1.0 in the shaded jar.
+[INFO] Including com.google.code.gson:gson:jar:2.10.1 in the shaded jar.
+[INFO] Including org.postgresql:postgresql:jar:42.7.15 in the shaded jar.
+[INFO] Including org.checkerframework:checker-qual:jar:3.55.1 in the shaded jar.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] netty-buffer-4.2.18.Final.jar, netty-codec-4.2.18.Final.jar, netty-codec-base-4.2.18.Final.jar, netty-codec-compression-4.2.18.Final.jar, netty-codec-marshalling-4.2.18.Final.jar, netty-codec-protobuf-4.2.18.Final.jar, netty-common-4.2.18.Final.jar, netty-handler-4.2.18.Final.jar, netty-resolver-4.2.18.Final.jar, netty-transport-4.2.18.Final.jar, netty-transport-native-unix-common-4.2.18.Final.jar define 2 overlapping class and resource: 
+[WARNING]   - META-INF.versions.11.module-info
+[WARNING]   - META-INF/io.netty.versions.properties
+[WARNING] HikariCP-5.1.0.jar, amqp-client-5.37.0.jar, checker-qual-3.55.1.jar, consumer-v3-1.0-SNAPSHOT.jar, gson-2.10.1.jar, leaderboard-common-1.0-SNAPSHOT.jar, netty-buffer-4.2.18.Final.jar, netty-codec-4.2.18.Final.jar, netty-codec-base-4.2.18.Final.jar, netty-codec-compression-4.2.18.Final.jar, netty-codec-marshalling-4.2.18.Final.jar, netty-codec-protobuf-4.2.18.Final.jar, netty-common-4.2.18.Final.jar, netty-handler-4.2.18.Final.jar, netty-resolver-4.2.18.Final.jar, netty-transport-4.2.18.Final.jar, netty-transport-native-unix-common-4.2.18.Final.jar, postgresql-42.7.15.jar, slf4j-api-1.7.36.jar, slf4j-simple-1.7.36.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/MANIFEST.MF
+[WARNING] maven-shade-plugin has detected that some files are
+[WARNING] present in two or more JARs. When this happens, only one
+[WARNING] single version of the file is copied to the uber jar.
+[WARNING] Usually this is not harmful and you can skip these warnings,
+[WARNING] otherwise try to manually exclude artifacts based on
+[WARNING] mvn dependency:tree -Ddetail=true and the above output.
+[WARNING] See https://maven.apache.org/plugins/maven-shade-plugin/
+[INFO] Attaching shaded artifact.
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for leaderboard-common 1.0-SNAPSHOT:
+[INFO] 
+[INFO] leaderboard-common ................................. SUCCESS [  0.303 s]
+[INFO] consumer-v3 ........................................ SUCCESS [  1.758 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.091 s
+[INFO] Finished at: 2026-12-01T12:20:36-08:00
+[INFO] ------------------------------------------------------------------------
+Removed disposable PostgreSQL container skitrak-v3-stage1-f565d8c0ea69 and its volume.
+Removed disposable RabbitMQ broker skitrak-v3-stage4-1d565ca33d74 and its volume.
+Started disposable broker container skitrak-v3-stage4-d3bf5a914b05 (3a11ece7ef489fda3a02e419ed83ddb6e81a1bd9730413aa2632999b861c76d4).
+4.4.0
+Started disposable PostgreSQL container skitrak-v3-stage1-d755775f3407 (ab9ec85b34f8774f9dfd1a37ca6afc5701655d34515734f79ab1161313343d57).
+                                                          version                                                           
+----------------------------------------------------------------------------------------------------------------------------
+ PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+(1 row)
+
+BEGIN
+CREATE SCHEMA
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE TABLE
+INSERT 0 1
+CREATE TABLE
+INSERT 0 1
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+COMMIT
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] leaderboard-common                                                 [jar]
+[INFO] consumer-v3                                                        [jar]
+[INFO] 
+[INFO] -------------------< cs6650.lab2:leaderboard-common >-------------------
+[INFO] Building leaderboard-common 1.0-SNAPSHOT                           [1/2]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ leaderboard-common ---
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ leaderboard-common ---
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:consumer-v3 >-----------------------
+[INFO] Building consumer-v3 1.0-SNAPSHOT                                  [2/2]
+[INFO]   from /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ consumer-v3 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running skitrak.consumer.v3.rabbitmq.RabbitSwipeRestartPostgresTest
+CHILD_COMMITTED_BEFORE_ACK tag=1
+PASS: after the child JVM was killed, the broker requeued its committed but unacknowledged delivery.
+PASS: the restarted owner ACKed RabbitMQ's redelivery at reused tag 1 with no database write or leaderboard change.
+PASS: ownership transferred while the outgoing ACK was held before transmission. The retiring channel settled only the durable replay, cancelled intake, and left the next swipe queued.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.583 s -- in skitrak.consumer.v3.rabbitmq.RabbitSwipeRestartPostgresTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ consumer-v3 ---
+[INFO] 
+[INFO] --- shade:3.6.0:shade (default) @ consumer-v3 ---
+[INFO] Including cs6650.lab2:leaderboard-common:jar:1.0-SNAPSHOT in the shaded jar.
+[INFO] Including com.rabbitmq:amqp-client:jar:5.37.0 in the shaded jar.
+[INFO] Including org.slf4j:slf4j-api:jar:1.7.36 in the shaded jar.
+[INFO] Including io.netty:netty-transport:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-common:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-buffer:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-resolver:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-base:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-compression:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-protobuf:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-marshalling:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-handler:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-transport-native-unix-common:jar:4.2.18.Final in the shaded jar.
+[INFO] Including org.slf4j:slf4j-simple:jar:1.7.36 in the shaded jar.
+[INFO] Including com.zaxxer:HikariCP:jar:5.1.0 in the shaded jar.
+[INFO] Including com.google.code.gson:gson:jar:2.10.1 in the shaded jar.
+[INFO] Including org.postgresql:postgresql:jar:42.7.15 in the shaded jar.
+[INFO] Including org.checkerframework:checker-qual:jar:3.55.1 in the shaded jar.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] netty-buffer-4.2.18.Final.jar, netty-codec-4.2.18.Final.jar, netty-codec-base-4.2.18.Final.jar, netty-codec-compression-4.2.18.Final.jar, netty-codec-marshalling-4.2.18.Final.jar, netty-codec-protobuf-4.2.18.Final.jar, netty-common-4.2.18.Final.jar, netty-handler-4.2.18.Final.jar, netty-resolver-4.2.18.Final.jar, netty-transport-4.2.18.Final.jar, netty-transport-native-unix-common-4.2.18.Final.jar define 2 overlapping class and resource: 
+[WARNING]   - META-INF.versions.11.module-info
+[WARNING]   - META-INF/io.netty.versions.properties
+[WARNING] HikariCP-5.1.0.jar, amqp-client-5.37.0.jar, checker-qual-3.55.1.jar, consumer-v3-1.0-SNAPSHOT.jar, gson-2.10.1.jar, leaderboard-common-1.0-SNAPSHOT.jar, netty-buffer-4.2.18.Final.jar, netty-codec-4.2.18.Final.jar, netty-codec-base-4.2.18.Final.jar, netty-codec-compression-4.2.18.Final.jar, netty-codec-marshalling-4.2.18.Final.jar, netty-codec-protobuf-4.2.18.Final.jar, netty-common-4.2.18.Final.jar, netty-handler-4.2.18.Final.jar, netty-resolver-4.2.18.Final.jar, netty-transport-4.2.18.Final.jar, netty-transport-native-unix-common-4.2.18.Final.jar, postgresql-42.7.15.jar, slf4j-api-1.7.36.jar, slf4j-simple-1.7.36.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/MANIFEST.MF
+[WARNING] maven-shade-plugin has detected that some files are
+[WARNING] present in two or more JARs. When this happens, only one
+[WARNING] single version of the file is copied to the uber jar.
+[WARNING] Usually this is not harmful and you can skip these warnings,
+[WARNING] otherwise try to manually exclude artifacts based on
+[WARNING] mvn dependency:tree -Ddetail=true and the above output.
+[WARNING] See https://maven.apache.org/plugins/maven-shade-plugin/
+[INFO] Attaching shaded artifact.
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for leaderboard-common 1.0-SNAPSHOT:
+[INFO] 
+[INFO] leaderboard-common ................................. SUCCESS [  0.281 s]
+[INFO] consumer-v3 ........................................ SUCCESS [  1.141 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.456 s
+[INFO] Finished at: 2026-12-01T12:20:42-08:00
+[INFO] ------------------------------------------------------------------------
+Removed disposable PostgreSQL container skitrak-v3-stage1-d755775f3407 and its volume.
+Removed disposable RabbitMQ broker skitrak-v3-stage4-d3bf5a914b05 and its volume.
+Started disposable broker container skitrak-v3-stage4-c42e85ad0fe1 (4b92dc8bebcfc92a7d86af2d02bfa9ee6722cc5a318fc9f6b54ac0fbe7e46b84).
+4.4.0
+Started disposable PostgreSQL container skitrak-v3-stage1-c0951e62dbed (01858d80c72f825a50ce023d6cd848302905cc76ce31bd86079585717984d537).
+                                                          version                                                           
+----------------------------------------------------------------------------------------------------------------------------
+ PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+(1 row)
+
+BEGIN
+CREATE SCHEMA
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE TABLE
+INSERT 0 1
+CREATE TABLE
+INSERT 0 1
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+COMMIT
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] leaderboard-common                                                 [jar]
+[INFO] consumer-v3                                                        [jar]
+[INFO] 
+[INFO] -------------------< cs6650.lab2:leaderboard-common >-------------------
+[INFO] Building leaderboard-common 1.0-SNAPSHOT                           [1/2]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ leaderboard-common ---
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ leaderboard-common ---
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:consumer-v3 >-----------------------
+[INFO] Building consumer-v3 1.0-SNAPSHOT                                  [2/2]
+[INFO]   from /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ consumer-v3 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running skitrak.consumer.v3.leaderboard.LeaderboardCorrectionPostgresTest
+PASS: no real RabbitMQ ACK or correction followed an uncertain commit. The zero-insert replay ACKed only after resort completion, without applying another contribution.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.464 s -- in skitrak.consumer.v3.leaderboard.LeaderboardCorrectionPostgresTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ consumer-v3 ---
+[INFO] 
+[INFO] --- shade:3.6.0:shade (default) @ consumer-v3 ---
+[INFO] Including cs6650.lab2:leaderboard-common:jar:1.0-SNAPSHOT in the shaded jar.
+[INFO] Including com.rabbitmq:amqp-client:jar:5.37.0 in the shaded jar.
+[INFO] Including org.slf4j:slf4j-api:jar:1.7.36 in the shaded jar.
+[INFO] Including io.netty:netty-transport:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-common:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-buffer:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-resolver:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-base:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-compression:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-protobuf:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-marshalling:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-handler:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-transport-native-unix-common:jar:4.2.18.Final in the shaded jar.
+[INFO] Including org.slf4j:slf4j-simple:jar:1.7.36 in the shaded jar.
+[INFO] Including com.zaxxer:HikariCP:jar:5.1.0 in the shaded jar.
+[INFO] Including com.google.code.gson:gson:jar:2.10.1 in the shaded jar.
+[INFO] Including org.postgresql:postgresql:jar:42.7.15 in the shaded jar.
+[INFO] Including org.checkerframework:checker-qual:jar:3.55.1 in the shaded jar.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] netty-buffer-4.2.18.Final.jar, netty-codec-4.2.18.Final.jar, netty-codec-base-4.2.18.Final.jar, netty-codec-compression-4.2.18.Final.jar, netty-codec-marshalling-4.2.18.Final.jar, netty-codec-protobuf-4.2.18.Final.jar, netty-common-4.2.18.Final.jar, netty-handler-4.2.18.Final.jar, netty-resolver-4.2.18.Final.jar, netty-transport-4.2.18.Final.jar, netty-transport-native-unix-common-4.2.18.Final.jar define 2 overlapping class and resource: 
+[WARNING]   - META-INF.versions.11.module-info
+[WARNING]   - META-INF/io.netty.versions.properties
+[WARNING] HikariCP-5.1.0.jar, amqp-client-5.37.0.jar, checker-qual-3.55.1.jar, consumer-v3-1.0-SNAPSHOT.jar, gson-2.10.1.jar, leaderboard-common-1.0-SNAPSHOT.jar, netty-buffer-4.2.18.Final.jar, netty-codec-4.2.18.Final.jar, netty-codec-base-4.2.18.Final.jar, netty-codec-compression-4.2.18.Final.jar, netty-codec-marshalling-4.2.18.Final.jar, netty-codec-protobuf-4.2.18.Final.jar, netty-common-4.2.18.Final.jar, netty-handler-4.2.18.Final.jar, netty-resolver-4.2.18.Final.jar, netty-transport-4.2.18.Final.jar, netty-transport-native-unix-common-4.2.18.Final.jar, postgresql-42.7.15.jar, slf4j-api-1.7.36.jar, slf4j-simple-1.7.36.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/MANIFEST.MF
+[WARNING] maven-shade-plugin has detected that some files are
+[WARNING] present in two or more JARs. When this happens, only one
+[WARNING] single version of the file is copied to the uber jar.
+[WARNING] Usually this is not harmful and you can skip these warnings,
+[WARNING] otherwise try to manually exclude artifacts based on
+[WARNING] mvn dependency:tree -Ddetail=true and the above output.
+[WARNING] See https://maven.apache.org/plugins/maven-shade-plugin/
+[INFO] Attaching shaded artifact.
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for leaderboard-common 1.0-SNAPSHOT:
+[INFO] 
+[INFO] leaderboard-common ................................. SUCCESS [  0.264 s]
+[INFO] consumer-v3 ........................................ SUCCESS [  1.023 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.318 s
+[INFO] Finished at: 2026-12-01T12:20:48-08:00
+[INFO] ------------------------------------------------------------------------
+Removed disposable PostgreSQL container skitrak-v3-stage1-c0951e62dbed and its volume.
+Removed disposable RabbitMQ broker skitrak-v3-stage4-c42e85ad0fe1 and its volume.
+Started disposable broker container skitrak-v3-stage4-16d1d1d3f4c3 (c1cad0aa4e892c6627e2d79239dd24fcef47d4f11f9ec413cb270cdc1b0dee9c).
+4.4.0
+Started disposable PostgreSQL container skitrak-v3-stage1-c517e7993942 (7b2320d13a273209c21baeb7fb563e8557bca1c994db5b47de9126d6066ec623).
+                                                          version                                                           
+----------------------------------------------------------------------------------------------------------------------------
+ PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+(1 row)
+
+BEGIN
+CREATE SCHEMA
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE TABLE
+INSERT 0 1
+CREATE TABLE
+INSERT 0 1
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+COMMIT
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] leaderboard-common                                                 [jar]
+[INFO] consumer-v3                                                        [jar]
+[INFO] 
+[INFO] -------------------< cs6650.lab2:leaderboard-common >-------------------
+[INFO] Building leaderboard-common 1.0-SNAPSHOT                           [1/2]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ leaderboard-common ---
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ leaderboard-common ---
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:consumer-v3 >-----------------------
+[INFO] Building consumer-v3 1.0-SNAPSHOT                                  [2/2]
+[INFO]   from /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ consumer-v3 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running skitrak.consumer.v3.rabbitmq.ConsumerRecoveryPostgresTest
+PASS: PostgreSQL refused actual connections past both claim deadlines. Breaker waits used no write attempts. A committed independent probe admitted one fresh real batch; absent claims stayed unresolved, and one authorized replay preserved the other claim's budget.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.964 s -- in skitrak.consumer.v3.rabbitmq.ConsumerRecoveryPostgresTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ consumer-v3 ---
+[INFO] 
+[INFO] --- shade:3.6.0:shade (default) @ consumer-v3 ---
+[INFO] Including cs6650.lab2:leaderboard-common:jar:1.0-SNAPSHOT in the shaded jar.
+[INFO] Including com.rabbitmq:amqp-client:jar:5.37.0 in the shaded jar.
+[INFO] Including org.slf4j:slf4j-api:jar:1.7.36 in the shaded jar.
+[INFO] Including io.netty:netty-transport:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-common:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-buffer:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-resolver:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-base:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-compression:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-protobuf:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-marshalling:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-handler:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-transport-native-unix-common:jar:4.2.18.Final in the shaded jar.
+[INFO] Including org.slf4j:slf4j-simple:jar:1.7.36 in the shaded jar.
+[INFO] Including com.zaxxer:HikariCP:jar:5.1.0 in the shaded jar.
+[INFO] Including com.google.code.gson:gson:jar:2.10.1 in the shaded jar.
+[INFO] Including org.postgresql:postgresql:jar:42.7.15 in the shaded jar.
+[INFO] Including org.checkerframework:checker-qual:jar:3.55.1 in the shaded jar.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] netty-buffer-4.2.18.Final.jar, netty-codec-4.2.18.Final.jar, netty-codec-base-4.2.18.Final.jar, netty-codec-compression-4.2.18.Final.jar, netty-codec-marshalling-4.2.18.Final.jar, netty-codec-protobuf-4.2.18.Final.jar, netty-common-4.2.18.Final.jar, netty-handler-4.2.18.Final.jar, netty-resolver-4.2.18.Final.jar, netty-transport-4.2.18.Final.jar, netty-transport-native-unix-common-4.2.18.Final.jar define 2 overlapping class and resource: 
+[WARNING]   - META-INF.versions.11.module-info
+[WARNING]   - META-INF/io.netty.versions.properties
+[WARNING] HikariCP-5.1.0.jar, amqp-client-5.37.0.jar, checker-qual-3.55.1.jar, consumer-v3-1.0-SNAPSHOT.jar, gson-2.10.1.jar, leaderboard-common-1.0-SNAPSHOT.jar, netty-buffer-4.2.18.Final.jar, netty-codec-4.2.18.Final.jar, netty-codec-base-4.2.18.Final.jar, netty-codec-compression-4.2.18.Final.jar, netty-codec-marshalling-4.2.18.Final.jar, netty-codec-protobuf-4.2.18.Final.jar, netty-common-4.2.18.Final.jar, netty-handler-4.2.18.Final.jar, netty-resolver-4.2.18.Final.jar, netty-transport-4.2.18.Final.jar, netty-transport-native-unix-common-4.2.18.Final.jar, postgresql-42.7.15.jar, slf4j-api-1.7.36.jar, slf4j-simple-1.7.36.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/MANIFEST.MF
+[WARNING] maven-shade-plugin has detected that some files are
+[WARNING] present in two or more JARs. When this happens, only one
+[WARNING] single version of the file is copied to the uber jar.
+[WARNING] Usually this is not harmful and you can skip these warnings,
+[WARNING] otherwise try to manually exclude artifacts based on
+[WARNING] mvn dependency:tree -Ddetail=true and the above output.
+[WARNING] See https://maven.apache.org/plugins/maven-shade-plugin/
+[INFO] Attaching shaded artifact.
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for leaderboard-common 1.0-SNAPSHOT:
+[INFO] 
+[INFO] leaderboard-common ................................. SUCCESS [  0.288 s]
+[INFO] consumer-v3 ........................................ SUCCESS [  3.538 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.860 s
+[INFO] Finished at: 2026-12-01T12:20:56-08:00
+[INFO] ------------------------------------------------------------------------
+Removed disposable PostgreSQL container skitrak-v3-stage1-c517e7993942 and its volume.
+Removed disposable RabbitMQ broker skitrak-v3-stage4-16d1d1d3f4c3 and its volume.
+Started disposable broker container skitrak-v3-stage4-07180969a782 (ce96f89f342df1c514041bda17fae89d9db5c7ffe7c67fdb64876284a9029ea3).
+4.4.0
+Started disposable PostgreSQL container skitrak-v3-stage1-3c683c6eb7f4 (892a7931c9c717045a25fd5472cf6dc702a3bb5a882aaa82508a494099a9334d).
+                                                          version                                                           
+----------------------------------------------------------------------------------------------------------------------------
+ PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+(1 row)
+
+BEGIN
+CREATE SCHEMA
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE TABLE
+INSERT 0 1
+CREATE TABLE
+INSERT 0 1
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+COMMIT
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] leaderboard-common                                                 [jar]
+[INFO] consumer-v3                                                        [jar]
+[INFO] 
+[INFO] -------------------< cs6650.lab2:leaderboard-common >-------------------
+[INFO] Building leaderboard-common 1.0-SNAPSHOT                           [1/2]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ leaderboard-common ---
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ leaderboard-common ---
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:consumer-v3 >-----------------------
+[INFO] Building consumer-v3 1.0-SNAPSHOT                                  [2/2]
+[INFO]   from /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ consumer-v3 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running skitrak.consumer.v3.rabbitmq.ConsumerRecoveryPostgresTest
+PASS: an exact lookup missed a swipe still held by an earlier real PostgreSQL transaction. The claim remained unresolved until that transaction committed and one explicitly authorized zero-insert replay settled it.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.255 s -- in skitrak.consumer.v3.rabbitmq.ConsumerRecoveryPostgresTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ consumer-v3 ---
+[INFO] 
+[INFO] --- shade:3.6.0:shade (default) @ consumer-v3 ---
+[INFO] Including cs6650.lab2:leaderboard-common:jar:1.0-SNAPSHOT in the shaded jar.
+[INFO] Including com.rabbitmq:amqp-client:jar:5.37.0 in the shaded jar.
+[INFO] Including org.slf4j:slf4j-api:jar:1.7.36 in the shaded jar.
+[INFO] Including io.netty:netty-transport:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-common:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-buffer:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-resolver:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-base:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-compression:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-protobuf:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-marshalling:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-handler:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-transport-native-unix-common:jar:4.2.18.Final in the shaded jar.
+[INFO] Including org.slf4j:slf4j-simple:jar:1.7.36 in the shaded jar.
+[INFO] Including com.zaxxer:HikariCP:jar:5.1.0 in the shaded jar.
+[INFO] Including com.google.code.gson:gson:jar:2.10.1 in the shaded jar.
+[INFO] Including org.postgresql:postgresql:jar:42.7.15 in the shaded jar.
+[INFO] Including org.checkerframework:checker-qual:jar:3.55.1 in the shaded jar.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] netty-buffer-4.2.18.Final.jar, netty-codec-4.2.18.Final.jar, netty-codec-base-4.2.18.Final.jar, netty-codec-compression-4.2.18.Final.jar, netty-codec-marshalling-4.2.18.Final.jar, netty-codec-protobuf-4.2.18.Final.jar, netty-common-4.2.18.Final.jar, netty-handler-4.2.18.Final.jar, netty-resolver-4.2.18.Final.jar, netty-transport-4.2.18.Final.jar, netty-transport-native-unix-common-4.2.18.Final.jar define 2 overlapping class and resource: 
+[WARNING]   - META-INF.versions.11.module-info
+[WARNING]   - META-INF/io.netty.versions.properties
+[WARNING] HikariCP-5.1.0.jar, amqp-client-5.37.0.jar, checker-qual-3.55.1.jar, consumer-v3-1.0-SNAPSHOT.jar, gson-2.10.1.jar, leaderboard-common-1.0-SNAPSHOT.jar, netty-buffer-4.2.18.Final.jar, netty-codec-4.2.18.Final.jar, netty-codec-base-4.2.18.Final.jar, netty-codec-compression-4.2.18.Final.jar, netty-codec-marshalling-4.2.18.Final.jar, netty-codec-protobuf-4.2.18.Final.jar, netty-common-4.2.18.Final.jar, netty-handler-4.2.18.Final.jar, netty-resolver-4.2.18.Final.jar, netty-transport-4.2.18.Final.jar, netty-transport-native-unix-common-4.2.18.Final.jar, postgresql-42.7.15.jar, slf4j-api-1.7.36.jar, slf4j-simple-1.7.36.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/MANIFEST.MF
+[WARNING] maven-shade-plugin has detected that some files are
+[WARNING] present in two or more JARs. When this happens, only one
+[WARNING] single version of the file is copied to the uber jar.
+[WARNING] Usually this is not harmful and you can skip these warnings,
+[WARNING] otherwise try to manually exclude artifacts based on
+[WARNING] mvn dependency:tree -Ddetail=true and the above output.
+[WARNING] See https://maven.apache.org/plugins/maven-shade-plugin/
+[INFO] Attaching shaded artifact.
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for leaderboard-common 1.0-SNAPSHOT:
+[INFO] 
+[INFO] leaderboard-common ................................. SUCCESS [  0.273 s]
+[INFO] consumer-v3 ........................................ SUCCESS [  0.819 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.124 s
+[INFO] Finished at: 2026-12-01T12:21:02-08:00
+[INFO] ------------------------------------------------------------------------
+Removed disposable PostgreSQL container skitrak-v3-stage1-3c683c6eb7f4 and its volume.
+Removed disposable RabbitMQ broker skitrak-v3-stage4-07180969a782 and its volume.
+Started disposable broker container skitrak-v3-stage4-3a5ca0b20b7b (3596a2723810555c76a24ca8d08ecf3deca047b140853caecf4290051ab4f265).
+4.4.0
+Started disposable PostgreSQL container skitrak-v3-stage1-63442bacf64b (4f70281f71efeb72137d656a6b6d78c15d26c9635523273fb80018216a378b47).
+                                                          version                                                           
+----------------------------------------------------------------------------------------------------------------------------
+ PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+(1 row)
+
+BEGIN
+CREATE SCHEMA
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE TABLE
+INSERT 0 1
+CREATE TABLE
+INSERT 0 1
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+COMMIT
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] leaderboard-common                                                 [jar]
+[INFO] consumer-v3                                                        [jar]
+[INFO] 
+[INFO] -------------------< cs6650.lab2:leaderboard-common >-------------------
+[INFO] Building leaderboard-common 1.0-SNAPSHOT                           [1/2]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ leaderboard-common ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/leaderboard-common/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ leaderboard-common ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ leaderboard-common ---
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ leaderboard-common ---
+[INFO] 
+[INFO] ----------------------< cs6650.lab2:consumer-v3 >-----------------------
+[INFO] Building consumer-v3 1.0-SNAPSHOT                                  [2/2]
+[INFO]   from /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ consumer-v3 ---
+[INFO] skip non existing resourceDirectory /Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ consumer-v3 ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ consumer-v3 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running skitrak.consumer.v3.rabbitmq.RabbitSwipeRestartPostgresTest
+CHILD_CONFIRMED_DLQ_BEFORE_ACK tag=1
+PASS: killing the consumer after confirmed DLQ publication requeued the source. The successor settled it and two persistent DLQ records shared its exact ID and payload.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.549 s -- in skitrak.consumer.v3.rabbitmq.RabbitSwipeRestartPostgresTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ consumer-v3 ---
+[INFO] 
+[INFO] --- shade:3.6.0:shade (default) @ consumer-v3 ---
+[INFO] Including cs6650.lab2:leaderboard-common:jar:1.0-SNAPSHOT in the shaded jar.
+[INFO] Including com.rabbitmq:amqp-client:jar:5.37.0 in the shaded jar.
+[INFO] Including org.slf4j:slf4j-api:jar:1.7.36 in the shaded jar.
+[INFO] Including io.netty:netty-transport:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-common:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-buffer:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-resolver:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-base:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-compression:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-protobuf:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-codec-marshalling:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-handler:jar:4.2.18.Final in the shaded jar.
+[INFO] Including io.netty:netty-transport-native-unix-common:jar:4.2.18.Final in the shaded jar.
+[INFO] Including org.slf4j:slf4j-simple:jar:1.7.36 in the shaded jar.
+[INFO] Including com.zaxxer:HikariCP:jar:5.1.0 in the shaded jar.
+[INFO] Including com.google.code.gson:gson:jar:2.10.1 in the shaded jar.
+[INFO] Including org.postgresql:postgresql:jar:42.7.15 in the shaded jar.
+[INFO] Including org.checkerframework:checker-qual:jar:3.55.1 in the shaded jar.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] netty-buffer-4.2.18.Final.jar, netty-codec-4.2.18.Final.jar, netty-codec-base-4.2.18.Final.jar, netty-codec-compression-4.2.18.Final.jar, netty-codec-marshalling-4.2.18.Final.jar, netty-codec-protobuf-4.2.18.Final.jar, netty-common-4.2.18.Final.jar, netty-handler-4.2.18.Final.jar, netty-resolver-4.2.18.Final.jar, netty-transport-4.2.18.Final.jar, netty-transport-native-unix-common-4.2.18.Final.jar define 2 overlapping class and resource: 
+[WARNING]   - META-INF.versions.11.module-info
+[WARNING]   - META-INF/io.netty.versions.properties
+[WARNING] HikariCP-5.1.0.jar, amqp-client-5.37.0.jar, checker-qual-3.55.1.jar, consumer-v3-1.0-SNAPSHOT.jar, gson-2.10.1.jar, leaderboard-common-1.0-SNAPSHOT.jar, netty-buffer-4.2.18.Final.jar, netty-codec-4.2.18.Final.jar, netty-codec-base-4.2.18.Final.jar, netty-codec-compression-4.2.18.Final.jar, netty-codec-marshalling-4.2.18.Final.jar, netty-codec-protobuf-4.2.18.Final.jar, netty-common-4.2.18.Final.jar, netty-handler-4.2.18.Final.jar, netty-resolver-4.2.18.Final.jar, netty-transport-4.2.18.Final.jar, netty-transport-native-unix-common-4.2.18.Final.jar, postgresql-42.7.15.jar, slf4j-api-1.7.36.jar, slf4j-simple-1.7.36.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/MANIFEST.MF
+[WARNING] maven-shade-plugin has detected that some files are
+[WARNING] present in two or more JARs. When this happens, only one
+[WARNING] single version of the file is copied to the uber jar.
+[WARNING] Usually this is not harmful and you can skip these warnings,
+[WARNING] otherwise try to manually exclude artifacts based on
+[WARNING] mvn dependency:tree -Ddetail=true and the above output.
+[WARNING] See https://maven.apache.org/plugins/maven-shade-plugin/
+[INFO] Attaching shaded artifact.
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for leaderboard-common 1.0-SNAPSHOT:
+[INFO] 
+[INFO] leaderboard-common ................................. SUCCESS [  0.263 s]
+[INFO] consumer-v3 ........................................ SUCCESS [  1.096 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.392 s
+[INFO] Finished at: 2026-12-01T12:21:08-08:00
+[INFO] ------------------------------------------------------------------------
+Removed disposable PostgreSQL container skitrak-v3-stage1-63442bacf64b and its volume.
+Removed disposable RabbitMQ broker skitrak-v3-stage4-3a5ca0b20b7b and its volume.
+Started skitrak-db-validation-57b0b49f267d (326b4307b6bd752ac5f3229eacfd157236a54c264879e031cbe4e44768486e7e) with a fresh anonymous volume and no network.
+PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+Image ID: sha256:87c8b42f423b45d5247e6aa8fdb2e7762fec164c68a50fe3eb07e7bfcaf4dbcf
+Initialized skitrak_swipe_test: schema, batch write function, then query functions.
+NOTICE:  Independent parser: all nine expected values and types matched; a missing field became NULL
+NOTICE:  Full fixture: expected 7 inserted and 7 stored, actual 7 and 7; all totals matched
+NOTICE:  Same-batch, separate-batch and mixed duplicates: expected inserts 4/0/3, actual 4/0/3; 7 raw rows and 4 totals matched
+NOTICE:  Invalid values, all nine missing fields, malformed JSON and invalid duplicate payloads were rejected; state matched expectations
+NOTICE:  Forced aggregate failure rolled back the raw insert
+NOTICE:  Committed batch and full-fixture replays: expected 0/0 inserts and 7 raw rows, actual 0/0 and 7; all totals matched
+ERROR:  22023: Invalid or missing eventId in A2 swipe at array position 1
+CONTEXT:  PL/pgSQL function skitrak.record_swipes(jsonb) line 47 at RAISE
+LOCATION:  exec_stmt_raise, pl_exec.c:3913
+Observed the second writer blocked by the first writer in pg_blocking_pids().
+NOTICE:  A separate connection verified the rollback and concurrent commits: one race event, one run, 74 vertical
+PASS: JSON parser, batch inserts, idempotency, aggregation, rollback, and concurrent writers.
+Removed isolated test container skitrak-db-validation-57b0b49f267d and its anonymous volume.
+Started skitrak-db-validation-ac226d3dad24 (63d7dcacf478a1e66a4221606c74a0073e11b4600d2498e74dda4d78774838d5) with a fresh anonymous volume and no network.
+PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+Image ID: sha256:87c8b42f423b45d5247e6aa8fdb2e7762fec164c68a50fe3eb07e7bfcaf4dbcf
+Initialized skitrak_query_test: schema, batch write function, then query functions.
+PASS: 36 query correctness cases.
+Removed isolated test container skitrak-db-validation-ac226d3dad24 and its anonymous volume.
+# PostgreSQL query correctness results
+
+**36/36 cases passed.** Synthetic fixtures loaded 10 unique swipes from 11 messages.
+
+| Function | Case | Arguments | Expected rows | Actual rows | Result |
+|---|---|---|---|---|---|
+| `skier_stats` | Multiple resorts and days, two lifts tied at two rides | `'00042'` | `[["1","017",4,482,1],["1","018",1,104,7],["2","017",1,344,3],["2","018",1,104,7]]` | `[["1","017",4,482,1],["1","018",1,104,7],["2","017",1,344,3],["2","018",1,104,7]]` | PASS |
+| `skier_stats` | Three-way favorite lift tie | `'00073'` | `[["1","017",3,482,10]]` | `[["1","017",3,482,10]]` | PASS |
+| `skier_stats` | Unknown skier | `'00999'` | `[]` | `[]` | PASS |
+| `resort_leaderboard` | Tied scores sorted by skier ID, limit exceeds size | `'1','017',100` | `[["00042",482],["00073",482]]` | `[["00042",482],["00073",482]]` | PASS |
+| `resort_leaderboard` | Limit of one cuts through tie | `'1','017',1` | `[["00042",482]]` | `[["00042",482]]` | PASS |
+| `resort_leaderboard` | Same resort, other day | `'1','018',100` | `[["00042",104]]` | `[["00042",104]]` | PASS |
+| `resort_leaderboard` | Same day, other resort | `'2','017',100` | `[["00042",344]]` | `[["00042",344]]` | PASS |
+| `resort_leaderboard` | Empty partition | `'3','017',100` | `[]` | `[]` | PASS |
+| `resort_leaderboard` | Zero limit on a populated partition | `'1','017',0` | `[]` | `[]` | PASS |
+| `visited_resorts` | Latest activity per resort, newest first | `'00042'` | `[["1","2099-01-18T09:00:05+00:00"],["2","2099-01-18T00:00:00+00:00"]]` | `[["1","2099-01-18T09:00:05+00:00"],["2","2099-01-18T00:00:00+00:00"]]` | PASS |
+| `visited_resorts` | Repeated visits collapsed to one resort | `'00073'` | `[["1","2099-01-17T09:01:06+00:00"]]` | `[["1","2099-01-17T09:01:06+00:00"]]` | PASS |
+| `visited_resorts` | Unknown skier | `'00999'` | `[]` | `[]` | PASS |
+| `active_skier_count` | Distinct across resorts and days | `'2099-01-17T00:00:00Z','2099-01-19T00:00:00Z'` | `[[2]]` | `[[2]]` | PASS |
+| `active_skier_count` | Includes swipe exactly at start | `'2099-01-17T09:01:00Z','2099-01-17T09:01:00.1Z'` | `[[1]]` | `[[1]]` | PASS |
+| `active_skier_count` | Excludes swipe exactly at end | `'2099-01-17T09:01:05Z','2099-01-17T09:01:06Z'` | `[[0]]` | `[[0]]` | PASS |
+| `active_skier_count` | Equal start and end on a swipe | `'2099-01-17T09:01:00Z','2099-01-17T09:01:00Z'` | `[[0]]` | `[[0]]` | PASS |
+| `active_skier_count` | Empty date range | `'2099-01-19T00:00:00Z','2099-01-20T00:00:00Z'` | `[[0]]` | `[[0]]` | PASS |
+| `swipe_rate` | Minute buckets across UTC dates | `'2099-01-17T00:00:00Z','2099-01-19T00:00:00Z','1 minute'` | `[["2099-01-17T09:00:00+00:00",5],["2099-01-17T09:01:00+00:00",3],["2099-01-18T00:00:00+00:00",1],["2099-01-18T09:00:00+00:00",1]]` | `[["2099-01-17T09:00:00+00:00",5],["2099-01-17T09:01:00+00:00",3],["2099-01-18T00:00:00+00:00",1],["2099-01-18T09:00:00+00:00",1]]` | PASS |
+| `swipe_rate` | Second bucket combines UTC and offset swipes, excludes end | `'2099-01-17T09:00:05Z','2099-01-17T09:00:20Z','1 second'` | `[["2099-01-17T09:00:05+00:00",2]]` | `[["2099-01-17T09:00:05+00:00",2]]` | PASS |
+| `swipe_rate` | Partial minute only counts swipes inside the window | `'2099-01-17T09:00:20Z','2099-01-17T09:01:00Z','1 minute'` | `[["2099-01-17T09:00:00+00:00",3]]` | `[["2099-01-17T09:00:00+00:00",3]]` | PASS |
+| `swipe_rate` | Empty date range | `'2099-01-19T00:00:00Z','2099-01-20T00:00:00Z','1 second'` | `[]` | `[]` | PASS |
+| `top_skiers` | Vertical across resorts and days | `'2099-01-17T00:00:00Z','2099-01-19T00:00:00Z',100` | `[["00042",1034],["00073",482]]` | `[["00042",1034],["00073",482]]` | PASS |
+| `top_skiers` | Tie after excluding end-boundary swipe | `'2099-01-17T09:00:05Z','2099-01-17T09:01:40Z',100` | `[["00042",482],["00073",482]]` | `[["00042",482],["00073",482]]` | PASS |
+| `top_skiers` | Limit of one cuts through tie | `'2099-01-17T09:00:05Z','2099-01-17T09:01:40Z',1` | `[["00042",482]]` | `[["00042",482]]` | PASS |
+| `top_skiers` | Empty date range | `'2099-01-19T00:00:00Z','2099-01-20T00:00:00Z',100` | `[]` | `[]` | PASS |
+| `top_skiers` | Zero limit on a populated window | `'2099-01-17T00:00:00Z','2099-01-19T00:00:00Z',0` | `[]` | `[]` | PASS |
+| `top_resorts` | Swipe count across days | `'2099-01-17T00:00:00Z','2099-01-19T00:00:00Z',100` | `[["1",8],["2",2]]` | `[["1",8],["2",2]]` | PASS |
+| `top_resorts` | Tied counts sorted by resort ID | `'2099-01-17T09:01:06Z','2099-01-17T09:01:41Z',100` | `[["1",1],["2",1]]` | `[["1",1],["2",1]]` | PASS |
+| `top_resorts` | Limit of one cuts through tie | `'2099-01-17T09:01:06Z','2099-01-17T09:01:41Z',1` | `[["1",1]]` | `[["1",1]]` | PASS |
+| `top_resorts` | Includes start and excludes end | `'2099-01-17T09:01:06Z','2099-01-17T09:01:40Z',100` | `[["1",1]]` | `[["1",1]]` | PASS |
+| `top_resorts` | Empty date range | `'2099-01-19T00:00:00Z','2099-01-20T00:00:00Z',100` | `[]` | `[]` | PASS |
+| `top_resorts` | Zero limit on a populated window | `'2099-01-17T00:00:00Z','2099-01-19T00:00:00Z',0` | `[]` | `[]` | PASS |
+| `skier_participation` | Per-day UTC groups under a Pacific session timezone | `'2099-01-17T00:00:00Z','2099-01-19T00:00:00Z'` | `[["2099-01-17","1",2,7],["2099-01-17","2",1,1],["2099-01-18","1",1,1],["2099-01-18","2",1,1]]` | `[["2099-01-17","1",2,7],["2099-01-17","2",1,1],["2099-01-18","1",1,1],["2099-01-18","2",1,1]]` | PASS |
+| `skier_participation` | Midnight swipe belongs to new UTC date | `'2099-01-18T00:00:00Z','2099-01-18T09:00:05Z'` | `[["2099-01-18","2",1,1]]` | `[["2099-01-18","2",1,1]]` | PASS |
+| `skier_participation` | Midnight swipe excluded by previous window | `'2099-01-17T23:59:59Z','2099-01-18T00:00:00Z'` | `[]` | `[]` | PASS |
+| `skier_participation` | Empty date range | `'2099-01-19T00:00:00Z','2099-01-20T00:00:00Z'` | `[]` | `[]` | PASS |

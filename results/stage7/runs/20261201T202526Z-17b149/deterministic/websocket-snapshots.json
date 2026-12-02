@@ -1,0 +1,228 @@
+{
+  "http://127.0.0.1:50913/server-v2": [
+    {
+      "type": "leaderboard_snapshot",
+      "eventId": "snapshot",
+      "resortId": "1",
+      "dayId": "17",
+      "version": 2000000000,
+      "generation": 2,
+      "top10": [
+        {
+          "rank": 1,
+          "skierId": "42",
+          "totalVertical": 408
+        },
+        {
+          "rank": 2,
+          "skierId": "7",
+          "totalVertical": 241
+        }
+      ],
+      "serverId": "ingest-a@49fa8772eac7"
+    },
+    {
+      "type": "leaderboard_snapshot",
+      "eventId": "snapshot",
+      "resortId": "2",
+      "dayId": "17",
+      "version": 2000000000,
+      "generation": 2,
+      "top10": [],
+      "serverId": "ingest-a@49fa8772eac7"
+    },
+    {
+      "type": "leaderboard_snapshot",
+      "eventId": "snapshot",
+      "resortId": "3",
+      "dayId": "17",
+      "version": 2000000000,
+      "generation": 2,
+      "top10": [],
+      "serverId": "ingest-a@49fa8772eac7"
+    },
+    {
+      "type": "leaderboard_snapshot",
+      "eventId": "snapshot",
+      "resortId": "4",
+      "dayId": "17",
+      "version": 2000000000,
+      "generation": 2,
+      "top10": [],
+      "serverId": "ingest-a@49fa8772eac7"
+    },
+    {
+      "type": "leaderboard_snapshot",
+      "eventId": "snapshot",
+      "resortId": "5",
+      "dayId": "17",
+      "version": 2000000000,
+      "generation": 2,
+      "top10": [],
+      "serverId": "ingest-a@49fa8772eac7"
+    },
+    {
+      "type": "leaderboard_snapshot",
+      "eventId": "snapshot",
+      "resortId": "6",
+      "dayId": "17",
+      "version": 2000000000,
+      "generation": 2,
+      "top10": [],
+      "serverId": "ingest-a@49fa8772eac7"
+    },
+    {
+      "type": "leaderboard_snapshot",
+      "eventId": "snapshot",
+      "resortId": "7",
+      "dayId": "17",
+      "version": 2000000000,
+      "generation": 2,
+      "top10": [],
+      "serverId": "ingest-a@49fa8772eac7"
+    },
+    {
+      "type": "leaderboard_snapshot",
+      "eventId": "snapshot",
+      "resortId": "8",
+      "dayId": "17",
+      "version": 2000000000,
+      "generation": 2,
+      "top10": [],
+      "serverId": "ingest-a@49fa8772eac7"
+    },
+    {
+      "type": "leaderboard_snapshot",
+      "eventId": "snapshot",
+      "resortId": "9",
+      "dayId": "17",
+      "version": 2000000000,
+      "generation": 2,
+      "top10": [],
+      "serverId": "ingest-a@49fa8772eac7"
+    },
+    {
+      "type": "leaderboard_snapshot",
+      "eventId": "snapshot",
+      "resortId": "10",
+      "dayId": "17",
+      "version": 2000000000,
+      "generation": 2,
+      "top10": [],
+      "serverId": "ingest-a@49fa8772eac7"
+    }
+  ],
+  "http://127.0.0.1:50912/server-v2": [
+    {
+      "type": "leaderboard_snapshot",
+      "eventId": "snapshot",
+      "resortId": "1",
+      "dayId": "17",
+      "version": 2000000000,
+      "generation": 2,
+      "top10": [
+        {
+          "rank": 1,
+          "skierId": "42",
+          "totalVertical": 408
+        },
+        {
+          "rank": 2,
+          "skierId": "7",
+          "totalVertical": 241
+        }
+      ],
+      "serverId": "ingest-b@5f98bb50a8fc"
+    },
+    {
+      "type": "leaderboard_snapshot",
+      "eventId": "snapshot",
+      "resortId": "2",
+      "dayId": "17",
+      "version": 2000000000,
+      "generation": 2,
+      "top10": [],
+      "serverId": "ingest-b@5f98bb50a8fc"
+    },
+    {
+      "type": "leaderboard_snapshot",
+      "eventId": "snapshot",
+      "resortId": "3",
+      "dayId": "17",
+      "version": 2000000000,
+      "generation": 2,
+      "top10": [],
+      "serverId": "ingest-b@5f98bb50a8fc"
+    },
+    {
+      "type": "leaderboard_snapshot",
+      "eventId": "snapshot",
+      "resortId": "4",
+      "dayId": "17",
+      "version": 2000000000,
+      "generation": 2,
+      "top10": [],
+      "serverId": "ingest-b@5f98bb50a8fc"
+    },
+    {
+      "type": "leaderboard_snapshot",
+      "eventId": "snapshot",
+      "resortId": "5",
+      "dayId": "17",
+      "version": 2000000000,
+      "generation": 2,
+      "top10": [],
+      "serverId": "ingest-b@5f98bb50a8fc"
+    },
+    {
+      "type": "leaderboard_snapshot",
+      "eventId": "snapshot",
+      "resortId": "6",
+      "dayId": "17",
+      "version": 2000000000,
+      "generation": 2,
+      "top10": [],
+      "serverId": "ingest-b@5f98bb50a8fc"
+    },
+    {
+      "type": "leaderboard_snapshot",
+      "eventId": "snapshot",
+      "resortId": "7",
+      "dayId": "17",
+      "version": 2000000000,
+      "generation": 2,
+      "top10": [],
+      "serverId": "ingest-b@5f98bb50a8fc"
+    },
+    {
+      "type": "leaderboard_snapshot",
+      "eventId": "snapshot",
+      "resortId": "8",
+      "dayId": "17",
+      "version": 2000000000,
+      "generation": 2,
+      "top10": [],
+      "serverId": "ingest-b@5f98bb50a8fc"
+    },
+    {
+      "type": "leaderboard_snapshot",
+      "eventId": "snapshot",
+      "resortId": "9",
+      "dayId": "17",
+      "version": 2000000000,
+      "generation": 2,
+      "top10": [],
+      "serverId": "ingest-b@5f98bb50a8fc"
+    },
+    {
+      "type": "leaderboard_snapshot",
+      "eventId": "snapshot",
+      "resortId": "10",
+      "dayId": "17",
+      "version": 2000000000,
+      "generation": 2,
+      "top10": [],
+      "serverId": "ingest-b@5f98bb50a8fc"
+    }
+  ]
+}

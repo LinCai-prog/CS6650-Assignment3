@@ -1,0 +1,161 @@
+uid=999(rabbitmq) gid=999(rabbitmq) groups=999(rabbitmq)
+Started disposable broker container skitrak-v3-stage4-072237cbb4cb (c13bdc02e8a3796f185d25830aec30c140334f752825f64b6c898adb0f4d294a).
+2026-12-01 07:26:33.853322+00:00 [error] <0.153.0> Error when reading /var/lib/rabbitmq/.erlang.cookie: eacces
+2026-12-01 07:26:33.858532+00:00 [error] <0.153.0>   crasher:
+2026-12-01 07:26:33.858532+00:00 [error] <0.153.0>     initial call: auth:init/1
+2026-12-01 07:26:33.858532+00:00 [error] <0.153.0>     pid: <0.153.0>
+2026-12-01 07:26:33.858532+00:00 [error] <0.153.0>     registered_name: []
+2026-12-01 07:26:33.858532+00:00 [error] <0.153.0>     exception error: "Error when reading /var/lib/rabbitmq/.erlang.cookie: eacces"
+2026-12-01 07:26:33.858532+00:00 [error] <0.153.0>       in function  auth:init_no_setcookie/0 (auth.erl:365)
+2026-12-01 07:26:33.858532+00:00 [error] <0.153.0>       in call from auth:init/1 (auth.erl:212)
+2026-12-01 07:26:33.858532+00:00 [error] <0.153.0>       in call from gen_server:init_it/2 (gen_server.erl:2276)
+2026-12-01 07:26:33.858532+00:00 [error] <0.153.0>       in call from gen_server:init_it/6 (gen_server.erl:2236)
+2026-12-01 07:26:33.858532+00:00 [error] <0.153.0>     ancestors: [net_sup,kernel_sup,<0.47.0>]
+2026-12-01 07:26:33.858532+00:00 [error] <0.153.0>     message_queue_len: 0
+2026-12-01 07:26:33.858532+00:00 [error] <0.153.0>     messages: []
+2026-12-01 07:26:33.858532+00:00 [error] <0.153.0>     links: [<0.151.0>]
+2026-12-01 07:26:33.858532+00:00 [error] <0.153.0>     dictionary: []
+2026-12-01 07:26:33.858532+00:00 [error] <0.153.0>     trap_exit: true
+2026-12-01 07:26:33.858532+00:00 [error] <0.153.0>     status: running
+2026-12-01 07:26:33.858532+00:00 [error] <0.153.0>     heap_size: 1598
+2026-12-01 07:26:33.858532+00:00 [error] <0.153.0>     stack_size: 29
+2026-12-01 07:26:33.858532+00:00 [error] <0.153.0>     reductions: 2736
+2026-12-01 07:26:33.858532+00:00 [error] <0.153.0>   neighbours:
+2026-12-01 07:26:33.858532+00:00 [error] <0.153.0> 
+2026-12-01 07:26:33.860803+00:00 [error] <0.151.0>     supervisor: {local,net_sup}
+2026-12-01 07:26:33.860803+00:00 [error] <0.151.0>     errorContext: start_error
+2026-12-01 07:26:33.860803+00:00 [error] <0.151.0>     reason: {"Error when reading /var/lib/rabbitmq/.erlang.cookie: eacces",
+2026-12-01 07:26:33.860803+00:00 [error] <0.151.0>              [{auth,init_no_setcookie,0,[{file,"auth.erl"},{line,365}]},
+2026-12-01 07:26:33.860803+00:00 [error] <0.151.0>               {auth,init,1,[{file,"auth.erl"},{line,212}]},
+2026-12-01 07:26:33.860803+00:00 [error] <0.151.0>               {gen_server,init_it,2,[{file,"gen_server.erl"},{line,2276}]},
+2026-12-01 07:26:33.860803+00:00 [error] <0.151.0>               {gen_server,init_it,6,[{file,"gen_server.erl"},{line,2236}]},
+2026-12-01 07:26:33.860803+00:00 [error] <0.151.0>               {proc_lib,init_p_do_apply,3,
+2026-12-01 07:26:33.860803+00:00 [error] <0.151.0>                         [{file,"proc_lib.erl"},{line,333}]}]}
+2026-12-01 07:26:33.860803+00:00 [error] <0.151.0>     offender: [{pid,undefined},
+2026-12-01 07:26:33.860803+00:00 [error] <0.151.0>                {id,auth},
+2026-12-01 07:26:33.860803+00:00 [error] <0.151.0>                {mfargs,{auth,start_link,[]}},
+2026-12-01 07:26:33.860803+00:00 [error] <0.151.0>                {restart_type,permanent},
+2026-12-01 07:26:33.860803+00:00 [error] <0.151.0>                {significant,false},
+2026-12-01 07:26:33.860803+00:00 [error] <0.151.0>                {shutdown,2000},
+2026-12-01 07:26:33.860803+00:00 [error] <0.151.0>                {child_type,worker}]
+2026-12-01 07:26:33.860803+00:00 [error] <0.151.0> 
+
+BOOT FAILED
+2026-12-01 07:26:33.861844+00:00 [error] <0.144.0> 
+2026-12-01 07:26:33.861844+00:00 [error] <0.144.0> BOOT FAILED
+2026-12-01 07:26:33.861844+00:00 [error] <0.144.0> ===========
+2026-12-01 07:26:33.861844+00:00 [error] <0.144.0> Exception during startup:
+2026-12-01 07:26:33.861844+00:00 [error] <0.144.0> 
+2026-12-01 07:26:33.861844+00:00 [error] <0.144.0> error:{badmatch,{error,{{shutdown,{failed_to_start_child,auth,{"Error when reading /var/lib/rabbitmq/.erlang.cookie: eacces",[{auth,init_no_setcookie,0,[{file,"auth.erl"},{line,365}]},{auth,init,1,[{file,"auth.erl"},{line,212}]},{gen_server,init_it,2,[{file,"gen_server.erl"},{line,2276}]},{gen_server,init_it,6,[{file,"gen_server.erl"},{line,2236}]},{proc_lib,init_p_do_apply,3,[{file,"proc_lib.erl"},{line,333}]}]}}},{child,undefined,net_sup_dynamic,{erl_distribution,start_link,[#{name => rabbit_prelaunch_1@localhost,supervisor => net_sup_dynamic,net_tickintensity => 4,net_ticktime => 60,name_domain => shortnames,clean_halt => false}]},permanent,false,1000,supervisor,[erl_distribution]}}}}
+2026-12-01 07:26:33.861844+00:00 [error] <0.144.0> 
+2026-12-01 07:26:33.861844+00:00 [error] <0.144.0>     rabbit_prelaunch_dist:duplicate_node_check/1, line 84
+2026-12-01 07:26:33.861844+00:00 [error] <0.144.0>     rabbit_prelaunch_dist:setup/1, line 27
+2026-12-01 07:26:33.861844+00:00 [error] <0.144.0>     rabbit_prelaunch:do_run/0, line 107
+2026-12-01 07:26:33.861844+00:00 [error] <0.144.0>     rabbit_prelaunch:run_prelaunch_first_phase/0, line 31
+2026-12-01 07:26:33.861844+00:00 [error] <0.144.0>     supervisor:do_start_child_i/3, line 1036
+2026-12-01 07:26:33.861844+00:00 [error] <0.144.0>     supervisor:do_start_child/3, line 1021
+2026-12-01 07:26:33.861844+00:00 [error] <0.144.0>     supervisor:-start_children/2-fun-0-/3, line 1005
+2026-12-01 07:26:33.861844+00:00 [error] <0.144.0>     supervisor:children_map/4, line 1955
+2026-12-01 07:26:33.861844+00:00 [error] <0.144.0> 
+===========
+Exception during startup:
+
+error:{badmatch,{error,{{shutdown,{failed_to_start_child,auth,{"Error when reading /var/lib/rabbitmq/.erlang.cookie: eacces",[{auth,init_no_setcookie,0,[{file,"auth.erl"},{line,365}]},{auth,init,1,[{file,"auth.erl"},{line,212}]},{gen_server,init_it,2,[{file,"gen_server.erl"},{line,2276}]},{gen_server,init_it,6,[{file,"gen_server.erl"},{line,2236}]},{proc_lib,init_p_do_apply,3,[{file,"proc_lib.erl"},{line,333}]}]}}},{child,undefined,net_sup_dynamic,{erl_distribution,start_link,[#{name => rabbit_prelaunch_1@localhost,supervisor => net_sup_dynamic,net_tickintensity => 4,net_ticktime => 60,name_domain => shortnames,clean_halt => false}]},permanent,false,1000,supervisor,[erl_distribution]}}}}
+
+    rabbit_prelaunch_dist:duplicate_node_check/1, line 84
+    rabbit_prelaunch_dist:setup/1, line 27
+    rabbit_prelaunch:do_run/0, line 107
+    rabbit_prelaunch:run_prelaunch_first_phase/0, line 31
+    supervisor:do_start_child_i/3, line 1036
+    supervisor:do_start_child/3, line 1021
+    supervisor:-start_children/2-fun-0-/3, line 1005
+    supervisor:children_map/4, line 1955
+
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>     supervisor: {local,rabbit_prelaunch_sup}
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>     errorContext: start_error
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>     reason: {badmatch,
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                 {error,
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                     {{shutdown,
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                          {failed_to_start_child,auth,
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                              {"Error when reading /var/lib/rabbitmq/.erlang.cookie: eacces",
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                               [{auth,init_no_setcookie,0,
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                                    [{file,"auth.erl"},{line,365}]},
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                                {auth,init,1,[{file,"auth.erl"},{line,212}]},
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                                {gen_server,init_it,2,
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                                    [{file,"gen_server.erl"},{line,2276}]},
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                                {gen_server,init_it,6,
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                                    [{file,"gen_server.erl"},{line,2236}]},
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                                {proc_lib,init_p_do_apply,3,
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                                    [{file,"proc_lib.erl"},{line,333}]}]}}},
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                      {child,undefined,net_sup_dynamic,
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                          {erl_distribution,start_link,
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                              [#{name => rabbit_prelaunch_1@localhost,
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                                 supervisor => net_sup_dynamic,
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                                 net_tickintensity => 4,net_ticktime => 60,
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                                 name_domain => shortnames,
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                                 clean_halt => false}]},
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                          permanent,false,1000,supervisor,
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                          [erl_distribution]}}}}
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>     offender: [{pid,undefined},
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                {id,prelaunch},
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                {mfargs,{rabbit_prelaunch,run_prelaunch_first_phase,[]}},
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                {restart_type,transient},
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                {significant,false},
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                {shutdown,5000},
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0>                {child_type,worker}]
+2026-12-01 07:26:34.865091+00:00 [error] <0.144.0> 
+2026-12-01 07:26:34.865866+00:00 [notice] <0.45.0> Application rabbitmq_prelaunch exited with reason: {{shutdown,{failed_to_start_child,prelaunch,{badmatch,{error,{{shutdown,{failed_to_start_child,auth,{"Error when reading /var/lib/rabbitmq/.erlang.cookie: eacces",[{auth,init_no_setcookie,0,[{file,"auth.erl"},{line,365}]},{auth,init,1,[{file,"auth.erl"},{line,212}]},{gen_server,init_it,2,[{file,"gen_server.erl"},{line,2276}]},{gen_server,init_it,6,[{file,"gen_server.erl"},{line,2236}]},{proc_lib,init_p_do_apply,3,[{file,"proc_lib.erl"},{line,333}]}]}}},{child,undefined,net_sup_dynamic,{erl_distribution,start_link,[#{name => rabbit_prelaunch_1@localhost,supervisor => net_sup_dynamic,net_tickintensity => 4,net_ticktime => 60,name_domain => shortnames,clean_halt => false}]},permanent,false,1000,supervisor,[erl_distribution]}}}}}},{rabbit_prelaunch_app,start,[normal,[]]}}
+{exit,terminating,[{application_controller,call,2,[{file,"application_controller.erl"},{line,521}]},{application,'-ensure_all_started/3-lc$^0/1-0-',1,[{file,"application.erl"},{line,363}]},{application,ensure_all_started,3,[{file,"application.erl"},{line,363}]},{rabbit,'-start_it/1-fun-0-',1,[{file,"rabbit.erl"},{line,443}]},{timer,tc,2,[{file,"timer.erl"},{line,599}]},{rabbit2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>   crasher:
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>     initial call: application_master:init/3
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>     pid: <0.142.0>
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>     registered_name: []
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>     exception exit: {{shutdown,
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>                       {failed_to_start_child,prelaunch,
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>                        {badmatch,
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>                         {error,
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>                          {{shutdown,
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>                            {failed_to_start_child,auth,
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>                             {"Error when reading /var/lib/rabbitmq/.erlang.cookie: eacces",
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>                              [{auth,init_no_setcookie,0,
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>                                [{file,"auth.erl"},{line,365}]},
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>                               {auth,init,1,[{file,"auth.erl"},{line,212}]},
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>                               {gen_server,init_it,2,
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>                                [{file,"gen_server.erl"},{line,2276}]},
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>                               {gen_server,init_it,6,
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>                                [{file,"gen_server.erl"},{line,2236}]},
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>                               {proc_lib,init_p_do_apply,3,
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>                                [{file,"proc_lib.erl"},{line,333}]}]}}},
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>                           {child,undefined,net_sup_dynamic,
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>                            {erl_distribution,start_link,
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>                             [#{name => rabbit_prelaunch_1@localhost,
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>                                supervisor => net_sup_dynamic,
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>                                net_tickintensity => 4,net_ticktime => 60,
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>                                name_domain => shortnames,
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>                                clean_halt => false}]},
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>                            permanent,false,1000,supervisor,
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>                            [erl_distribution]}}}}}},
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>                      {rabbit_prelaunch_app,start,[normal,[]]}}
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>       in function  application_master:init/3 (application_master.erl:147)
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>     ancestors: [application_controller,<0.10.0>]
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>     message_queue_len: 1
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>     messages: [{'EXIT',<0.143.0>,normal}]
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>     links: [<0.45.0>]
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>     dictionary: []
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>     trap_exit: true
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>     status: running
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>     heap_size: 610
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>     stack_size: 29
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>     reductions: 111
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0>   neighbours:
+2026-12-01 07:26:34.865945+00:00 [error] <0.142.0> 
+,start_it,1,[{file,"rabbit.erl"},{line,441}]},{init,start_it,1,[]},{init,start_em,1,[]}]}
+Kernel pid terminated (application_controller) ("{application_start_failure,rabbitmq_prelaunch,{{shutdown,{failed_to_start_child,prelaunch,{badmatch,{error,{{shutdown,{failed_to_start_child,auth,{\"Error when reading /var/lib/rabbitmq/.erlang.cookie: eacces\",[{auth,init_no_setcookie,0,[{file,\"auth.erl\"},{line,365}]},{auth,init,1,[{file,\"auth.erl\"},{line,212}]},{gen_server,init_it,2,[{file,\"gen_server.erl\"},{line,2276}]},{gen_server,init_it,6,[{file,\"gen_server.erl\"},{line,2236}]},{proc_lib,init_p_do_apply,3,[{file,\"proc_lib.erl\"},{line,333}]}]}}},{child,undefined,net_sup_dynamic,{erl_distribution,start_link,[#{name => rabbit_prelaunch_1@localhost,supervisor => net_sup_dynamic,net_tickintensity => 4,net_ticktime => 60,name_domain => shortnames,clean_halt => false}]},permanent,false,1000,supervisor,[erl_distribution]}}}}}},{rabbit_prelaunch_app,start,[normal,[]]}}}")
+
+Crash dump is being written to: erl_crash.dump...Removed disposable RabbitMQ broker skitrak-v3-stage4-072237cbb4cb and its volume.
+Traceback (most recent call last):
+  File "/Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/test-stage4-rabbit.py", line 60, in <module>
+    main()
+    ~~~~^^
+  File "/Users/lincai/Desktop/CS6650/Assignment3/consumer-v3/test-stage4-rabbit.py", line 41, in main
+    raise RuntimeError("Disposable RabbitMQ broker did not become ready")
+RuntimeError: Disposable RabbitMQ broker did not become ready

@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "end": "2026-12-02T01:08:00.781993Z",
+  "httpStatus": {
+    "201": 1000000
+  },
+  "accepted": 1000000,
+  "persisted": 1000000,
+  "expected": 1000000,
+  "clientExit": 0,
+  "payloadMatch": true,
+  "acceptedSortedSha256": "942834e530aae1dcdf32314b3b87fcafc49d948f052e8bc483a02ae6af64f872",
+  "databaseSortedSha256": "942834e530aae1dcdf32314b3b87fcafc49d948f052e8bc483a02ae6af64f872",
+  "aggregatesMatch": true,
+  "aggregateRows": 632311,
+  "metricsApiPersisted": 1000000,
+  "phases": {
+    "WARMUP": {
+      "count": 32000,
+      "firstSendMs": 1796172522280,
+      "lastResponseMs": 1796172628954
+    },
+    "MAIN": {
+      "count": 968000,
+      "firstSendMs": 1796172629238,
+      "lastResponseMs": 1796173597628
+    }
+  }
+}

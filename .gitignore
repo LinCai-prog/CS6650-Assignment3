@@ -1,0 +1,35 @@
+# Local credentials and databases
+.env
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+
+# Editor, OS, and build files
+.DS_Store
+.idea/
+*.iml
+target/
+*.class
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local benchmark archives and inputs retained separately from the source repository
+/results/local-benchmarks/*/build-artifacts/
+/results/local-benchmarks/*/*/accepted-payloads.csv*
+/results/local-benchmarks/*/*/postgres-payloads.csv*
+/results/local-benchmarks/*/*/postgres-totals.csv*
+/results/local-benchmarks/*/*/swipe_metrics_*.csv*
+
+# Historical A2 evidence archives
+/performance/**
+!/performance/**/*.md
+!/performance/**/
+!/performance/four-ingest-1m-r800-40workers-cache256-20261110/final-runtime.json

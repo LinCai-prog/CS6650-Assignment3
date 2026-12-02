@@ -1,0 +1,27 @@
+BEGIN
+CREATE TABLE
+INSERT 0 1
+CREATE TABLE
+INSERT 0 1
+NOTICE:  relation "consumer_owner" already exists, skipping
+CREATE TABLE
+INSERT 0 0
+NOTICE:  relation "consumer_recovery_probe" already exists, skipping
+CREATE TABLE
+INSERT 0 0
+COMMIT
+ generation 
+------------
+          0
+(1 row)
+
+ last_generation | checked_at 
+-----------------+------------
+               0 | 
+(1 row)
+
+ swipe_count | totals_count 
+-------------+--------------
+           0 |            0
+(1 row)
+

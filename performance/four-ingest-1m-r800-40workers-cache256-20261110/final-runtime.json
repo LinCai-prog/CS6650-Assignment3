@@ -1,0 +1,86 @@
+[
+  {
+    "utc": "2026-11-10T20:36:10.281442+00:00",
+    "pid": "1869",
+    "service": "active",
+    "tuning": {
+      "RABBITMQ_CHANNEL_POOL_SIZE": "32"
+    },
+    "artifactSha256": "7ee4fca3f5b5175af380ef4b2301521a1e0afba307935332293e03c23428125f",
+    "health": {
+      "status": "ok",
+      "leaderboardReady": true,
+      "serverId": "ingest@ip-172-31-33-9.us-west-2.compute.internal"
+    },
+    "node": "ingest-1"
+  },
+  {
+    "utc": "2026-11-10T20:36:10.063380+00:00",
+    "pid": "1765",
+    "service": "active",
+    "node": "rabbitmq"
+  },
+  {
+    "utc": "2026-11-10T20:36:10.168584+00:00",
+    "pid": "13629",
+    "service": "active",
+    "tuning": {
+      "CONSUMER_THREADS": "40",
+      "CONSUMER_PREFETCH": "50",
+      "DB_BATCH_SIZE": "50",
+      "DB_BATCH_WAIT_MS": "5",
+      "ACK_BATCH_SIZE": "25",
+      "ACK_FLUSH_MS": "5",
+      "SQLITE_CACHE_KIB": "262144",
+      "SQLITE_CHECKPOINT_PAGES": "65536",
+      "SQLITE_CHECKPOINT_MS": "1000"
+    },
+    "artifactSha256": "e90b53e5dce3ec288c5352d5454607989df08813995d690740a61037d44c90d7",
+    "node": "consumer"
+  },
+  {
+    "utc": "2026-11-10T20:36:10.332550+00:00",
+    "pid": "1870",
+    "service": "active",
+    "tuning": {
+      "RABBITMQ_CHANNEL_POOL_SIZE": "32"
+    },
+    "artifactSha256": "7ee4fca3f5b5175af380ef4b2301521a1e0afba307935332293e03c23428125f",
+    "health": {
+      "status": "ok",
+      "leaderboardReady": true,
+      "serverId": "ingest@ip-172-31-42-103.us-west-2.compute.internal"
+    },
+    "node": "ingest-2"
+  },
+  {
+    "utc": "2026-11-10T20:36:10.433534+00:00",
+    "pid": "1868",
+    "service": "active",
+    "tuning": {
+      "RABBITMQ_CHANNEL_POOL_SIZE": "32"
+    },
+    "artifactSha256": "7ee4fca3f5b5175af380ef4b2301521a1e0afba307935332293e03c23428125f",
+    "health": {
+      "status": "ok",
+      "leaderboardReady": true,
+      "serverId": "ingest@ip-172-31-34-89.us-west-2.compute.internal"
+    },
+    "node": "ingest-4"
+  },
+  {
+    "utc": "2026-11-10T20:36:10.315872+00:00",
+    "pid": "1844",
+    "service": "active",
+    "tuning": {
+      "RABBITMQ_CHANNEL_POOL_SIZE": "32"
+    },
+    "artifactSha256": "7ee4fca3f5b5175af380ef4b2301521a1e0afba307935332293e03c23428125f",
+    "health": {
+      "status": "ok",
+      "leaderboardReady": true,
+      "serverId": "ingest@ip-172-31-44-212.us-west-2.compute.internal"
+    },
+    "node": "ingest-3"
+  }
+]

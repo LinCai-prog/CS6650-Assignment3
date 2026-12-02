@@ -1,0 +1,1 @@
+EXPLAIN (ANALYZE, BUFFERS, SETTINGS, FORMAT JSON) SELECT * FROM skitrak.resort_leaderboard('1', '41', 100);

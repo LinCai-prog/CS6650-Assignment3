@@ -1,0 +1,73 @@
+Local integration evidence: /Users/lincai/Desktop/CS6650/Assignment3/results/stage7/runs/20261201T202526Z-17b149
+ Network a3-it-50eefa7bc5_default Creating 
+ Network a3-it-50eefa7bc5_default Created 
+ Volume a3-it-50eefa7bc5_rabbit_data Creating 
+ Volume a3-it-50eefa7bc5_rabbit_data Created 
+ Volume a3-it-50eefa7bc5_postgres_data Creating 
+ Volume a3-it-50eefa7bc5_postgres_data Created 
+ Container a3-it-50eefa7bc5-rabbit-1 Creating 
+ Container a3-it-50eefa7bc5-postgres-1 Creating 
+ Container a3-it-50eefa7bc5-rabbit-1 Created 
+ Container a3-it-50eefa7bc5-postgres-1 Created 
+ Container a3-it-50eefa7bc5-rabbit-1 Starting 
+ Container a3-it-50eefa7bc5-postgres-1 Starting 
+ Container a3-it-50eefa7bc5-postgres-1 Started 
+ Container a3-it-50eefa7bc5-rabbit-1 Started 
+ Container a3-it-50eefa7bc5-postgres-1 Waiting 
+ Container a3-it-50eefa7bc5-rabbit-1 Waiting 
+ Container a3-it-50eefa7bc5-rabbit-1 Healthy 
+ Container a3-it-50eefa7bc5-postgres-1 Healthy 
+ Container a3-it-50eefa7bc5-ingest-a-1 Creating 
+ Container a3-it-50eefa7bc5-ingest-b-1 Creating 
+ Container a3-it-50eefa7bc5-ingest-b-1 Created 
+ Container a3-it-50eefa7bc5-ingest-a-1 Created 
+ Container a3-it-50eefa7bc5-ingest-b-1 Starting 
+ Container a3-it-50eefa7bc5-ingest-a-1 Starting 
+ Container a3-it-50eefa7bc5-ingest-b-1 Started 
+ Container a3-it-50eefa7bc5-ingest-a-1 Started 
+ Container a3-it-50eefa7bc5-consumer-1 Creating 
+ Container a3-it-50eefa7bc5-consumer-1 Created 
+ Container a3-it-50eefa7bc5-consumer-1 Starting 
+ Container a3-it-50eefa7bc5-consumer-1 Started 
+PASS persisted payloads and daily aggregates for 6 unique event IDs
+ Container a3-it-50eefa7bc5-consumer-1 Stopping 
+ Container a3-it-50eefa7bc5-consumer-1 Stopped 
+ Container a3-it-50eefa7bc5-consumer-1 Starting 
+ Container a3-it-50eefa7bc5-consumer-1 Started 
+PASS persisted payloads and daily aggregates for 7 unique event IDs
+PASS top 10 for all resorts on both ingest hosts at generation 2
+PASS deterministic HTTP, eight query results, live frame versions, duplicate replay and quiet-subscriber restart
+PASS persisted payloads and daily aggregates for 1000 unique event IDs
+PASS top 10 for all resorts on both ingest hosts at generation 2
+PASS smoke integration for 1000 accepted swipes and one deliberate duplicate
+PASS persisted payloads and daily aggregates for 10000 unique event IDs
+PASS top 10 for all resorts on both ingest hosts at generation 2
+PASS medium integration for 10000 accepted swipes and one deliberate duplicate
+ Container a3-it-50eefa7bc5-consumer-1 Stopping 
+ Container a3-it-50eefa7bc5-consumer-1 Stopped 
+ Container a3-it-50eefa7bc5-rabbit-1 Stopping 
+ Container a3-it-50eefa7bc5-ingest-b-1 Stopping 
+ Container a3-it-50eefa7bc5-consumer-1 Stopping 
+ Container a3-it-50eefa7bc5-ingest-a-1 Stopping 
+ Container a3-it-50eefa7bc5-postgres-1 Stopping 
+ Container a3-it-50eefa7bc5-consumer-1 Stopped 
+ Container a3-it-50eefa7bc5-consumer-1 Removing 
+ Container a3-it-50eefa7bc5-consumer-1 Removed 
+ Container a3-it-50eefa7bc5-postgres-1 Stopped 
+ Container a3-it-50eefa7bc5-postgres-1 Removing 
+ Container a3-it-50eefa7bc5-postgres-1 Removed 
+ Container a3-it-50eefa7bc5-ingest-a-1 Stopped 
+ Container a3-it-50eefa7bc5-ingest-a-1 Removing 
+ Container a3-it-50eefa7bc5-ingest-a-1 Removed 
+ Container a3-it-50eefa7bc5-ingest-b-1 Stopped 
+ Container a3-it-50eefa7bc5-ingest-b-1 Removing 
+ Container a3-it-50eefa7bc5-ingest-b-1 Removed 
+ Container a3-it-50eefa7bc5-rabbit-1 Stopped 
+ Container a3-it-50eefa7bc5-rabbit-1 Removing 
+ Container a3-it-50eefa7bc5-rabbit-1 Removed 
+ Network a3-it-50eefa7bc5_default Removing 
+ Volume a3-it-50eefa7bc5_postgres_data Removing 
+ Volume a3-it-50eefa7bc5_rabbit_data Removing 
+ Volume a3-it-50eefa7bc5_postgres_data Removed 
+ Volume a3-it-50eefa7bc5_rabbit_data Removed 
+ Network a3-it-50eefa7bc5_default Removed 

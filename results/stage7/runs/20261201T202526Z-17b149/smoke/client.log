@@ -1,0 +1,207 @@
+========== CS6650 LOAD TEST ==========
+Mode: smoke
+Target RPS: 250
+Warmup Target RPS: 250
+Warmup Threads: 12
+Main Threads: 24
+Expected Requests: 1000
+HTTP Endpoint: http://127.0.0.1:50913/server-v2
+WebSocket Endpoint: ws://127.0.0.1:50912/server-v2/leaderboard
+WebSocket Drain Period: 5 seconds
+Waiting for all WebSocket subscriptions...
+Resort 2 WebSocket connected in 49.24 ms
+Resort 4 WebSocket connected in 48.68 ms
+Resort 5 WebSocket connected in 48.45 ms
+Resort 3 WebSocket connected in 49.07 ms
+Resort 7 WebSocket connected in 47.18 ms
+Resort 10 WebSocket connected in 45.96 ms
+Resort 1 WebSocket connected in 58.48 ms
+Resort 8 WebSocket connected in 46.56 ms
+Resort 9 WebSocket connected in 46.28 ms
+Resort 6 WebSocket connected in 47.78 ms
+Resort 3 Day 21 subscribed successfully
+Resort 10 Day 21 subscribed successfully
+Resort 1 Day 21 subscribed successfully
+Resort 4 Day 21 subscribed successfully
+Resort 5 Day 21 subscribed successfully
+Resort 2 Day 21 subscribed successfully
+Resort 7 Day 21 subscribed successfully
+Resort 6 Day 21 subscribed successfully
+Resort 9 Day 21 subscribed successfully
+Resort 8 Day 21 subscribed successfully
+All WebSocket subscriptions confirmed.
+
+========== WARMUP PHASE ==========
+Finished generating 100 events.
+Generated Events: 100
+Phase worker timeout: 3600 seconds
+Phase completed successfully.
+
+----- WARMUP RESULTS -----
+Expected Requests: 100
+Completed Requests: 100
+Successful Swipes: 100
+Failed Swipes: 0
+Runtime: 0.40 seconds
+Throughput: 249.35 req/sec
+
+========== MAIN PHASE ==========
+Finished generating 900 events.
+Generated Events: 900
+Phase worker timeout: 3600 seconds
+Phase completed successfully.
+
+----- MAIN RESULTS -----
+Expected Requests: 900
+Completed Requests: 900
+Successful Swipes: 900
+Failed Swipes: 0
+Runtime: 3.61 seconds
+Throughput: 249.57 req/sec
+
+========== OVERALL PERFORMANCE ==========
+Expected Requests: 1000
+Completed Requests: 1000
+Successful Swipes: 1000
+Failed Swipes: 0
+HTTP Runtime: 4.01 seconds
+Overall HTTP Throughput: 249.55 req/sec
+
+========== VALIDATION ==========
+Completed Requests: 1000
+Recorded Metrics: 1000
+Validation PASSED!
+
+========== EXPORTING CSV ==========
+CSV saved: swipe_metrics_smoke.csv (1000 records)
+
+========== WEBSOCKET: BEFORE DRAIN ==========
+
+========== WEBSOCKET PERFORMANCE METRICS ==========
+
+[Leaderboard Updates per Subscriber]
+Resort 1: 34 updates, last received version 2000000034
+Resort 2: 34 updates, last received version 2000000034
+Resort 3: 33 updates, last received version 2000000033
+Resort 4: 36 updates, last received version 2000000036
+Resort 5: 36 updates, last received version 2000000036
+Resort 6: 28 updates, last received version 2000000028
+Resort 7: 37 updates, last received version 2000000037
+Resort 8: 32 updates, last received version 2000000032
+Resort 9: 30 updates, last received version 2000000030
+Resort 10: 34 updates, last received version 2000000034
+
+[Connection Statistics]
+Successful Connections: 10
+Reconnections: 0
+Average Connection Time: 48.77 ms
+Min Connection Time: 45.96 ms
+Max Connection Time: 58.48 ms
+
+[Leaderboard Delivery Statistics]
+Total Leaderboard Updates Delivered: 334
+Distinct standings changes received: 334
+Invalid leaderboard payloads: 0
+Duplicate or older versions received: 0
+Same-version duplicates received: 0
+Version gaps seen within live subscription intervals: 0
+Recovery snapshots received: 10
+Correction snapshots received: 0
+Source-to-client latency: 334 samples, p95 3.00 ms, p99 4.00 ms
+Aggregate-to-client latency: 334 samples, p95 2.00 ms, p99 3.00 ms
+
+========== PUSH LATENCY STATISTICS ==========
+Total Push Latency Samples: 334
+Mean:   0.66 ms
+Median: 1.00 ms
+P95:    1.00 ms
+P99:    1.00 ms
+
+========== WEBSOCKET DRAIN ==========
+HTTP traffic has finished.
+Keeping subscribers connected for 5 seconds.
+
+========== WEBSOCKET: AFTER DRAIN ==========
+
+========== WEBSOCKET PERFORMANCE METRICS ==========
+
+[Leaderboard Updates per Subscriber]
+Resort 1: 34 updates, last received version 2000000034
+Resort 2: 34 updates, last received version 2000000034
+Resort 3: 33 updates, last received version 2000000033
+Resort 4: 36 updates, last received version 2000000036
+Resort 5: 36 updates, last received version 2000000036
+Resort 6: 28 updates, last received version 2000000028
+Resort 7: 37 updates, last received version 2000000037
+Resort 8: 32 updates, last received version 2000000032
+Resort 9: 30 updates, last received version 2000000030
+Resort 10: 34 updates, last received version 2000000034
+
+[Connection Statistics]
+Successful Connections: 10
+Reconnections: 0
+Average Connection Time: 48.77 ms
+Min Connection Time: 45.96 ms
+Max Connection Time: 58.48 ms
+
+[Leaderboard Delivery Statistics]
+Total Leaderboard Updates Delivered: 334
+Distinct standings changes received: 334
+Invalid leaderboard payloads: 0
+Duplicate or older versions received: 0
+Same-version duplicates received: 0
+Version gaps seen within live subscription intervals: 0
+Recovery snapshots received: 10
+Correction snapshots received: 0
+Source-to-client latency: 334 samples, p95 3.00 ms, p99 4.00 ms
+Aggregate-to-client latency: 334 samples, p95 2.00 ms, p99 3.00 ms
+
+========== PUSH LATENCY STATISTICS ==========
+Total Push Latency Samples: 334
+Mean:   0.66 ms
+Median: 1.00 ms
+P95:    1.00 ms
+P99:    1.00 ms
+
+========== STATISTICAL ANALYSIS ==========
+
+========== INGEST LATENCY STATISTICS ==========
+
+[ALL COMPLETED REQUESTS]
+Total Samples: 1000
+Mean:   1.50 ms
+Median: 1.37 ms
+P95:    2.61 ms
+P99:    4.06 ms
+Min:    0.58 ms
+Max:    6.56 ms
+
+[SUCCESSFUL REQUESTS (HTTP 201)]
+Total Samples: 1000
+Mean:   1.50 ms
+Median: 1.37 ms
+P95:    2.61 ms
+P99:    4.06 ms
+Min:    0.58 ms
+Max:    6.56 ms
+
+========== HTTP STATUS DISTRIBUTION ==========
+Status 201               : 1000
+
+========== THROUGHPUT PER RESORT ==========
+Resort ID    Requests        Throughput     
+1            104             25.95 req/sec
+2            100             24.95 req/sec
+3            92              22.96 req/sec
+4            97              24.21 req/sec
+5            122             30.44 req/sec
+6            95              23.71 req/sec
+7            109             27.20 req/sec
+8            94              23.46 req/sec
+9            92              22.96 req/sec
+10           95              23.71 req/sec
+PERSISTED_METRICS HTTP 200 {"startTime":"2026-12-01T20:25:42.147307Z","endTime":"2026-12-01T20:25:52.279832Z","bucket":"minute","resortId":"1","dayId":"21","limit":100,"skierStats":{"skierId":"1","consistency":"committed","totalRuns":0,"totalVertical":0,"perResortDay":[]},"resortLeaderboard":[{"skierId":"12411","totalVertical":397},{"skierId":"33760","totalVertical":397},{"skierId":"51304","totalVertical":397},{"skierId":"58323","totalVertical":397},{"skierId":"90231","totalVertical":374},{"skierId":"14763","totalVertical":364},{"skierId":"20621","totalVertical":364},{"skierId":"32009","totalVertical":357},{"skierId":"84986","totalVertical":357},{"skierId":"91421","totalVertical":357},{"skierId":"10381","totalVertical":344},{"skierId":"34076","totalVertical":344},{"skierId":"51360","totalVertical":344},{"skierId":"59242","totalVertical":344},{"skierId":"11518","totalVertical":340},{"skierId":"4719","totalVertical":340},{"skierId":"61252","totalVertical":340},{"skierId":"70167","totalVertical":340},{"skierId":"73357","totalVertical":340},{"skierId":"28652","totalVertical":336},{"skierId":"51799","totalVertical":336},{"skierId":"58093","totalVertical":336},{"skierId":"76795","totalVertical":336},{"skierId":"2999","totalVertical":315},{"skierId":"10458","totalVertical":296},{"skierId":"48482","totalVertical":296},{"skierId":"18466","totalVertical":273},{"skierId":"22506","totalVertical":273},{"skierId":"32152","totalVertical":273},{"skierId":"43144","totalVertical":273},{"skierId":"49307","totalVertical":273},{"skierId":"63089","totalVertical":273},{"skierId":"14356","totalVertical":269},{"skierId":"16308","totalVertical":269},{"skierId":"36131","totalVertical":269},{"skierId":"44796","totalVertical":269},{"skierId":"59035","totalVertical":269},{"skierId":"67738","totalVertical":269},{"skierId":"76587","totalVertical":269},{"skierId":"78514","totalVertical":269},{"skierId":"3522","totalVertical":267},{"skierId":"65411","totalVertical":267},{"skierId":"53041","totalVertical":223},{"skierId":"86585","totalVertical":223},{"skierId":"92327","totalVertical":223},{"skierId":"9650","totalVertical":223},{"skierId":"35431","totalVertical":222},{"skierId":"44466","totalVertical":222},{"skierId":"51864","totalVertical":222},{"skierId":"33130","totalVertical":214},{"skierId":"5948","totalVertical":214},{"skierId":"90895","totalVertical":214},{"skierId":"19161","totalVertical":213},{"skierId":"35946","totalVertical":213},{"skierId":"56338","totalVertical":213},{"skierId":"62383","totalVertical":213},{"skierId":"66561","totalVertical":213},{"skierId":"84191","totalVertical":213},{"skierId":"11020","totalVertical":204},{"skierId":"41326","totalVertical":204},{"skierId":"40879","totalVertical":200},{"skierId":"98250","totalVertical":200},{"skierId":"66745","totalVertical":183},{"skierId":"75742","totalVertical":183},{"skierId":"85680","totalVertical":183},{"skierId":"95134","totalVertical":183},{"skierId":"97836","totalVertical":183},{"skierId":"49311","totalVertical":181},{"skierId":"86159","totalVertical":181},{"skierId":"95934","totalVertical":181},{"skierId":"12938","totalVertical":173},{"skierId":"22685","totalVertical":167},{"skierId":"22857","totalVertical":167},{"skierId":"37050","totalVertical":167},{"skierId":"86532","totalVertical":167},{"skierId":"39081","totalVertical":138},{"skierId":"50996","totalVertical":138},{"skierId":"63837","totalVertical":138},{"skierId":"26358","totalVertical":125},{"skierId":"47125","totalVertical":125},{"skierId":"79058","totalVertical":125},{"skierId":"36289","totalVertical":104},{"skierId":"90142","totalVertical":104},{"skierId":"90400","totalVertical":104},{"skierId":"92584","totalVertical":103},{"skierId":"15679","totalVertical":99},{"skierId":"22087","totalVertical":99},{"skierId":"45692","totalVertical":99},{"skierId":"57076","totalVertical":99},{"skierId":"9160","totalVertical":99},{"skierId":"12470","totalVertical":88},{"skierId":"35150","totalVertical":88},{"skierId":"5285","totalVertical":88},{"skierId":"66395","totalVertical":88},{"skierId":"72784","totalVertical":88},{"skierId":"14950","totalVertical":74},{"skierId":"33621","totalVertical":74},{"skierId":"4235","totalVertical":74},{"skierId":"66210","totalVertical":74},{"skierId":"22946","totalVertical":70}],"visitedResorts":[],"activeSkierCount":997,"swipeRate":[{"bucketStart":"2026-12-01T20:25:00Z","swipeCount":1000}],"persistedSwipes":1000,"topSkiers":[{"skierId":"92745","totalVertical":462},{"skierId":"12411","totalVertical":397},{"skierId":"13152","totalVertical":397},{"skierId":"16891","totalVertical":397},{"skierId":"30412","totalVertical":397},{"skierId":"31297","totalVertical":397},{"skierId":"32018","totalVertical":397},{"skierId":"33760","totalVertical":397},{"skierId":"34769","totalVertical":397},{"skierId":"36725","totalVertical":397},{"skierId":"37625","totalVertical":397},{"skierId":"38635","totalVertical":397},{"skierId":"4598","totalVertical":397},{"skierId":"51304","totalVertical":397},{"skierId":"53624","totalVertical":397},{"skierId":"58323","totalVertical":397},{"skierId":"68053","totalVertical":397},{"skierId":"71394","totalVertical":397},{"skierId":"74052","totalVertical":397},{"skierId":"76351","totalVertical":397},{"skierId":"7685","totalVertical":397},{"skierId":"81362","totalVertical":397},{"skierId":"84332","totalVertical":397},{"skierId":"99220","totalVertical":397},{"skierId":"99249","totalVertical":397},{"skierId":"15254","totalVertical":383},{"skierId":"1577","totalVertical":383},{"skierId":"16141","totalVertical":383},{"skierId":"17183","totalVertical":383},{"skierId":"17559","totalVertical":383},{"skierId":"19063","totalVertical":383},{"skierId":"24110","totalVertical":383},{"skierId":"2650","totalVertical":383},{"skierId":"26657","totalVertical":383},{"skierId":"28061","totalVertical":383},{"skierId":"2910","totalVertical":383},{"skierId":"34465","totalVertical":383},{"skierId":"36645","totalVertical":383},{"skierId":"43739","totalVertical":383},{"skierId":"44055","totalVertical":383},{"skierId":"44670","totalVertical":383},{"skierId":"50656","totalVertical":383},{"skierId":"57238","totalVertical":383},{"skierId":"69060","totalVertical":383},{"skierId":"70261","totalVertical":383},{"skierId":"71212","totalVertical":383},{"skierId":"75845","totalVertical":383},{"skierId":"77520","totalVertical":383},{"skierId":"78781","totalVertical":383},{"skierId":"83052","totalVertical":383},{"skierId":"89718","totalVertical":383},{"skierId":"92905","totalVertical":383},{"skierId":"96699","totalVertical":383},{"skierId":"12124","totalVertical":374},{"skierId":"12347","totalVertical":374},{"skierId":"14044","totalVertical":374},{"skierId":"14795","totalVertical":374},{"skierId":"15876","totalVertical":374},{"skierId":"23241","totalVertical":374},{"skierId":"28684","totalVertical":374},{"skierId":"34724","totalVertical":374},{"skierId":"38290","totalVertical":374},{"skierId":"46626","totalVertical":374},{"skierId":"48100","totalVertical":374},{"skierId":"49983","totalVertical":374},{"skierId":"57322","totalVertical":374},{"skierId":"58267","totalVertical":374},{"skierId":"74440","totalVertical":374},{"skierId":"78380","totalVertical":374},{"skierId":"82319","totalVertical":374},{"skierId":"8584","totalVertical":374},{"skierId":"86262","totalVertical":374},{"skierId":"8726","totalVertical":374},{"skierId":"90231","totalVertical":374},{"skierId":"95429","totalVertical":374},{"skierId":"97760","totalVertical":374},{"skierId":"98275","totalVertical":374},{"skierId":"98926","totalVertical":374},{"skierId":"993","totalVertical":374},{"skierId":"19119","totalVertical":368},{"skierId":"20818","totalVertical":368},{"skierId":"21474","totalVertical":368},{"skierId":"2438","totalVertical":368},{"skierId":"26376","totalVertical":368},{"skierId":"27850","totalVertical":368},{"skierId":"33361","totalVertical":368},{"skierId":"42497","totalVertical":368},{"skierId":"45463","totalVertical":368},{"skierId":"46896","totalVertical":368},{"skierId":"63956","totalVertical":368},{"skierId":"71919","totalVertical":368},{"skierId":"82067","totalVertical":368},{"skierId":"82550","totalVertical":368},{"skierId":"84139","totalVertical":368},{"skierId":"84510","totalVertical":368},{"skierId":"91020","totalVertical":368},{"skierId":"93320","totalVertical":368},{"skierId":"93505","totalVertical":368},{"skierId":"97660","totalVertical":368},{"skierId":"11569","totalVertical":364}],"topResorts":[{"resortId":"5","swipeCount":122},{"resortId":"7","swipeCount":109},{"resortId":"1","swipeCount":104},{"resortId":"2","swipeCount":100},{"resortId":"4","swipeCount":97},{"resortId":"10","swipeCount":95},{"resortId":"6","swipeCount":95},{"resortId":"8","swipeCount":94},{"resortId":"3","swipeCount":92},{"resortId":"9","swipeCount":92}],"skierParticipation":[{"activityDate":"2026-12-01","resortId":"1","uniqueSkiers":104,"swipeCount":104},{"activityDate":"2026-12-01","resortId":"10","uniqueSkiers":95,"swipeCount":95},{"activityDate":"2026-12-01","resortId":"2","uniqueSkiers":100,"swipeCount":100},{"activityDate":"2026-12-01","resortId":"3","uniqueSkiers":92,"swipeCount":92},{"activityDate":"2026-12-01","resortId":"4","uniqueSkiers":97,"swipeCount":97},{"activityDate":"2026-12-01","resortId":"5","uniqueSkiers":122,"swipeCount":122},{"activityDate":"2026-12-01","resortId":"6","uniqueSkiers":95,"swipeCount":95},{"activityDate":"2026-12-01","resortId":"7","uniqueSkiers":109,"swipeCount":109},{"activityDate":"2026-12-01","resortId":"8","uniqueSkiers":94,"swipeCount":94},{"activityDate":"2026-12-01","resortId":"9","uniqueSkiers":92,"swipeCount":92}]}
+
+========== LOAD TEST FINISHED ==========
+
+Stopping WebSocket subscribers.

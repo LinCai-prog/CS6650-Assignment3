@@ -1,0 +1,202 @@
+8627,21117.938684000037,2.4478890325721467,11657612,251,0,SELECT * FROM skitrak.record_swipes($1::jsonb)
+1,309.233625,309.233625,7146,0,1356,"SELECT * FROM skitrak.skier_participation($1, $2)"
+1,276.272625,276.272625,501573,3265,0,"COPY (SELECT event_id,resort_id,day_id,skier_id,lift_id,ride_time,vertical FROM skitrak.swipe_events WHERE day_id='40' ORDER BY event_id) TO STDOUT CSV"
+8627,220.32925699999967,0.025539498898806082,25881,0,0,SELECT generation FROM skitrak.consumer_owner WHERE singleton FOR SHARE
+1,214.332083,214.332083,494717,7673,0,"SELECT * FROM skitrak.top_skiers($1, $2, $3)"
+1,190.622667,190.622667,395321,5009,0,"COPY (SELECT resort_id,day_id,skier_id,run_count,total_vertical FROM skitrak.skier_daily_totals ORDER BY resort_id,day_id,skier_id) TO STDOUT CSV"
+1,97.704167,97.704167,13684,2025,610,"SELECT skitrak.active_skier_count($1, $2) AS count"
+453,78.82308099999986,0.1740023863134658,453,0,0,"SELECT COALESCE(sum(calls), $1)::bigint AS statement_calls
+FROM pg_stat_statements
+WHERE dbid = (SELECT oid FROM pg_database WHERE datname = current_database()) AND toplevel
+  AND query NOT ILIKE $2"
+8630,77.93010899999989,0.009030140092699885,0,0,0,SET SESSION CHARACTERISTICS AS TRANSACTION ISOLATION LEVEL READ COMMITTED
+1,72.653458,72.653458,646,6497,737,"SELECT * FROM skitrak.swipe_rate($1, $2, CAST($3 AS interval))"
+453,50.362216,0.11117486975717436,3173,0,0,"WITH activity AS (
+    SELECT count(*) AS connections, count(*) FILTER (WHERE state = $1) AS active,
+           count(*) FILTER (WHERE wait_event_type = $2) AS lock_waiters,
+           coalesce(max(extract($3 FROM clock_timestamp() - query_start) * $4)
+               FILTER (WHERE wait_event_type = $5), $6) AS max_waiting_query_age_ms
+    FROM pg_stat_activity
+    WHERE datname = current_database() AND backend_type = $7 AND pid <> pg_backend_pid()
+), io AS (
+    SELECT sum(coalesce(reads, $8)::numeric * op_bytes) AS read_bytes,
+           sum(coalesce(writes, $9)::numeric * op_bytes) AS write_bytes,
+           sum(read_time) AS read_ms, sum(write_time) AS write_ms
+    FROM pg_stat_io
+)
+SELECT /* stage7_sample */ json_build_object(
+    $10, to_char(clock_timestamp() AT TIME ZONE $11, $12),
+    $13, $14::bigint, $15, activity.connections,
+    $16, activity.active, $17, activity.lock_waiters,
+    $18, activity.max_waiting_query_age_ms,
+    $19, stats.xact_commit, $20, stats.xact_rollback,
+    $21, stats.blks_hit, $22, stats.blks_read, $23, stats.deadlocks,
+    $24, stats.blk_read_time, $25, stats.blk_write_time,
+    $26, io.read_bytes, $27, io.write_bytes,
+    $28, io.read_ms, $29, io.write_ms,
+    $30, stats.stats_reset)
+FROM pg_stat_database stats CROSS JOIN activity CROSS JOIN io
+WHERE stats.datname = current_database()"
+1,35.398792,35.398792,7143,0,0,"SELECT * FROM skitrak.top_resorts($1, $2, $3)"
+1,17.309458,17.309458,7451,0,0,"COPY (SELECT server_id,count(*) FROM skitrak.swipe_events GROUP BY server_id ORDER BY server_id) TO STDOUT CSV"
+916,14.615847999999971,0.01595616593886462,1830,2,0,SELECT generation FROM skitrak.consumer_owner WHERE singleton
+32,14.548954999999998,0.45465484375,7001,7,0,"SELECT json_build_object($1, pg_database_size(current_database()), $2, pg_total_relation_size($3), $4, pg_total_relation_size($5), $6, (SELECT wal_bytes FROM pg_stat_wal))"
+1,11.703792,11.703792,7143,0,0,SELECT count(*) FROM skitrak.swipe_events
+1,11.644584,11.644584,86,932,0,"CREATE DATABASE ""skitrak"""
+1,5.751541,5.751541,109,0,0,"SELECT * FROM skitrak.resort_leaderboard($1, $2, $3)"
+1,5.614583,5.614583,3451,106,0,CREATE EXTENSION pg_stat_statements
+8629,4.96686000000003,0.0005756008807509543,0,0,0,BEGIN
+453,4.288138999999998,0.009466090507726269,453,0,0,SELECT EXISTS (SELECT $1 FROM pg_extension WHERE extname = $2) AS has_statements
+1,1.298667,1.298667,864,26,0,"COPY (SELECT relname,indexrelname,idx_scan,idx_tup_read,pg_relation_size(indexrelid) FROM pg_stat_user_indexes WHERE schemaname='skitrak' ORDER BY relname,indexrelname) TO STDOUT CSV"
+1,1.061208,1.061208,993,0,0,"CREATE TABLE IF NOT EXISTS skitrak.swipe_events (
+    event_id text COLLATE ""C"" PRIMARY KEY CHECK (btrim(event_id) <> ''),
+    resort_id text COLLATE ""C"" NOT NULL CHECK (btrim(resort_id) <> ''),
+    day_id text COLLATE ""C"" NOT NULL CHECK (day_id ~ '^[0-9]+$'),
+    skier_id text COLLATE ""C"" NOT NULL CHECK (btrim(skier_id) <> ''),
+    lift_id integer NOT NULL CHECK (lift_id > 0),
+    vertical integer NOT NULL CHECK (vertical > 0),
+    ride_time integer NOT NULL CHECK (ride_time >= 0),
+    event_time timestamptz NOT NULL CHECK (isfinite(event_time)),
+    server_id text NOT NULL CHECK (btrim(server_id) <> '')
+)"
+1,0.544083,0.544083,54,0,0,"CREATE OR REPLACE FUNCTION skitrak.record_swipes(p_events jsonb)
+RETURNS SETOF text
+LANGUAGE plpgsql VOLATILE
+AS $$
+DECLARE
+    invalid_position bigint;
+    invalid_field text;
+BEGIN
+    IF jsonb_typeof(p_events) IS DISTINCT FROM 'array' THEN
+        RAISE EXCEPTION 'Expected a JSON array of A2 swipe messages' USING ERRCODE = '22023';
+    END IF;
+
+    -- jsonb_to_record coerces JSON types and fills missing keys with NULL.
+    -- Validate every element, including duplicates, before any write or deduplication.
+    SELECT item.position, validation.field
+    INTO invalid_position, invalid_field
+    FROM jsonb_array_elements(p_events) WITH ORDINALITY AS item(payload, position)
+    CROSS JOIN LATERAL (VALUES (CASE
+        WHEN jsonb_typeof(item.payload) IS DISTINCT FROM 'object' THEN 'message object'
+        WHEN jsonb_typeof(item.payload->'eventId') IS DISTINCT FROM 'string'
+            OR item.payload->>'eventId' !~* '^[a-f0-9]{8}(-[a-f0-9]{4}){3}-[a-f0-9]{12}$' THEN 'eventId'
+        WHEN jsonb_typeof(item.payload->'resortID') IS DISTINCT FROM 'string'
+            OR item.payload->>'resortID' !~ '^([1-9]|10)$' THEN 'resortID'
+        WHEN jsonb_typeof(item.payload->'dayID') IS DISTINCT FROM 'string'
+            OR item.payload->>'dayID' !~ '^[0-9]*[1-9][0-9]*$'
+            OR NOT pg_input_is_valid(item.payload->>'dayID', 'integer') THEN 'dayID'
+        WHEN jsonb_typeof(item.payload->'skierID') IS DISTINCT FROM 'string'
+            OR item.payload->>'skierID' !~ '^[0-9]*[1-9][0-9]*$'
+            OR NOT pg_input_is_valid(item.payload->>'skierID', 'integer') THEN 'skierID'
+        WHEN jsonb_typeof(item.payload->'liftID') IS DISTINCT FROM 'string'
+            OR item.payload->>'liftID' !~ '^([1-9]|[1-3][0-9]|40)$' THEN 'liftID'
+        WHEN jsonb_typeof(item.payload->'vertical') IS DISTINCT FROM 'number'
+            OR item.payload->>'vertical' !~ '^[0-9]+$'
+            OR (item.payload->'vertical') NOT BETWEEN '60'::jsonb AND '400'::jsonb THEN 'vertical'
+        WHEN jsonb_typeof(item.payload->'time') IS DISTINCT FROM 'number'
+            OR item.payload->>'time' !~ '^[0-9]+$'
+            OR (item.payload->'time') NOT BETWEEN '1'::jsonb AND '360'::jsonb THEN 'time'
+        WHEN jsonb_typeof(item.payload->'timestamp') IS DISTINCT FROM 'string'
+            OR item.payload->>'timestamp' !~
+                '^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\.[0-9]{1,9})?(Z|[+-][0-9]{2}:[0-9]{2})$'
+            OR NOT pg_input_is_valid(item.payload->>'timestamp', 'timestamp with time zone') THEN 'timestamp'
+        WHEN jsonb_typeof(item.payload->'serverId') IS DISTINCT FROM 'string'
+            OR item.payload->>'serverId' !~ '[^[:space:]]' THEN 'serverId'
+    END)) AS validation(field)
+    WHERE validation.field IS NOT NULL
+    ORDER BY item.position
+    LIMIT 1;
+
+    IF FOUND THEN
+        RAISE EXCEPTION 'Invalid or missing % in A2 swipe at array position %', invalid_field, invalid_position
+            USING ERRCODE = '22023';
+    END IF;
+
+    RETURN QUERY
+    WITH batch AS (
+        SELECT DISTINCT ON (event.""eventId"")
+            event.""eventId"" AS event_id,
+            event.""resortID"" AS resort_id,
+            event.""dayID"" AS day_id,
+            event.""skierID"" AS skier_id,
+            event.""liftID"" AS lift_id,
+            event.vertical,
+            event.time AS ride_time,
+            event.timestamp AS event_time,
+            event.""serverId"" AS server_id
+        FROM jsonb_array_elements(p_events) WITH ORDINALITY AS item(payload, position)
+        CROSS JOIN LATERAL jsonb_to_record(item.payload) AS event(
+            ""eventId"" text, ""resortID"" text, ""dayID"" text, ""skierID"" text,
+            ""liftID"" integer, vertical integer, time integer, timestamp timestamptz,
+            ""serverId"" text
+        )
+        ORDER BY event.""eventId"", item.position
+    ), inserted AS (
+        INSERT INTO skitrak.swipe_events (
+            event_id, resort_id, day_id, skier_id, lift_id, vertical, ride_time, event_time, server_id
+        )
+        SELECT event_id, resort_id, day_id, skier_id, lift_id, vertical, ride_time, event_time, server_id
+        FROM batch
+        ORDER BY event_id COLLATE ""C""
+        ON CONFLICT (event_id) DO NOTHING
+        RETURNING event_id, resort_id, day_id, skier_id, vertical
+    ), updated_totals AS (
+        INSERT INTO skitrak.skier_daily_totals AS totals (
+            resort_id, day_id, skier_id, run_count, total_vertical
+        )
+        SELECT resort_id, day_id, skier_id, count(*), sum(vertical)
+        FROM inserted
+        GROUP BY resort_id, day_id, skier_id
+        ORDER BY resort_id, day_id, skier_id
+        ON CONFLICT (resort_id, day_id, skier_id) DO UPDATE
+        SET run_count = totals.run_count + EXCLUDED.run_count,
+            total_vertical = totals.total_vertical + EXCLUDED.total_vertical
+    )
+    SELECT inserted.event_id FROM inserted;
+END;
+$$"
+1,0.513834,0.513834,3,0,0,"SELECT name,setting,unit FROM pg_settings WHERE name IN ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14) ORDER BY name"
+1,0.418584,0.418584,519,0,0,"CREATE TABLE IF NOT EXISTS skitrak.skier_daily_totals (
+    resort_id text COLLATE ""C"" NOT NULL,
+    day_id text COLLATE ""C"" NOT NULL,
+    skier_id text COLLATE ""C"" NOT NULL,
+    run_count bigint NOT NULL CHECK (run_count > 0),
+    total_vertical bigint NOT NULL CHECK (total_vertical > 0),
+    PRIMARY KEY (resort_id, day_id, skier_id)
+)"
+1,0.314208,0.314208,323,0,0,"CREATE TABLE IF NOT EXISTS skitrak.consumer_recovery_probe (
+    singleton boolean PRIMARY KEY CHECK (singleton),
+    last_generation bigint NOT NULL DEFAULT 0,
+    checked_at timestamptz
+)"
+1,0.31333300000000003,0.31333300000000003,28,4,0,SELECT * FROM skitrak.skier_stats($1)
+1,0.272917,0.272917,311,0,0,"CREATE TABLE IF NOT EXISTS skitrak.consumer_owner (
+    singleton boolean PRIMARY KEY CHECK (singleton),
+    -- Leave room for every counter in the generation's 1,000,000,000-version range.
+    generation bigint NOT NULL CHECK (generation BETWEEN 0 AND 9007198)
+)"
+1,0.17775,0.17775,230,0,0,"CREATE OR REPLACE FUNCTION skitrak.skier_stats(p_skier_id text)
+RETURNS TABLE (
+    resort_id text, day_id text, total_runs bigint, total_vertical bigint, favorite_lift integer
+)
+LANGUAGE sql STABLE
+AS $$
+    WITH lift_counts AS (
+        SELECT swipe.resort_id, swipe.day_id, swipe.lift_id, count(*) AS rides
+        FROM skitrak.swipe_events AS swipe
+        WHERE swipe.skier_id = p_skier_id
+        GROUP BY swipe.resort_id, swipe.day_id, swipe.lift_id
+    ), favorite_lifts AS (
+        SELECT DISTINCT ON (lifts.resort_id, lifts.day_id)
+            lifts.resort_id, lifts.day_id, lifts.lift_id
+        FROM lift_counts AS lifts
+        ORDER BY lifts.resort_id, lifts.day_id, lifts.rides DESC, lifts.lift_id
+    )
+    SELECT totals.resort_id, totals.day_id, totals.run_count, totals.total_vertical, favorite.lift_id
+    FROM favorite_lifts AS favorite
+    JOIN skitrak.skier_daily_totals AS totals
+      ON totals.skier_id = p_skier_id
+     AND totals.resort_id = favorite.resort_id
+     AND totals.day_id = favorite.day_id
+    ORDER BY totals.resort_id, totals.day_id;
+$$"
