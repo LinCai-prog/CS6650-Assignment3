@@ -1,6 +1,7 @@
 """Lay out the local benchmark and database-design PDFs from verified evidence."""
 
 import argparse
+from io import BytesIO
 from pathlib import Path
 import re
 from urllib.parse import quote
@@ -11,7 +12,7 @@ from reportlab.lib import colors
 from reportlab.lib.pagesizes import letter
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.platypus import (
-    Image, KeepTogether, PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle,
+    Image, KeepTogether, PageBreak, Paragraph, Preformatted, SimpleDocTemplate, Spacer, Table, TableStyle,
 )
 
 BLUE = colors.HexColor("#225B87")
@@ -33,6 +34,8 @@ STYLE = {
     "header": ParagraphStyle("header", fontName="Helvetica-Bold", fontSize=8.5, leading=11, textColor=INK),
     "caption": ParagraphStyle("caption", fontName="Helvetica", fontSize=8.5, leading=11, textColor=GRAY,
                               spaceBefore=4, spaceAfter=10),
+    "code": ParagraphStyle("code", fontName="Courier", fontSize=9, leading=11,
+                           leftIndent=9, textColor=INK, spaceAfter=8),
 }
 WIDTH = 516
 ROOT = Path(__file__).resolve().parents[1]
@@ -118,6 +121,15 @@ def flows(source, repository, ref):
             continue
         if line == "<!-- page -->":
             elements.append(PageBreak())
+        elif line.startswith("```"):
+            code = []
+            while index < len(blocks) and blocks[index].strip() != "```":
+                code.append(blocks[index])
+                index += 1
+            if index == len(blocks):
+                raise ValueError(f"Unclosed code fence in {source}")
+            index += 1
+            elements.append(Preformatted("\n".join(code), STYLE["code"]))
         elif line.startswith("# "):
             elements.append(paragraph(line[2:], "title"))
         elif line.startswith("## "):
@@ -165,31 +177,54 @@ def create(source, output, label, repository, ref):
     doc.build(flows(source, repository, ref), onFirstPage=footer, onLaterPages=footer)
 
 
+def write_submission(design, performance_path, output, repository):
+    from pypdf import PdfReader, PdfWriter
+
+    writer = PdfWriter()
+    if repository:
+        cover = BytesIO()
+        doc = SimpleDocTemplate(cover, pagesize=letter, leftMargin=48, rightMargin=48, topMargin=72)
+        doc.build([
+            paragraph("CS6650 Assignment 3", "title"),
+            paragraph("SkiTrak Persistence, Stats, and Analytics", "heading"),
+            Spacer(1, 16),
+            paragraph("GitHub repository", "section"),
+            paragraph(f"[{repository}]({repository})"),
+        ])
+        cover.seek(0)
+        writer.append(PdfReader(cover), outline_item="Submission cover")
+    writer.append(design, outline_item="Database design")
+    writer.append(performance_path, outline_item="Local performance report")
+    writer.add_metadata({"/Title": "CS6650 Assignment 3 | SkiTrak", "/Subject": "Design and local performance evidence"})
+    with output.open("wb") as stream:
+        writer.write(stream)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("session", type=Path)
-    parser.add_argument("--design-only", action="store_true")
-    parser.add_argument("--github-repo", help="HTTPS GitHub repository URL for PDF evidence links")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--design-only", action="store_true")
+    mode.add_argument("--reuse-design", action="store_true", help="Use the existing database design PDF")
+    parser.add_argument("--github-repo", help="HTTPS GitHub repository URL for the cover and PDF evidence links")
     parser.add_argument("--github-ref", default="main")
     args = parser.parse_args()
     output = ROOT / "output/pdf"
     output.mkdir(parents=True, exist_ok=True)
-    create(ROOT / "architecture/A3_DATABASE_DESIGN.md", output / "A3_Database_Design.pdf", "Database design",
-           args.github_repo, args.github_ref)
+    design_path = output / "A3_Database_Design.pdf"
+    if not args.reuse_design:
+        create(ROOT / "architecture/A3_DATABASE_DESIGN.md", design_path, "Database design",
+               args.github_repo, args.github_ref)
     if args.design_only:
         return
-    create(args.session / "PERFORMANCE_REPORT.md", output / "A3_Local_Performance_Report.pdf", "Local performance report",
-           args.github_repo, args.github_ref)
-    from pypdf import PdfReader, PdfWriter
-    writer = PdfWriter()
-    design = PdfReader(output / "A3_Database_Design.pdf")
+    from pypdf import PdfReader
+    design = PdfReader(design_path)
     if len(design.pages) > 2:
         raise RuntimeError("Database design exceeds the two-page rubric limit")
-    writer.append(design, outline_item="Database design")
-    writer.append(output / "A3_Local_Performance_Report.pdf", outline_item="Local performance report")
-    writer.add_metadata({"/Title": "CS6650 Assignment 3 | SkiTrak", "/Subject": "Design and local performance evidence"})
-    with (output / "CS6650_Assignment_3.pdf").open("wb") as stream:
-        writer.write(stream)
+    performance_path = output / "A3_Local_Performance_Report.pdf"
+    create(args.session / "PERFORMANCE_REPORT.md", performance_path, "Local performance report",
+           args.github_repo, args.github_ref)
+    write_submission(design, performance_path, output / "CS6650_Assignment_3.pdf", args.github_repo)
 
 
 if __name__ == "__main__":

@@ -42,9 +42,9 @@ The laptop shared CPU and storage among the load generator, proxy and services. 
 | 5,000 / 500 | 600.4 | 301.7 / 315 | 219 / 0 | 250.78 | 32.77 |
 | 5,000 / 1,000 | 601.1 | 601.6 / 606 | 110 / 0 | 500.96 | 32.77 |
 
-All profiles used one 100K run at 600/s after 32K warmup at 300/s. Eligible runs sustained at least 98% of the offered rate without meaningful tail queue growth, retries, or breaker activation. The selection kept candidates within 2% of the fastest commit rate and minimized mean buffer wait plus the p95 JDBC upper bound. The score ranks profiles and does not represent an individual swipe's durability percentile. Each profile ran once.
+Each profile ran 100,000 swipes, with 32,000 warmup swipes at 300/s and 68,000 measured swipes at 600/s. Eligible runs sustained at least 98% of the offered rate without meaningful queue growth, retries, or breaker activation. Among runs within 2% of the fastest commit rate, the lowest sum of mean buffer wait and the JDBC p95 upper bound won. Each profile ran once.
 
-The chosen profile averaged 61.3 events per realized batch and 50.52 ms in the buffer. Larger target sizes require enough offered events within the flush interval. For example, at 600/sec and 500 ms the timer can collect roughly 300 events in steady operation. A target of 5,000 therefore has limited influence at this rate.
+The chosen profile averaged 61.3 events per realized batch and 50.52 ms in the buffer. At 600/s, a 500 ms timer collects roughly 300 events, so batches flush well below the 5,000-event target.
 
 ![Figure 1. Same offered rate, measured commits, buffer wait, JDBC bounds and batch sizes. Green denotes the selected profile.](graphs/batch-comparison.png)
 
@@ -173,6 +173,47 @@ The largest sampled client RSS was 558.1 MiB. Database block-hit ratio over the 
 
 The Stats API timing used 25 calls and the Metrics API used 12. The combined endpoint serially runs the core and analytics queries inside one snapshot. These warm round trips include local transport and response decoding after writes drained.
 
+## Stats API functional validation and consistency
+
+In the deterministic Stage 7 integration test, the ingest server accepted a new swipe for skier 42 while the consumer was stopped. With the swipe still queued, the Stats API returned the last committed totals of **4 runs and 752 total vertical**.
+
+```http
+GET /server-v2/skiers/42/stats
+```
+
+```json
+{
+  "skierId": "42",
+  "consistency": "committed",
+  "totalRuns": 4,
+  "totalVertical": 752,
+  "perResortDay": [
+    {
+      "resortId": "1",
+      "dayId": "17",
+      "totalRuns": 3,
+      "totalVertical": 408,
+      "favoriteLift": 1
+    },
+    {
+      "resortId": "2",
+      "dayId": "18",
+      "totalRuns": 1,
+      "totalVertical": 344,
+      "favoriteLift": 3
+    }
+  ]
+}
+```
+
+After the consumer restarted and the queue drained, the same standalone route returned **5 runs and 1,025 total vertical**. The integration test verified that the entire response matched the Metrics API `skierStats` object saved for both second and minute buckets.
+
+**Read-your-own-writes trade-off.** The Stats API reads committed PostgreSQL data. With write-behind, a skier's immediate read can still show the previous totals after ingest accepts a swipe. The swipe appears in Stats after its batch commits.
+
+[Saved response while stopped](../../stage7/runs/20261201T202526Z-17b149/deterministic/live-and-recovery.json#L140) · [Saved Metrics API responses](../../stage7/runs/20261201T202526Z-17b149/deterministic/metrics.json#L9) · [Integration assertions](../../../load-tests/integration.py#L258-L288)
+
+<!-- page -->
+
 ## Query plans and index tradeoffs
 
 | Query | Plan evidence | Exec ms |
@@ -203,6 +244,10 @@ Index statistics after the largest workload, before timed reads:
 
 Every unique insert updates the raw primary key and secondary indexes. Changes to vertical also update the ranking index. The measured write profile includes this maintenance. Index bytes measure storage, while a paired run with indexes removed would be needed to isolate their throughput cost.
 
+## Optimization scope
+
+The benchmarks used prepared queries, indexes, and connection pools. The APIs query committed data directly, with no result cache or materialized analytics view. The load client paced requests to configured rates. Broker queue limits and consumer admission bound outstanding work. The ingest HTTP path has no request-rate limiter.
+
 ## Benchmark evidence
 
 The repository includes the measured summaries, SQL plans, logs, and exact payload hash comparisons. The full per-swipe CSV exports and archived binaries remain in the local evidence directory.
@@ -210,6 +255,8 @@ The repository includes the measured summaries, SQL plans, logs, and exact paylo
 [Stage 7 integration results](../../stage7/README.md) · [Final integration log](../../stage7/12-final-local-integration.log) · [Benchmark evidence index](README.md) · [Run and plot commands](../../../load-tests/README.md)
 
 [Baseline summary](baseline-b100-f100-003245-7b8f/summary.json) · [Stress summary](stress-b100-f100-004833-c25b/summary.json) · [Endurance summary](endurance-b100-f100-011201-51a9/summary.json)
+
+[Compose settings](../../../deployment/assignment3.compose.yaml) · [PostgreSQL benchmark settings](../../../monitoring/postgres-benchmark.compose.yaml) · [Batch profiles](../../../load-tests/profiles.json) · [Circuit breaker defaults](../../../consumer-v3/src/main/java/skitrak/consumer/v3/ConsumerApplication.java#L52-L54) · [AI usage](../../../AI_USAGE.md)
 
 1 failed benchmark attempt(s) are included in the [session notes](README.md).
 

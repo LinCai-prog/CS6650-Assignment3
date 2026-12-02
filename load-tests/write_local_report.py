@@ -2,11 +2,14 @@
 
 import argparse
 import csv
+import json
+from os.path import relpath
 from pathlib import Path
 
 from analyze_local import read
 from metrics_screenshot import create as capture_metrics
 
+ROOT = Path(__file__).resolve().parents[1]
 CORE = {
     "skier_stats": ("Skier stats", 200), "resort_leaderboard_100": ("Resort leaderboard, top 100", 100),
     "visited_resorts": ("Visited resorts", 50), "active_skiers_60s": ("Active skiers, last 60s", 500),
@@ -58,6 +61,37 @@ def run_notes(row):
         f"Database write retries: {recovered['writeRetries']}. Confirmed DLQ handoffs: {recovered['confirmedDeadLetters']}. "
         f"Reported WebSocket gaps: {ws['gaps']:,} across {ws['updates']:,} delivered changes."
     )
+
+
+def stats_validation(session):
+    evidence = ROOT / "results/stage7/runs/20261201T202526Z-17b149/deterministic"
+    live_path = evidence / "live-and-recovery.json"
+    metrics_path = evidence / "metrics.json"
+    test_path = ROOT / "load-tests/integration.py"
+    stopped = read(live_path)["statsWhileConsumerStopped"]
+    metrics = read(metrics_path)
+    recovered = metrics["second"]["skierStats"]
+    if recovered != metrics["minute"]["skierStats"]:
+        raise ValueError("The saved Metrics API skier stats differ between time buckets")
+
+    return [
+        "## Stats API functional validation and consistency",
+        f"In the deterministic Stage 7 integration test, the ingest server accepted a new swipe for skier "
+        f"{stopped['skierId']} while the consumer was stopped. With the swipe still queued, the Stats API returned "
+        f"the last committed totals of **{stopped['totalRuns']} runs and {stopped['totalVertical']:,} total vertical**.",
+        "```http\nGET /server-v2/skiers/42/stats\n```",
+        f"```json\n{json.dumps(stopped, indent=2)}\n```",
+        f"After the consumer restarted and the queue drained, the same standalone route returned "
+        f"**{recovered['totalRuns']} runs and {recovered['totalVertical']:,} total vertical**. "
+        "The integration test verified that the entire response matched the Metrics API `skierStats` "
+        "object saved for both second and minute buckets.",
+        "**Read-your-own-writes trade-off.** The Stats API reads committed PostgreSQL data. "
+        "With write-behind, a skier's immediate read can still show the previous totals after ingest accepts "
+        "a swipe. The swipe appears in Stats after its batch commits.",
+        f"[Saved response while stopped]({relpath(live_path, session)}#L140) · "
+        f"[Saved Metrics API responses]({relpath(metrics_path, session)}#L9) · "
+        f"[Integration assertions]({relpath(test_path, session)}#L258-L288)",
+    ]
 
 
 def make_report(session, chrome):
@@ -125,14 +159,13 @@ def make_report(session, chrome):
                 f"{row['batch']['triggerCounts'].get('TIME', 0):,} / {row['batch']['triggerCounts'].get('SIZE', 0):,}",
                 ms(row["timing"]["BUFFER_WAIT"]["meanMs"]), ms(row["transactionLatencyUpperBound"]["p95Ms"]))
                for row in tuning]),
-        "All profiles used one 100K run at 600/s after 32K warmup at 300/s. Eligible runs sustained at least 98% of the "
-        "offered rate without meaningful tail queue growth, retries, or breaker activation. The selection kept candidates within "
-        "2% of the fastest commit rate and minimized mean buffer wait plus the p95 JDBC upper bound. The score ranks profiles "
-        "and does not represent an individual swipe's durability percentile. Each profile ran once.",
+        "Each profile ran 100,000 swipes, with 32,000 warmup swipes at 300/s and 68,000 measured swipes at 600/s. "
+        "Eligible runs sustained at least 98% of the offered rate without meaningful queue growth, retries, or breaker activation. "
+        "Among runs within 2% of the fastest commit rate, the lowest sum of mean buffer wait and the JDBC p95 upper bound won. "
+        "Each profile ran once.",
         f"The chosen profile averaged {selected['batch']['mean']:.1f} events per realized batch and "
-        f"{ms(selected['timing']['BUFFER_WAIT']['meanMs'])} ms in the buffer. Larger target sizes require "
-        "enough offered events within the flush interval. For example, at 600/sec and 500 ms the timer can collect roughly "
-        "300 events in steady operation. A target of 5,000 therefore has limited influence at this rate.",
+        f"{ms(selected['timing']['BUFFER_WAIT']['meanMs'])} ms in the buffer. At 600/s, a 500 ms timer collects roughly "
+        "300 events, so batches flush well below the 5,000-event target.",
         picture("graphs/batch-comparison.png", "Figure 1. Same offered rate, measured commits, buffer wait, JDBC bounds and batch sizes. Green denotes the selected profile."),
         "<!-- page -->",
         "## Baseline, stress, and capacity probe",
@@ -198,7 +231,8 @@ def make_report(session, chrome):
                "The Stats API timing used 25 calls and the Metrics API used 12. "
                "The combined endpoint serially runs the core and analytics queries inside one snapshot. "
                "These warm round trips include local transport and response decoding after writes drained.",
-               "## Query plans and index tradeoffs",
+               *stats_validation(session),
+               "<!-- page -->", "## Query plans and index tradeoffs",
                plans(largest),
                "Full EXPLAIN JSON retains scan type, actual and planned rows, buffer hits, reads, temp I/O, planning and "
                "execution time. The hot skier probes use the skier-first index. The top-100 query's composite index matches "
@@ -212,12 +246,21 @@ def make_report(session, chrome):
                "Every unique insert updates the raw primary key and secondary indexes. Changes to vertical also update the "
                "ranking index. The measured write profile includes this maintenance. Index bytes measure storage, while a paired "
                "run with indexes removed would be needed to isolate their throughput cost.",
+               "## Optimization scope",
+               "The benchmarks used prepared queries, indexes, and connection pools. The APIs query committed data directly, "
+               "with no result cache or materialized analytics view. The load client paced requests to configured rates. "
+               "Broker queue limits and consumer admission bound outstanding work. The ingest HTTP path has no request-rate limiter.",
                "## Benchmark evidence",
                "The repository includes the measured summaries, SQL plans, logs, and exact payload hash comparisons. "
                "The full per-swipe CSV exports and archived binaries remain in the local evidence directory.",
                "[Stage 7 integration results](../../stage7/README.md) · [Final integration log](../../stage7/12-final-local-integration.log) · "
                "[Benchmark evidence index](README.md) · [Run and plot commands](../../../load-tests/README.md)",
                " · ".join(f"[{key.capitalize()} summary]({row['run']}/summary.json)" for key, row in main.items()),
+               "[Compose settings](../../../deployment/assignment3.compose.yaml) · "
+               "[PostgreSQL benchmark settings](../../../monitoring/postgres-benchmark.compose.yaml) · "
+               "[Batch profiles](../../../load-tests/profiles.json) · "
+               "[Circuit breaker defaults](../../../consumer-v3/src/main/java/skitrak/consumer/v3/ConsumerApplication.java#L52-L54) · "
+               "[AI usage](../../../AI_USAGE.md)",
                f"{len(failures)} failed benchmark attempt(s) are included in the [session notes](README.md).",
         "## AWS scope",
         "The supplied A3 brief and rubric specify workloads and evidence without requiring EC2, RDS, or an ALB. "
