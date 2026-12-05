@@ -1,4 +1,6 @@
-# AI Usage Reflection — CS6650 Assignment 2
+# AI Usage Reflection — CS6650 Assignments 2 and 3
+
+For this submission, see the [Assignment 3 decision and evidence log](#11-assignment-3-decision-and-evidence-log) and the [shared transcript reference](transcripts/README.md). Sections 1–10 preserve the Assignment 2 reflection.
 
 ## 1. Overview
 

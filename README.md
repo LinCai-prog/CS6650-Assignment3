@@ -145,7 +145,7 @@ worker scaling. The measured rates do not establish unlimited-input capacity.
 
 Consumer batching, prefetch, worker count, ACK batching and SQLite checkpoint/cache
 settings are configurable; the publisher channel pool is configurable per ingest.
-See [the current tuning environment](deployment/consumer-tuning-current.env) and [architecture](architecture/ARCHITECTURE.md) for the measured configuration and failure behavior.
+See the [Assignment 2 tuning results](performance/CONSUMER_BATCHING_RESULTS.md) and [architecture](architecture/ARCHITECTURE.md) for the measured configuration and failure behavior.
 `LoadClient full 120 128 32` runs the fixed 500K workload with 128 main threads and
 32 warmup threads. `TARGET_RPS` limits the main phase; optional
 `WARMUP_TARGET_RPS` overrides only the warmup and otherwise inherits `TARGET_RPS`.
