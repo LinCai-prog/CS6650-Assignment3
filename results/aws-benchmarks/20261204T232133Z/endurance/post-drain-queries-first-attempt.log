@@ -1,0 +1,135 @@
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+kex_exchange_identification: read: Connection reset by peer
+Connection reset by 35.88.146.200 port 22
+kex_exchange_identification: read: Connection reset by peer
+Connection reset by 35.88.146.200 port 22
+{
+  "workload": "endurance",
+  "database": "skitrak",
+  "day": 42,
+  "start": "2026-12-05T00:01:19.707000+00:00",
+  "end": "2026-12-05T00:34:01.300000+00:00",
+  "sql": {
+    "skier_stats": {
+      "n": 20,
+      "p50Ms": 1.446,
+      "p95Ms": 2.339,
+      "p99Ms": 7.601,
+      "maxMs": 7.601
+    },
+    "resort_leaderboard": {
+      "n": 12,
+      "p50Ms": 0.619,
+      "p95Ms": 1.09,
+      "p99Ms": 1.09,
+      "maxMs": 1.09
+    },
+    "visited_resorts": {
+      "n": 20,
+      "p50Ms": 0.246,
+      "p95Ms": 0.368,
+      "p99Ms": 0.419,
+      "maxMs": 0.419
+    },
+    "active_skiers_60s": {
+      "n": 12,
+      "p50Ms": 24.55,
+      "p95Ms": 28.888,
+      "p99Ms": 28.888,
+      "maxMs": 28.888
+    },
+    "active_skiers_full": {
+      "n": 7,
+      "p50Ms": 813.666,
+      "p95Ms": 873.076,
+      "p99Ms": 873.076,
+      "maxMs": 873.076
+    },
+    "swipe_rate": {
+      "n": 5,
+      "p50Ms": 432.572,
+      "p95Ms": 471.357,
+      "p99Ms": 471.357,
+      "maxMs": 471.357
+    },
+    "top_skiers": {
+      "n": 5,
+      "p50Ms": 984.922,
+      "p95Ms": 1147.39,
+      "p99Ms": 1147.39,
+      "maxMs": 1147.39
+    },
+    "top_resorts": {
+      "n": 5,
+      "p50Ms": 533.757,
+      "p95Ms": 592.181,
+      "p99Ms": 592.181,
+      "maxMs": 592.181
+    }
+  },
+  "http": {
+    "stats": {
+      "n": 20,
+      "p50Ms": 54.665416,
+      "p95Ms": 196.149834,
+      "p99Ms": 1149.211417,
+      "maxMs": 1149.211417
+    }
+  },
+  "errors": {
+    "metrics-1": "HTTP Error 400: ",
+    "metrics-2": "HTTP Error 400: ",
+    "metrics-3": "HTTP Error 400: ",
+    "metrics-4": "HTTP Error 400: ",
+    "metrics-5": "HTTP Error 400: ",
+    "top_resorts": "CalledProcessError(255, ['ssh', '-T', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=8', '-o', 'StrictHostKeyChecking=yes', '-i', '/Users/lincai/.ssh/cs6650-a3-key.pem', 'ec2-user@35.88.146.200', 'sudo -n -u postgres psql -XqAt -v ON_ERROR_STOP=1 -d skitrak'])",
+    "skier_participation": "CalledProcessError(255, ['ssh', '-T', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=8', '-o', 'StrictHostKeyChecking=yes', '-i', '/Users/lincai/.ssh/cs6650-a3-key.pem', 'ec2-user@35.88.146.200', 'sudo -n -u postgres psql -XqAt -v ON_ERROR_STOP=1 -d skitrak'])"
+  }
+}

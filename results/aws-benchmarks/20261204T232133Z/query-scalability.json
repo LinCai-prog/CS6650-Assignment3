@@ -1,0 +1,213 @@
+{
+  "baseline-retry": {
+    "label": "500K baseline",
+    "persistedWorkload": 500000,
+    "database": "skitrak",
+    "full": {
+      "matchingRows": 500000,
+      "matchingRowsSource": "Full-window Metrics API persistedSwipes",
+      "distinctSkiers": 99359,
+      "windowSeconds": 923.158,
+      "timing": {
+        "n": 7,
+        "p50Ms": 275.25,
+        "p95Ms": 313.808,
+        "p99Ms": 313.808,
+        "maxMs": 313.808
+      },
+      "plan": {
+        "scanTypes": [
+          "Index Only Scan swipe_events_time_skier_idx"
+        ],
+        "scanActualRowSum": 500000,
+        "executionMs": 412.806,
+        "planningMs": 1.926,
+        "rootNode": "Aggregate",
+        "sharedHitBlocks": 30453,
+        "sharedReadBlocks": 0,
+        "tempReadBlocks": 606,
+        "tempWrittenBlocks": 610,
+        "sortNodes": [
+          "Sort"
+        ],
+        "scanEstimate": [
+          233362
+        ],
+        "evidence": "baseline-retry/queries/active_skiers_full-plan.json"
+      }
+    },
+    "narrow": {
+      "matchingRows": 34127,
+      "matchingRowsSource": "Actual scan output rows \u00d7 loops",
+      "distinctSkiers": 28980,
+      "windowSeconds": 60,
+      "timing": {
+        "n": 12,
+        "p50Ms": 20.946,
+        "p95Ms": 26.099,
+        "p99Ms": 26.099,
+        "maxMs": 26.099
+      },
+      "plan": {
+        "scanTypes": [
+          "Index Only Scan swipe_events_time_skier_idx"
+        ],
+        "scanActualRowSum": 34127,
+        "executionMs": 34.135,
+        "planningMs": 0.542,
+        "rootNode": "Aggregate",
+        "sharedHitBlocks": 11368,
+        "sharedReadBlocks": 0,
+        "tempReadBlocks": 0,
+        "tempWrittenBlocks": 0,
+        "sortNodes": [
+          "Sort"
+        ],
+        "scanEstimate": [
+          3390
+        ],
+        "evidence": "baseline-retry/queries/active_skiers_60s-plan.json"
+      }
+    }
+  },
+  "stress-retry-2": {
+    "label": "1M stress",
+    "persistedWorkload": 1000000,
+    "database": "skitrak",
+    "full": {
+      "matchingRows": 1000000,
+      "matchingRowsSource": "Full-window Metrics API persistedSwipes",
+      "distinctSkiers": 99997,
+      "windowSeconds": 1133.739,
+      "timing": {
+        "n": 7,
+        "p50Ms": 578.913,
+        "p95Ms": 654.63,
+        "p99Ms": 654.63,
+        "maxMs": 654.63
+      },
+      "plan": {
+        "scanTypes": [
+          "Index Only Scan swipe_events_time_skier_idx"
+        ],
+        "scanActualRowSum": 1000000,
+        "executionMs": 682.665,
+        "planningMs": 0.439,
+        "rootNode": "Aggregate",
+        "sharedHitBlocks": 73232,
+        "sharedReadBlocks": 0,
+        "tempReadBlocks": 1211,
+        "tempWrittenBlocks": 1219,
+        "sortNodes": [
+          "Sort"
+        ],
+        "scanEstimate": [
+          915499
+        ],
+        "evidence": "stress-retry-2/queries/active_skiers_full-plan.json"
+      }
+    },
+    "narrow": {
+      "matchingRows": 56171,
+      "matchingRowsSource": "Actual scan output rows \u00d7 loops",
+      "distinctSkiers": 42969,
+      "windowSeconds": 60,
+      "timing": {
+        "n": 12,
+        "p50Ms": 39.525,
+        "p95Ms": 49.097,
+        "p99Ms": 49.097,
+        "maxMs": 49.097
+      },
+      "plan": {
+        "scanTypes": [
+          "Index Only Scan swipe_events_time_skier_idx"
+        ],
+        "scanActualRowSum": 56171,
+        "executionMs": 46.551,
+        "planningMs": 0.443,
+        "rootNode": "Aggregate",
+        "sharedHitBlocks": 26274,
+        "sharedReadBlocks": 0,
+        "tempReadBlocks": 0,
+        "tempWrittenBlocks": 0,
+        "sortNodes": [
+          "Sort"
+        ],
+        "scanEstimate": [
+          31723
+        ],
+        "evidence": "stress-retry-2/queries/active_skiers_60s-plan.json"
+      }
+    }
+  },
+  "endurance": {
+    "label": "Endurance",
+    "persistedWorkload": 1369400,
+    "database": "skitrak",
+    "full": {
+      "matchingRows": 1369400,
+      "matchingRowsSource": "Full-window Metrics API persistedSwipes",
+      "distinctSkiers": 100000,
+      "windowSeconds": 1961.593,
+      "timing": {
+        "n": 7,
+        "p50Ms": 851.057,
+        "p95Ms": 954.988,
+        "p99Ms": 954.988,
+        "maxMs": 954.988
+      },
+      "plan": {
+        "scanTypes": [
+          "Index Only Scan swipe_events_skier_resort_idx"
+        ],
+        "scanActualRowSum": 1369400,
+        "executionMs": 922.505,
+        "planningMs": 0.653,
+        "rootNode": "Aggregate",
+        "sharedHitBlocks": 712344,
+        "sharedReadBlocks": 15022,
+        "tempReadBlocks": 0,
+        "tempWrittenBlocks": 0,
+        "sortNodes": [],
+        "scanEstimate": [
+          1324968
+        ],
+        "evidence": "endurance/queries/active_skiers_full-plan.json"
+      }
+    },
+    "narrow": {
+      "matchingRows": 40040,
+      "matchingRowsSource": "Actual scan output rows \u00d7 loops",
+      "distinctSkiers": 32941,
+      "windowSeconds": 60,
+      "timing": {
+        "n": 12,
+        "p50Ms": 23.551,
+        "p95Ms": 27.745,
+        "p99Ms": 27.745,
+        "maxMs": 27.745
+      },
+      "plan": {
+        "scanTypes": [
+          "Index Only Scan swipe_events_time_skier_idx"
+        ],
+        "scanActualRowSum": 40040,
+        "executionMs": 32.17,
+        "planningMs": 0.477,
+        "rootNode": "Aggregate",
+        "sharedHitBlocks": 16076,
+        "sharedReadBlocks": 0,
+        "tempReadBlocks": 0,
+        "tempWrittenBlocks": 0,
+        "sortNodes": [
+          "Sort"
+        ],
+        "scanEstimate": [
+          11180
+        ],
+        "evidence": "endurance/queries/active_skiers_60s-plan.json"
+      }
+    }
+  }
+}

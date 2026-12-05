@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "utc": "2026-12-05T02:39:17.945402+00:00",
+  "workloads": {
+    "baseline-retry": {
+      "verifiedSwipes": 500000,
+      "queueDepthAfterDrain": 0,
+      "leaderboards": 10,
+      "correctedGuardSHA256": "42ef690bf4e238de17c2d1c176445424f950c827f72600b17c70fca4b4bef49a",
+      "freshnessSeconds": 5,
+      "queryErrors": 0
+    },
+    "stress-retry-2": {
+      "verifiedSwipes": 1000000,
+      "queueDepthAfterDrain": 0,
+      "leaderboards": 10,
+      "correctedGuardSHA256": "42ef690bf4e238de17c2d1c176445424f950c827f72600b17c70fca4b4bef49a",
+      "freshnessSeconds": 5,
+      "queryErrors": 0
+    },
+    "endurance": {
+      "verifiedSwipes": 1369400,
+      "queueDepthAfterDrain": 0,
+      "leaderboards": 10,
+      "correctedGuardSHA256": "42ef690bf4e238de17c2d1c176445424f950c827f72600b17c70fca4b4bef49a",
+      "freshnessSeconds": 5,
+      "queryErrors": 0
+    },
+    "tuning-b100-f100": {
+      "verifiedSwipes": 100000,
+      "queueDepthAfterDrain": 0,
+      "leaderboards": 10,
+      "correctedGuardSHA256": "42ef690bf4e238de17c2d1c176445424f950c827f72600b17c70fca4b4bef49a",
+      "freshnessSeconds": 5,
+      "queryErrors": 0
+    },
+    "tuning-b500-f100": {
+      "verifiedSwipes": 100000,
+      "queueDepthAfterDrain": 0,
+      "leaderboards": 10,
+      "correctedGuardSHA256": "42ef690bf4e238de17c2d1c176445424f950c827f72600b17c70fca4b4bef49a",
+      "freshnessSeconds": 5,
+      "queryErrors": 0
+    },
+    "tuning-b1000-f500": {
+      "verifiedSwipes": 100000,
+      "queueDepthAfterDrain": 0,
+      "leaderboards": 10,
+      "correctedGuardSHA256": "42ef690bf4e238de17c2d1c176445424f950c827f72600b17c70fca4b4bef49a",
+      "freshnessSeconds": 5,
+      "queryErrors": 0
+    },
+    "tuning-b5000-f500": {
+      "verifiedSwipes": 100000,
+      "queueDepthAfterDrain": 0,
+      "leaderboards": 10,
+      "correctedGuardSHA256": "42ef690bf4e238de17c2d1c176445424f950c827f72600b17c70fca4b4bef49a",
+      "freshnessSeconds": 5,
+      "queryErrors": 0
+    },
+    "tuning-b5000-f1000": {
+      "verifiedSwipes": 100000,
+      "queueDepthAfterDrain": 0,
+      "leaderboards": 10,
+      "correctedGuardSHA256": "42ef690bf4e238de17c2d1c176445424f950c827f72600b17c70fca4b4bef49a",
+      "freshnessSeconds": 5,
+      "queryErrors": 0
+    }
+  },
+  "failedAttemptsRetained": [
+    "baseline",
+    "stress",
+    "stress-retry"
+  ],
+  "restoredSettings": true
+}

@@ -1,0 +1,30 @@
+{
+  "before": [
+    {
+      "GET": 0,
+      "POST": 1005,
+      "Total": 1005
+    },
+    {
+      "GET": 0,
+      "POST": 10006,
+      "Total": 10006
+    }
+  ],
+  "after": [
+    {
+      "GET": 0,
+      "POST": 1508,
+      "Total": 1508
+    },
+    {
+      "GET": 0,
+      "POST": 10505,
+      "Total": 10505
+    }
+  ],
+  "postDeltas": {
+    "ingest1@ip-172-31-29-0.us-west-2.compute.internal": 503,
+    "ingest2@ip-172-31-45-39.us-west-2.compute.internal": 499
+  }
+}

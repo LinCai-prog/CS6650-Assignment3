@@ -1,0 +1,179 @@
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+Last metadata expiration check: 1:13:48 ago on Fri Dec  4 21:32:23 2026.
+Dependencies resolved.
+========================================================================================
+ Package                            Arch    Version                   Repository    Size
+========================================================================================
+Installing:
+ java-11-amazon-corretto-headless   x86_64  1:11.0.33.1.1-1.amzn2023  amazonlinux   91 M
+ postgresql17                       x86_64  17.12-1.amzn2023.0.1      amazonlinux  1.9 M
+Installing dependencies:
+ alsa-lib                           x86_64  1.2.7.2-1.amzn2023.0.5    amazonlinux  503 k
+ cairo                              x86_64  1.18.0-4.amzn2023.0.3     amazonlinux  717 k
+ dejavu-sans-fonts                  noarch  2.37-16.amzn2023.0.2      amazonlinux  1.3 M
+ dejavu-sans-mono-fonts             noarch  2.37-16.amzn2023.0.2      amazonlinux  467 k
+ dejavu-serif-fonts                 noarch  2.37-16.amzn2023.0.2      amazonlinux  1.0 M
+ fontconfig                         x86_64  2.13.94-2.amzn2023.0.2    amazonlinux  273 k
+ fonts-filesystem                   noarch  1:2.0.5-12.amzn2023.0.2   amazonlinux  9.5 k
+ freetype                           x86_64  2.13.2-5.amzn2023.0.2     amazonlinux  422 k
+ google-noto-fonts-common           noarch  20240401-1.amzn2023.0.2   amazonlinux   17 k
+ google-noto-sans-vf-fonts          noarch  20240401-1.amzn2023.0.2   amazonlinux  593 k
+ graphite2                          x86_64  1.3.14-7.amzn2023.0.3     amazonlinux   97 k
+ harfbuzz                           x86_64  7.0.0-2.amzn2023.0.2      amazonlinux  873 k
+ javapackages-filesystem            noarch  6.0.0-7.amzn2023.0.6      amazonlinux   12 k
+ langpacks-core-font-en             noarch  3.0-21.amzn2023.0.4       amazonlinux   10 k
+ libX11                             x86_64  1.8.10-2.amzn2023.0.3     amazonlinux  655 k
+ libX11-common                      noarch  1.8.10-2.amzn2023.0.3     amazonlinux  144 k
+ libXau                             x86_64  1.0.11-6.amzn2023.0.1     amazonlinux   33 k
+ libXext                            x86_64  1.3.6-1.amzn2023.0.1      amazonlinux   42 k
+ libXrender                         x86_64  0.9.11-6.amzn2023.0.2     amazonlinux   28 k
+ libbrotli                          x86_64  1.1.0-1.amzn2023.0.2      amazonlinux  333 k
+ libjpeg-turbo                      x86_64  2.1.4-2.amzn2023.0.5      amazonlinux  190 k
+ libpng                             x86_64  2:1.6.37-10.amzn2023.0.14 amazonlinux  128 k
+ libxcb                             x86_64  1.17.0-1.amzn2023.0.1     amazonlinux  235 k
+ pixman                             x86_64  0.43.4-1.amzn2023.0.4     amazonlinux  296 k
+ postgresql17-private-libs          x86_64  17.12-1.amzn2023.0.1      amazonlinux  149 k
+ xml-common                         noarch  0.6.3-56.amzn2023.0.2     amazonlinux   32 k
+
+Transaction Summary
+========================================================================================
+Install  28 Packages
+
+Total download size: 101 M
+Installed size: 260 M
+Downloading Packages:
+(1/28): alsa-lib-1.2.7.2-1.amzn2023.0.5.x86_64.  13 MB/s | 503 kB     00:00    
+(2/28): cairo-1.18.0-4.amzn2023.0.3.x86_64.rpm   16 MB/s | 717 kB     00:00    
+(3/28): dejavu-sans-fonts-2.37-16.amzn2023.0.2.  17 MB/s | 1.3 MB     00:00    
+(4/28): dejavu-sans-mono-fonts-2.37-16.amzn2023 9.6 MB/s | 467 kB     00:00    
+(5/28): dejavu-serif-fonts-2.37-16.amzn2023.0.2  20 MB/s | 1.0 MB     00:00    
+(6/28): fontconfig-2.13.94-2.amzn2023.0.2.x86_6 9.8 MB/s | 273 kB     00:00    
+(7/28): fonts-filesystem-2.0.5-12.amzn2023.0.2. 333 kB/s | 9.5 kB     00:00    
+(8/28): freetype-2.13.2-5.amzn2023.0.2.x86_64.r  12 MB/s | 422 kB     00:00    
+(9/28): google-noto-fonts-common-20240401-1.amz 557 kB/s |  17 kB     00:00    
+(10/28): google-noto-sans-vf-fonts-20240401-1.a  18 MB/s | 593 kB     00:00    
+(11/28): graphite2-1.3.14-7.amzn2023.0.3.x86_64 3.5 MB/s |  97 kB     00:00    
+(12/28): harfbuzz-7.0.0-2.amzn2023.0.2.x86_64.r  23 MB/s | 873 kB     00:00    
+(13/28): javapackages-filesystem-6.0.0-7.amzn20 421 kB/s |  12 kB     00:00    
+(14/28): langpacks-core-font-en-3.0-21.amzn2023 367 kB/s |  10 kB     00:00    
+(15/28): libX11-common-1.8.10-2.amzn2023.0.3.no 5.0 MB/s | 144 kB     00:00    
+(16/28): libX11-1.8.10-2.amzn2023.0.3.x86_64.rp  11 MB/s | 655 kB     00:00    
+(17/28): libXau-1.0.11-6.amzn2023.0.1.x86_64.rp 1.2 MB/s |  33 kB     00:00    
+(18/28): libXext-1.3.6-1.amzn2023.0.1.x86_64.rp 1.3 MB/s |  42 kB     00:00    
+(19/28): libXrender-0.9.11-6.amzn2023.0.2.x86_6 1.0 MB/s |  28 kB     00:00    
+(20/28): libbrotli-1.1.0-1.amzn2023.0.2.x86_64.  12 MB/s | 333 kB     00:00    
+(21/28): libjpeg-turbo-2.1.4-2.amzn2023.0.5.x86 6.6 MB/s | 190 kB     00:00    
+(22/28): libpng-1.6.37-10.amzn2023.0.14.x86_64. 4.3 MB/s | 128 kB     00:00    
+(23/28): libxcb-1.17.0-1.amzn2023.0.1.x86_64.rp 8.8 MB/s | 235 kB     00:00    
+(24/28): pixman-0.43.4-1.amzn2023.0.4.x86_64.rp  10 MB/s | 296 kB     00:00    
+(25/28): postgresql17-private-libs-17.12-1.amzn 4.7 MB/s | 149 kB     00:00    
+(26/28): xml-common-0.6.3-56.amzn2023.0.2.noarc 1.2 MB/s |  32 kB     00:00    
+(27/28): postgresql17-17.12-1.amzn2023.0.1.x86_  14 MB/s | 1.9 MB     00:00    
+(28/28): java-11-amazon-corretto-headless-11.0.  67 MB/s |  91 MB     00:01    
+--------------------------------------------------------------------------------
+Total                                            65 MB/s | 101 MB     00:01     
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                        1/1 
+  Installing       : fonts-filesystem-1:2.0.5-12.amzn2023.0.2.noarch       1/28 
+  Installing       : dejavu-sans-mono-fonts-2.37-16.amzn2023.0.2.noarch    2/28 
+  Installing       : dejavu-sans-fonts-2.37-16.amzn2023.0.2.noarch         3/28 
+  Installing       : libpng-2:1.6.37-10.amzn2023.0.14.x86_64               4/28 
+  Installing       : dejavu-serif-fonts-2.37-16.amzn2023.0.2.noarch        5/28 
+  Running scriptlet: xml-common-0.6.3-56.amzn2023.0.2.noarch               6/28 
+  Installing       : xml-common-0.6.3-56.amzn2023.0.2.noarch               6/28 
+  Installing       : postgresql17-private-libs-17.12-1.amzn2023.0.1.x86    7/28 
+  Installing       : pixman-0.43.4-1.amzn2023.0.4.x86_64                   8/28 
+  Installing       : libjpeg-turbo-2.1.4-2.amzn2023.0.5.x86_64             9/28 
+  Installing       : libbrotli-1.1.0-1.amzn2023.0.2.x86_64                10/28 
+  Installing       : libXau-1.0.11-6.amzn2023.0.1.x86_64                  11/28 
+  Installing       : libxcb-1.17.0-1.amzn2023.0.1.x86_64                  12/28 
+  Installing       : libX11-common-1.8.10-2.amzn2023.0.3.noarch           13/28 
+  Installing       : libX11-1.8.10-2.amzn2023.0.3.x86_64                  14/28 
+  Installing       : libXext-1.3.6-1.amzn2023.0.1.x86_64                  15/28 
+  Installing       : libXrender-0.9.11-6.amzn2023.0.2.x86_64              16/28 
+  Installing       : javapackages-filesystem-6.0.0-7.amzn2023.0.6.noarc   17/28 
+  Installing       : graphite2-1.3.14-7.amzn2023.0.3.x86_64               18/28 
+  Installing       : google-noto-fonts-common-20240401-1.amzn2023.0.2.n   19/28 
+  Installing       : google-noto-sans-vf-fonts-20240401-1.amzn2023.0.2.   20/28 
+  Installing       : langpacks-core-font-en-3.0-21.amzn2023.0.4.noarch    21/28 
+  Installing       : cairo-1.18.0-4.amzn2023.0.3.x86_64                   22/28 
+  Installing       : harfbuzz-7.0.0-2.amzn2023.0.2.x86_64                 23/28 
+  Installing       : freetype-2.13.2-5.amzn2023.0.2.x86_64                24/28 
+  Installing       : fontconfig-2.13.94-2.amzn2023.0.2.x86_64             25/28 
+  Running scriptlet: fontconfig-2.13.94-2.amzn2023.0.2.x86_64             25/28 
+  Installing       : alsa-lib-1.2.7.2-1.amzn2023.0.5.x86_64               26/28 
+  Installing       : java-11-amazon-corretto-headless-1:11.0.33.1.1-1.a   27/28 
+  Running scriptlet: java-11-amazon-corretto-headless-1:11.0.33.1.1-1.a   27/28 
+  Installing       : postgresql17-17.12-1.amzn2023.0.1.x86_64             28/28 
+  Running scriptlet: fontconfig-2.13.94-2.amzn2023.0.2.x86_64             28/28 
+  Running scriptlet: postgresql17-17.12-1.amzn2023.0.1.x86_64             28/28 
+  Verifying        : alsa-lib-1.2.7.2-1.amzn2023.0.5.x86_64                1/28 
+  Verifying        : cairo-1.18.0-4.amzn2023.0.3.x86_64                    2/28 
+  Verifying        : dejavu-sans-fonts-2.37-16.amzn2023.0.2.noarch         3/28 
+  Verifying        : dejavu-sans-mono-fonts-2.37-16.amzn2023.0.2.noarch    4/28 
+  Verifying        : dejavu-serif-fonts-2.37-16.amzn2023.0.2.noarch        5/28 
+  Verifying        : fontconfig-2.13.94-2.amzn2023.0.2.x86_64              6/28 
+  Verifying        : fonts-filesystem-1:2.0.5-12.amzn2023.0.2.noarch       7/28 
+  Verifying        : freetype-2.13.2-5.amzn2023.0.2.x86_64                 8/28 
+  Verifying        : google-noto-fonts-common-20240401-1.amzn2023.0.2.n    9/28 
+  Verifying        : google-noto-sans-vf-fonts-20240401-1.amzn2023.0.2.   10/28 
+  Verifying        : graphite2-1.3.14-7.amzn2023.0.3.x86_64               11/28 
+  Verifying        : harfbuzz-7.0.0-2.amzn2023.0.2.x86_64                 12/28 
+  Verifying        : java-11-amazon-corretto-headless-1:11.0.33.1.1-1.a   13/28 
+  Verifying        : javapackages-filesystem-6.0.0-7.amzn2023.0.6.noarc   14/28 
+  Verifying        : langpacks-core-font-en-3.0-21.amzn2023.0.4.noarch    15/28 
+  Verifying        : libX11-1.8.10-2.amzn2023.0.3.x86_64                  16/28 
+  Verifying        : libX11-common-1.8.10-2.amzn2023.0.3.noarch           17/28 
+  Verifying        : libXau-1.0.11-6.amzn2023.0.1.x86_64                  18/28 
+  Verifying        : libXext-1.3.6-1.amzn2023.0.1.x86_64                  19/28 
+  Verifying        : libXrender-0.9.11-6.amzn2023.0.2.x86_64              20/28 
+  Verifying        : libbrotli-1.1.0-1.amzn2023.0.2.x86_64                21/28 
+  Verifying        : libjpeg-turbo-2.1.4-2.amzn2023.0.5.x86_64            22/28 
+  Verifying        : libpng-2:1.6.37-10.amzn2023.0.14.x86_64              23/28 
+  Verifying        : libxcb-1.17.0-1.amzn2023.0.1.x86_64                  24/28 
+  Verifying        : pixman-0.43.4-1.amzn2023.0.4.x86_64                  25/28 
+  Verifying        : postgresql17-17.12-1.amzn2023.0.1.x86_64             26/28 
+  Verifying        : postgresql17-private-libs-17.12-1.amzn2023.0.1.x86   27/28 
+  Verifying        : xml-common-0.6.3-56.amzn2023.0.2.noarch              28/28 
+
+Installed:
+  alsa-lib-1.2.7.2-1.amzn2023.0.5.x86_64                                        
+  cairo-1.18.0-4.amzn2023.0.3.x86_64                                            
+  dejavu-sans-fonts-2.37-16.amzn2023.0.2.noarch                                 
+  dejavu-sans-mono-fonts-2.37-16.amzn2023.0.2.noarch                            
+  dejavu-serif-fonts-2.37-16.amzn2023.0.2.noarch                                
+  fontconfig-2.13.94-2.amzn2023.0.2.x86_64                                      
+  fonts-filesystem-1:2.0.5-12.amzn2023.0.2.noarch                               
+  freetype-2.13.2-5.amzn2023.0.2.x86_64                                         
+  google-noto-fonts-common-20240401-1.amzn2023.0.2.noarch                       
+  google-noto-sans-vf-fonts-20240401-1.amzn2023.0.2.noarch                      
+  graphite2-1.3.14-7.amzn2023.0.3.x86_64                                        
+  harfbuzz-7.0.0-2.amzn2023.0.2.x86_64                                          
+  java-11-amazon-corretto-headless-1:11.0.33.1.1-1.amzn2023.x86_64              
+  javapackages-filesystem-6.0.0-7.amzn2023.0.6.noarch                           
+  langpacks-core-font-en-3.0-21.amzn2023.0.4.noarch                             
+  libX11-1.8.10-2.amzn2023.0.3.x86_64                                           
+  libX11-common-1.8.10-2.amzn2023.0.3.noarch                                    
+  libXau-1.0.11-6.amzn2023.0.1.x86_64                                           
+  libXext-1.3.6-1.amzn2023.0.1.x86_64                                           
+  libXrender-0.9.11-6.amzn2023.0.2.x86_64                                       
+  libbrotli-1.1.0-1.amzn2023.0.2.x86_64                                         
+  libjpeg-turbo-2.1.4-2.amzn2023.0.5.x86_64                                     
+  libpng-2:1.6.37-10.amzn2023.0.14.x86_64                                       
+  libxcb-1.17.0-1.amzn2023.0.1.x86_64                                           
+  pixman-0.43.4-1.amzn2023.0.4.x86_64                                           
+  postgresql17-17.12-1.amzn2023.0.1.x86_64                                      
+  postgresql17-private-libs-17.12-1.amzn2023.0.1.x86_64                         
+  xml-common-0.6.3-56.amzn2023.0.2.noarch                                       
+
+Complete!
+openjdk version "11.0.33.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Corretto-11.0.33.1.1 (build 11.0.33.1+1-LTS)
+OpenJDK 64-Bit Server VM Corretto-11.0.33.1.1 (build 11.0.33.1+1-LTS, mixed mode)
+psql (PostgreSQL) 17.12

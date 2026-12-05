@@ -1,0 +1,1 @@
+QUEUE GUARD: {"queueSampleUtc": "2026-12-04T23:45:40.229600+00:00", "detectedUtc": "2026-12-04T23:45:40.240435+00:00", "threshold": 1000, "comparison": ">", "breachedResortQueues": {"resort.1": 1001}, "action": "terminate new HTTP requests; leave consumers running"}

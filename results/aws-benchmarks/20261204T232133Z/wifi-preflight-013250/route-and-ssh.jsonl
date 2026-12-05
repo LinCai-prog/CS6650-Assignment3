@@ -1,0 +1,116 @@
+{"kind": "wifi", "utc": "2026-12-05T01:32:50.691376Z", "interface": "en0", "active": true}
+{"kind": "ssh", "utc": "2026-12-05T01:32:51.316728Z", "host": "postgres", "exit": 0, "milliseconds": 608.7801250396296}
+{"kind": "wifi", "utc": "2026-12-05T01:32:55.702069Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:33:00.703994Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:33:05.707047Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:33:10.705658Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:33:15.713363Z", "interface": "en0", "active": true}
+{"kind": "ssh", "utc": "2026-12-05T01:33:16.048782Z", "host": "processing", "exit": 0, "milliseconds": 330.5646249791607}
+{"kind": "wifi", "utc": "2026-12-05T01:33:20.717533Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:33:25.716668Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:33:30.721742Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:33:35.725523Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:33:40.731075Z", "interface": "en0", "active": true}
+{"kind": "ssh", "utc": "2026-12-05T01:33:41.442591Z", "host": "ingest1", "exit": 0, "milliseconds": 707.0420000236481}
+{"kind": "wifi", "utc": "2026-12-05T01:33:45.735226Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:33:50.739563Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:33:55.745224Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:34:00.751983Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:34:05.753959Z", "interface": "en0", "active": true}
+{"kind": "ssh", "utc": "2026-12-05T01:34:06.233293Z", "host": "ingest2", "exit": 0, "milliseconds": 475.0093340408057}
+{"kind": "wifi", "utc": "2026-12-05T01:34:10.759967Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:34:15.762734Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:34:20.767075Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:34:25.772678Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:34:30.777364Z", "interface": "en0", "active": true}
+{"kind": "ssh", "utc": "2026-12-05T01:34:31.324424Z", "host": "postgres", "exit": 0, "milliseconds": 542.1338330488652}
+{"kind": "wifi", "utc": "2026-12-05T01:34:35.781996Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:34:40.785429Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:34:45.785758Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:34:50.785795Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:34:55.789737Z", "interface": "en0", "active": true}
+{"kind": "ssh", "utc": "2026-12-05T01:34:56.157225Z", "host": "processing", "exit": 0, "milliseconds": 362.93883295729756}
+{"kind": "wifi", "utc": "2026-12-05T01:35:00.794660Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:35:05.794567Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:35:10.802702Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:35:15.805233Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:35:20.808372Z", "interface": "en0", "active": true}
+{"kind": "ssh", "utc": "2026-12-05T01:35:21.342369Z", "host": "ingest1", "exit": 0, "milliseconds": 529.6234999550506}
+{"kind": "wifi", "utc": "2026-12-05T01:35:25.813518Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:35:30.814654Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:35:35.819044Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:35:40.821169Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:35:45.826778Z", "interface": "en0", "active": true}
+{"kind": "ssh", "utc": "2026-12-05T01:35:46.335947Z", "host": "ingest2", "exit": 0, "milliseconds": 504.6792500652373}
+{"kind": "wifi", "utc": "2026-12-05T01:35:50.826880Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:35:55.829555Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:36:00.833392Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:36:05.832995Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:36:10.837003Z", "interface": "en0", "active": true}
+{"kind": "ssh", "utc": "2026-12-05T01:36:11.483542Z", "host": "postgres", "exit": 0, "milliseconds": 641.9769170461223}
+{"kind": "wifi", "utc": "2026-12-05T01:36:15.840209Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:36:20.841419Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:36:25.845192Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:36:30.848576Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:36:35.852549Z", "interface": "en0", "active": true}
+{"kind": "ssh", "utc": "2026-12-05T01:36:36.266478Z", "host": "processing", "exit": 0, "milliseconds": 409.21291697304696}
+{"kind": "wifi", "utc": "2026-12-05T01:36:40.859045Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:36:45.862813Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:36:50.867189Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:36:55.868317Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:37:00.875094Z", "interface": "en0", "active": true}
+{"kind": "ssh", "utc": "2026-12-05T01:37:01.409782Z", "host": "ingest1", "exit": 0, "milliseconds": 530.4607501020655}
+{"kind": "wifi", "utc": "2026-12-05T01:37:05.879051Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:37:10.883317Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:37:15.885676Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:37:20.888705Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:37:25.893869Z", "interface": "en0", "active": true}
+{"kind": "ssh", "utc": "2026-12-05T01:37:26.422746Z", "host": "ingest2", "exit": 0, "milliseconds": 524.9379590386525}
+{"kind": "wifi", "utc": "2026-12-05T01:37:30.898266Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:37:35.902569Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:37:40.905067Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:37:45.908771Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:37:50.911568Z", "interface": "en0", "active": true}
+{"kind": "ssh", "utc": "2026-12-05T01:37:51.571458Z", "host": "postgres", "exit": 0, "milliseconds": 655.6507500354201}
+{"kind": "wifi", "utc": "2026-12-05T01:37:55.915141Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:38:00.917999Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:38:05.922437Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:38:10.926900Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:38:15.929117Z", "interface": "en0", "active": true}
+{"kind": "ssh", "utc": "2026-12-05T01:38:16.352815Z", "host": "processing", "exit": 0, "milliseconds": 419.0718330210075}
+{"kind": "wifi", "utc": "2026-12-05T01:38:20.932787Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:38:25.939317Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:38:30.938315Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:38:35.939014Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:38:40.940687Z", "interface": "en0", "active": true}
+{"kind": "ssh", "utc": "2026-12-05T01:38:41.492446Z", "host": "ingest1", "exit": 0, "milliseconds": 549.3082080502063}
+{"kind": "wifi", "utc": "2026-12-05T01:38:45.947860Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:38:50.949164Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:38:55.952032Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:39:00.954740Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:39:05.958090Z", "interface": "en0", "active": true}
+{"kind": "ssh", "utc": "2026-12-05T01:39:06.497640Z", "host": "ingest2", "exit": 0, "milliseconds": 535.2854579687119}
+{"kind": "wifi", "utc": "2026-12-05T01:39:10.965150Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:39:15.968783Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:39:20.973351Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:39:25.973623Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:39:30.976814Z", "interface": "en0", "active": true}
+{"kind": "ssh", "utc": "2026-12-05T01:39:31.668825Z", "host": "postgres", "exit": 0, "milliseconds": 687.6312079839408}
+{"kind": "wifi", "utc": "2026-12-05T01:39:35.979508Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:39:40.985154Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:39:45.985321Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:39:50.992631Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:39:55.992246Z", "interface": "en0", "active": true}
+{"kind": "ssh", "utc": "2026-12-05T01:39:56.364322Z", "host": "processing", "exit": 0, "milliseconds": 369.39341702964157}
+{"kind": "wifi", "utc": "2026-12-05T01:40:01.001789Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:40:06.003879Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:40:11.010941Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:40:16.017163Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:40:21.016457Z", "interface": "en0", "active": true}
+{"kind": "ssh", "utc": "2026-12-05T01:40:21.582311Z", "host": "ingest1", "exit": 0, "milliseconds": 563.0766251124442}
+{"kind": "wifi", "utc": "2026-12-05T01:40:26.024192Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:40:31.029813Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:40:36.035577Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:40:41.036461Z", "interface": "en0", "active": true}
+{"kind": "wifi", "utc": "2026-12-05T01:40:46.035703Z", "interface": "en0", "active": true}
+{"kind": "ssh", "utc": "2026-12-05T01:40:46.647041Z", "host": "ingest2", "exit": 0, "milliseconds": 608.0079169478267}

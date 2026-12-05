@@ -1,0 +1,8 @@
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+UTC 2026-12-04T23:52:59.023248+00:00 active consumer PID 34133
+SKITRAK_BATCH_MODE=MIXED
+SKITRAK_BATCH_SIZE=100
+SKITRAK_FLUSH_MS=100
+PASS live process uses selected local batch settings

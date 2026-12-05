@@ -1,0 +1,24 @@
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+name	consumers
+resort.5	0
+resort.4	0
+resort.9	0
+resort.1	0
+resort.7	0
+resort.3	0
+resort.2	0
+resort.8	0
+resort.6	0
+resort.10	0
+name	type
+	direct
+amq.direct	direct
+amq.fanout	fanout
+amq.headers	headers
+amq.match	headers
+amq.rabbitmq.trace	topic
+amq.topic	topic
+skitrak.exchange	topic
+skitrak.leaderboard.updates	topic

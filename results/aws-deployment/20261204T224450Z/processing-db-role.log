@@ -1,0 +1,24 @@
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+  current_user  | current_database | ssl | version |         cipher         
+----------------+------------------+-----+---------+------------------------
+ skitrak_writer | skitrak          | t   | TLSv1.3 | TLS_AES_256_GCM_SHA384
+(1 row)
+
+BEGIN
+ generation 
+------------
+          0
+(1 row)
+
+DO
+ROLLBACK
+PASS writer acquired fence, wrote swipe and updated probe in rolled-back transaction
+PASS non-TLS attempt rejected by PostgreSQL

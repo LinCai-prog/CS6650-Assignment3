@@ -1,0 +1,63 @@
+{
+  "startTime": "2026-12-04T23:22:35.181781Z",
+  "endTime": "2026-12-04T23:22:39.637661Z",
+  "bucket": "second",
+  "resortId": "1",
+  "dayId": "23",
+  "limit": 100,
+  "skierStats": {
+    "skierId": "900023",
+    "consistency": "committed",
+    "totalRuns": 1,
+    "totalVertical": 167,
+    "perResortDay": [
+      {
+        "resortId": "1",
+        "dayId": "23",
+        "totalRuns": 1,
+        "totalVertical": 167,
+        "favoriteLift": 1
+      }
+    ]
+  },
+  "resortLeaderboard": [
+    {
+      "skierId": "900023",
+      "totalVertical": 167
+    }
+  ],
+  "visitedResorts": [
+    {
+      "resortId": "1",
+      "lastActivity": "2026-12-04T23:22:37.282418Z"
+    }
+  ],
+  "activeSkierCount": 1,
+  "swipeRate": [
+    {
+      "bucketStart": "2026-12-04T23:22:37Z",
+      "swipeCount": 1
+    }
+  ],
+  "persistedSwipes": 1,
+  "topSkiers": [
+    {
+      "skierId": "900023",
+      "totalVertical": 167
+    }
+  ],
+  "topResorts": [
+    {
+      "resortId": "1",
+      "swipeCount": 1
+    }
+  ],
+  "skierParticipation": [
+    {
+      "activityDate": "2026-12-04",
+      "resortId": "1",
+      "uniqueSkiers": 1,
+      "swipeCount": 1
+    }
+  ]
+}

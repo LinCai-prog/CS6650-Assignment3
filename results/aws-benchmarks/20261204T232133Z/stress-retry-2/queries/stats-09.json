@@ -1,0 +1,274 @@
+{
+  "skierId": "63248",
+  "consistency": "committed",
+  "totalRuns": 67,
+  "totalVertical": 15552,
+  "perResortDay": [
+    {
+      "resortId": "1",
+      "dayId": "40",
+      "totalRuns": 2,
+      "totalVertical": 337,
+      "favoriteLift": 21
+    },
+    {
+      "resortId": "1",
+      "dayId": "45",
+      "totalRuns": 2,
+      "totalVertical": 525,
+      "favoriteLift": 3
+    },
+    {
+      "resortId": "1",
+      "dayId": "46",
+      "totalRuns": 1,
+      "totalVertical": 74,
+      "favoriteLift": 2
+    },
+    {
+      "resortId": "10",
+      "dayId": "40",
+      "totalRuns": 1,
+      "totalVertical": 397,
+      "favoriteLift": 6
+    },
+    {
+      "resortId": "10",
+      "dayId": "42",
+      "totalRuns": 3,
+      "totalVertical": 952,
+      "favoriteLift": 12
+    },
+    {
+      "resortId": "10",
+      "dayId": "43",
+      "totalRuns": 1,
+      "totalVertical": 204,
+      "favoriteLift": 11
+    },
+    {
+      "resortId": "10",
+      "dayId": "44",
+      "totalRuns": 2,
+      "totalVertical": 761,
+      "favoriteLift": 6
+    },
+    {
+      "resortId": "10",
+      "dayId": "46",
+      "totalRuns": 3,
+      "totalVertical": 601,
+      "favoriteLift": 23
+    },
+    {
+      "resortId": "2",
+      "dayId": "40",
+      "totalRuns": 1,
+      "totalVertical": 99,
+      "favoriteLift": 30
+    },
+    {
+      "resortId": "2",
+      "dayId": "41",
+      "totalRuns": 1,
+      "totalVertical": 383,
+      "favoriteLift": 5
+    },
+    {
+      "resortId": "2",
+      "dayId": "42",
+      "totalRuns": 3,
+      "totalVertical": 386,
+      "favoriteLift": 7
+    },
+    {
+      "resortId": "2",
+      "dayId": "43",
+      "totalRuns": 2,
+      "totalVertical": 536,
+      "favoriteLift": 21
+    },
+    {
+      "resortId": "2",
+      "dayId": "45",
+      "totalRuns": 1,
+      "totalVertical": 357,
+      "favoriteLift": 16
+    },
+    {
+      "resortId": "2",
+      "dayId": "46",
+      "totalRuns": 3,
+      "totalVertical": 931,
+      "favoriteLift": 25
+    },
+    {
+      "resortId": "3",
+      "dayId": "41",
+      "totalRuns": 1,
+      "totalVertical": 222,
+      "favoriteLift": 13
+    },
+    {
+      "resortId": "3",
+      "dayId": "45",
+      "totalRuns": 1,
+      "totalVertical": 104,
+      "favoriteLift": 14
+    },
+    {
+      "resortId": "4",
+      "dayId": "42",
+      "totalRuns": 3,
+      "totalVertical": 846,
+      "favoriteLift": 9
+    },
+    {
+      "resortId": "4",
+      "dayId": "45",
+      "totalRuns": 1,
+      "totalVertical": 103,
+      "favoriteLift": 38
+    },
+    {
+      "resortId": "4",
+      "dayId": "46",
+      "totalRuns": 4,
+      "totalVertical": 733,
+      "favoriteLift": 8
+    },
+    {
+      "resortId": "5",
+      "dayId": "41",
+      "totalRuns": 1,
+      "totalVertical": 99,
+      "favoriteLift": 30
+    },
+    {
+      "resortId": "5",
+      "dayId": "42",
+      "totalRuns": 1,
+      "totalVertical": 181,
+      "favoriteLift": 26
+    },
+    {
+      "resortId": "5",
+      "dayId": "43",
+      "totalRuns": 1,
+      "totalVertical": 200,
+      "favoriteLift": 24
+    },
+    {
+      "resortId": "5",
+      "dayId": "46",
+      "totalRuns": 2,
+      "totalVertical": 524,
+      "favoriteLift": 31
+    },
+    {
+      "resortId": "6",
+      "dayId": "41",
+      "totalRuns": 1,
+      "totalVertical": 99,
+      "favoriteLift": 30
+    },
+    {
+      "resortId": "6",
+      "dayId": "42",
+      "totalRuns": 1,
+      "totalVertical": 269,
+      "favoriteLift": 40
+    },
+    {
+      "resortId": "6",
+      "dayId": "45",
+      "totalRuns": 1,
+      "totalVertical": 138,
+      "favoriteLift": 29
+    },
+    {
+      "resortId": "6",
+      "dayId": "46",
+      "totalRuns": 2,
+      "totalVertical": 418,
+      "favoriteLift": 11
+    },
+    {
+      "resortId": "7",
+      "dayId": "41",
+      "totalRuns": 2,
+      "totalVertical": 557,
+      "favoriteLift": 3
+    },
+    {
+      "resortId": "7",
+      "dayId": "43",
+      "totalRuns": 1,
+      "totalVertical": 104,
+      "favoriteLift": 14
+    },
+    {
+      "resortId": "7",
+      "dayId": "46",
+      "totalRuns": 4,
+      "totalVertical": 976,
+      "favoriteLift": 5
+    },
+    {
+      "resortId": "8",
+      "dayId": "40",
+      "totalRuns": 1,
+      "totalVertical": 273,
+      "favoriteLift": 4
+    },
+    {
+      "resortId": "8",
+      "dayId": "42",
+      "totalRuns": 1,
+      "totalVertical": 315,
+      "favoriteLift": 22
+    },
+    {
+      "resortId": "8",
+      "dayId": "43",
+      "totalRuns": 2,
+      "totalVertical": 568,
+      "favoriteLift": 11
+    },
+    {
+      "resortId": "8",
+      "dayId": "46",
+      "totalRuns": 1,
+      "totalVertical": 357,
+      "favoriteLift": 16
+    },
+    {
+      "resortId": "9",
+      "dayId": "42",
+      "totalRuns": 3,
+      "totalVertical": 696,
+      "favoriteLift": 22
+    },
+    {
+      "resortId": "9",
+      "dayId": "43",
+      "totalRuns": 1,
+      "totalVertical": 250,
+      "favoriteLift": 23
+    },
+    {
+      "resortId": "9",
+      "dayId": "45",
+      "totalRuns": 1,
+      "totalVertical": 88,
+      "favoriteLift": 28
+    },
+    {
+      "resortId": "9",
+      "dayId": "46",
+      "totalRuns": 4,
+      "totalVertical": 889,
+      "favoriteLift": 8
+    }
+  ]
+}

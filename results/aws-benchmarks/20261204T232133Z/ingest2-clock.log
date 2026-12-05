@@ -1,0 +1,18 @@
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+2026-12-04T23:37:54.846146175Z
+NTPSynchronized=yes
+Reference ID    : A9FEA97B (169.254.169.123)
+Stratum         : 4
+Ref time (UTC)  : Fri Dec 04 23:37:39 2026
+System time     : 0.000001823 seconds slow of NTP time
+Last offset     : -0.000003757 seconds
+RMS offset      : 0.000003060 seconds
+Frequency       : 4.123 ppm slow
+Residual freq   : -0.005 ppm
+Skew            : 0.095 ppm
+Root delay      : 0.000437305 seconds
+Root dispersion : 0.000259863 seconds
+Update interval : 16.1 seconds
+Leap status     : Normal

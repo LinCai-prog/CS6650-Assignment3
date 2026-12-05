@@ -1,0 +1,6 @@
+{
+  "status": "CANCELLED",
+  "reason": "Restart full preflight after user confirmed stationarity and power",
+  "utc": "2026-12-05T01:32:41.103129+00:00",
+  "senderStarted": false
+}

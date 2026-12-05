@@ -1,0 +1,84 @@
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+HBA candidate written; local administrator rules preserved.
+ pg_reload_conf 
+----------------
+ t
+(1 row)
+
+ line_number |  type   | database  |            user_name            |   address    |  auth_method  
+-------------+---------+-----------+---------------------------------+--------------+---------------
+           2 | hostssl | {skitrak} | {skitrak_writer}                | 172.31.16.7  | scram-sha-256
+           3 | hostssl | {skitrak} | {skitrak_reader}                | 172.31.29.0  | scram-sha-256
+           4 | hostssl | {skitrak} | {skitrak_reader}                | 172.31.45.39 | scram-sha-256
+           5 | host    | {skitrak} | {skitrak_writer,skitrak_reader} | 0.0.0.0      | reject
+           6 | host    | {skitrak} | {skitrak_writer,skitrak_reader} | ::           | reject
+(5 rows)
+
+BEGIN
+CREATE SCHEMA
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE TABLE
+INSERT 0 1
+CREATE TABLE
+INSERT 0 1
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+COMMIT
+BEGIN
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+COMMIT
+REVOKE
+BEGIN
+DO
+ROLLBACK
+psql:/opt/cs6650/a3-db/database/smoke-test.sql:103: NOTICE:  PostgreSQL write and query smoke tests passed
+ALTER SYSTEM
+ALTER SYSTEM
+ALTER SYSTEM
+ALTER SYSTEM
+CREATE EXTENSION
+           name           |      setting       | unit 
+--------------------------+--------------------+------
+ deadlock_timeout         | 200                | ms
+ fsync                    | on                 | 
+ log_lock_waits           | on                 | 
+ shared_preload_libraries | pg_stat_statements | 
+ ssl                      | on                 | 
+ synchronous_commit       | on                 | 
+ track_io_timing          | on                 | 
+(7 rows)
+
+      extname       | extversion 
+--------------------+------------
+ pg_stat_statements | 1.11
+(1 row)
+
+ observed_statements 
+---------------------
+                   3
+(1 row)
+
+ writer_exec | reader_exec | reader_can_modify | reader_stats 
+-------------+-------------+-------------------+--------------
+ t           | f           | f                 | t
+(1 row)
+

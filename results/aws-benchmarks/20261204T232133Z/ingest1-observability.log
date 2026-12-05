@@ -1,0 +1,17 @@
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+2026-12-05T00:21:34Z
+        <Valve className="org.apache.catalina.valves.AccessLogValve" directory="logs"
+               prefix="localhost_access_log" suffix=".txt"
+               pattern="%h %l %u %t &quot;%r&quot; %s %b" />
+
+    <Connector port="8080" address="172.31.29.0" protocol="HTTP/1.1"
+               connectionTimeout="20000"
+               redirectPort="8443"
+               maxParameterCount="1000"
+localhost_access_log.2026-12-04.txt 85826425 bytes
+localhost_access_log.2026-12-05.txt 53190405 bytes
+VmRSS:	  255444 kB
+Threads:	86
+OS threads with Tomcat connector-name prefix 50

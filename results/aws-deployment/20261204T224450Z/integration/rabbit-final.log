@@ -1,0 +1,100 @@
+2026-12-04 22:49:28.078122+00:00 [info] <0.946.0> Prometheus metrics: HTTP (non-TLS) listener started on port 15692[0m
+2026-12-04 22:49:28.085924+00:00 [info] <0.974.0> Management plugin: HTTP (non-TLS) listener started on port 15672[0m
+2026-12-04 22:49:28.086353+00:00 [info] <0.1002.0> Statistics database started.[0m
+2026-12-04 22:49:28.086528+00:00 [info] <0.1001.0> Starting worker pool 'management_worker_pool' with 3 processes in it[0m
+2026-12-04 22:49:28.087072+00:00 [info] <0.890.0> Ready to start client connection listeners[0m
+2026-12-04 22:49:28.089351+00:00 [info] <0.1026.0> started TCP listener on [::]:5672[0m
+ completed with 4 plugins.
+2026-12-04 22:49:28.227781+00:00 [info] <0.890.0> Server startup complete; 4 plugins started.[0m
+2026-12-04 22:49:28.227781+00:00 [info] <0.890.0>  * rabbitmq_management[0m
+2026-12-04 22:49:28.227781+00:00 [info] <0.890.0>  * rabbitmq_prometheus[0m
+2026-12-04 22:49:28.227781+00:00 [info] <0.890.0>  * rabbitmq_management_agent[0m
+2026-12-04 22:49:28.227781+00:00 [info] <0.890.0>  * rabbitmq_web_dispatch[0m
+2026-12-04 22:49:28.407652+00:00 [info] <0.10.0> Time to start RabbitMQ: 5022 ms[0m
+2026-12-04 22:52:12.401475+00:00 [info] <0.1068.0> accepting AMQP connection 172.31.29.0:36046 -> 172.17.0.2:5672[0m
+2026-12-04 22:52:12.505015+00:00 [info] <0.1068.0> connection 172.31.29.0:36046 -> 172.17.0.2:5672 has a client-provided name: skitrak-ingest-leaderboard[0m
+2026-12-04 22:52:12.505303+00:00 [info] <0.1068.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:52:12.517546+00:00 [info] <0.1068.0> connection 172.31.29.0:36046 -> 172.17.0.2:5672 - skitrak-ingest-leaderboard: user 'skitrak' authenticated and granted access to vhost 'skitrak-a3'[0m
+2026-12-04 22:52:12.556258+00:00 [info] <0.1076.0> accepting AMQP connection 172.31.45.39:37440 -> 172.17.0.2:5672[0m
+[38;5;160m2026-12-04 22:52:12.618642+00:00 [error] <0.1088.0> Channel error on connection <0.1068.0> (172.31.29.0:36046 -> 172.17.0.2:5672, vhost: 'skitrak-a3', user: 'skitrak'), channel 2:[0m
+[38;5;160m2026-12-04 22:52:12.618642+00:00 [error] <0.1088.0> operation queue.declare caused a channel exception not_found: no queue 'skitrak.leaderboard.snapshots' in vhost 'skitrak-a3'[0m
+2026-12-04 22:52:12.620614+00:00 [info] <0.1093.0> accepting AMQP connection 172.31.29.0:36062 -> 172.17.0.2:5672[0m
+2026-12-04 22:52:12.625409+00:00 [info] <0.1093.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:52:12.626870+00:00 [info] <0.1093.0> connection 172.31.29.0:36062 -> 172.17.0.2:5672: user 'skitrak' authenticated and granted access to vhost 'skitrak-a3'[0m
+2026-12-04 22:52:12.630749+00:00 [info] <0.1068.0> closing AMQP connection (172.31.29.0:36046 -> 172.17.0.2:5672 - skitrak-ingest-leaderboard, vhost: 'skitrak-a3', user: 'skitrak', duration: '274ms')[0m
+2026-12-04 22:52:12.662735+00:00 [info] <0.1076.0> connection 172.31.45.39:37440 -> 172.17.0.2:5672 has a client-provided name: skitrak-ingest-leaderboard[0m
+2026-12-04 22:52:12.662957+00:00 [info] <0.1076.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:52:12.673896+00:00 [info] <0.1076.0> connection 172.31.45.39:37440 -> 172.17.0.2:5672 - skitrak-ingest-leaderboard: user 'skitrak' authenticated and granted access to vhost 'skitrak-a3'[0m
+[38;5;160m2026-12-04 22:52:12.769677+00:00 [error] <0.1149.0> Channel error on connection <0.1076.0> (172.31.45.39:37440 -> 172.17.0.2:5672, vhost: 'skitrak-a3', user: 'skitrak'), channel 2:[0m
+[38;5;160m2026-12-04 22:52:12.769677+00:00 [error] <0.1149.0> operation queue.declare caused a channel exception not_found: no queue 'skitrak.leaderboard.snapshots' in vhost 'skitrak-a3'[0m
+2026-12-04 22:52:12.786757+00:00 [info] <0.1076.0> closing AMQP connection (172.31.45.39:37440 -> 172.17.0.2:5672 - skitrak-ingest-leaderboard, vhost: 'skitrak-a3', user: 'skitrak', duration: '251ms')[0m
+2026-12-04 22:52:12.809059+00:00 [info] <0.1252.0> accepting AMQP connection 172.31.45.39:37448 -> 172.17.0.2:5672[0m
+2026-12-04 22:52:12.811839+00:00 [info] <0.1252.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:52:12.813715+00:00 [info] <0.1252.0> connection 172.31.45.39:37448 -> 172.17.0.2:5672: user 'skitrak' authenticated and granted access to vhost 'skitrak-a3'[0m
+2026-12-04 22:52:15.633167+00:00 [info] <0.1374.0> accepting AMQP connection 172.31.29.0:36066 -> 172.17.0.2:5672[0m
+2026-12-04 22:52:15.636523+00:00 [info] <0.1374.0> connection 172.31.29.0:36066 -> 172.17.0.2:5672 has a client-provided name: skitrak-ingest-leaderboard[0m
+2026-12-04 22:52:15.636816+00:00 [info] <0.1374.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:52:15.638608+00:00 [info] <0.1374.0> connection 172.31.29.0:36066 -> 172.17.0.2:5672 - skitrak-ingest-leaderboard: user 'skitrak' authenticated and granted access to vhost 'skitrak-a3'[0m
+[38;5;160m2026-12-04 22:52:15.653766+00:00 [error] <0.1389.0> Channel error on connection <0.1374.0> (172.31.29.0:36066 -> 172.17.0.2:5672, vhost: 'skitrak-a3', user: 'skitrak'), channel 2:[0m
+[38;5;160m2026-12-04 22:52:15.653766+00:00 [error] <0.1389.0> operation queue.declare caused a channel exception not_found: no queue 'skitrak.leaderboard.snapshots' in vhost 'skitrak-a3'[0m
+2026-12-04 22:52:15.658862+00:00 [info] <0.1374.0> closing AMQP connection (172.31.29.0:36066 -> 172.17.0.2:5672 - skitrak-ingest-leaderboard, vhost: 'skitrak-a3', user: 'skitrak', duration: '25ms')[0m
+2026-12-04 22:52:15.790228+00:00 [info] <0.1402.0> accepting AMQP connection 172.31.45.39:37454 -> 172.17.0.2:5672[0m
+2026-12-04 22:52:15.793944+00:00 [info] <0.1402.0> connection 172.31.45.39:37454 -> 172.17.0.2:5672 has a client-provided name: skitrak-ingest-leaderboard[0m
+2026-12-04 22:52:15.794145+00:00 [info] <0.1402.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:52:15.796323+00:00 [info] <0.1402.0> connection 172.31.45.39:37454 -> 172.17.0.2:5672 - skitrak-ingest-leaderboard: user 'skitrak' authenticated and granted access to vhost 'skitrak-a3'[0m
+[38;5;160m2026-12-04 22:52:15.813903+00:00 [error] <0.1417.0> Channel error on connection <0.1402.0> (172.31.45.39:37454 -> 172.17.0.2:5672, vhost: 'skitrak-a3', user: 'skitrak'), channel 2:[0m
+[38;5;160m2026-12-04 22:52:15.813903+00:00 [error] <0.1417.0> operation queue.declare caused a channel exception not_found: no queue 'skitrak.leaderboard.snapshots' in vhost 'skitrak-a3'[0m
+2026-12-04 22:52:15.820898+00:00 [info] <0.1402.0> closing AMQP connection (172.31.45.39:37454 -> 172.17.0.2:5672 - skitrak-ingest-leaderboard, vhost: 'skitrak-a3', user: 'skitrak', duration: '30ms')[0m
+2026-12-04 22:52:17.720629+00:00 [info] <0.1424.0> accepting AMQP connection 172.31.16.7:33300 -> 172.17.0.2:5672[0m
+2026-12-04 22:52:17.839580+00:00 [info] <0.1424.0> connection 172.31.16.7:33300 -> 172.17.0.2:5672 has a client-provided name: skitrak-consumer-v3[0m
+2026-12-04 22:52:17.839781+00:00 [info] <0.1424.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:52:17.852991+00:00 [info] <0.1424.0> connection 172.31.16.7:33300 -> 172.17.0.2:5672 - skitrak-consumer-v3: user 'skitrak' authenticated and granted access to vhost 'skitrak-a3'[0m
+2026-12-04 22:52:18.661104+00:00 [info] <0.1479.0> accepting AMQP connection 172.31.29.0:36074 -> 172.17.0.2:5672[0m
+2026-12-04 22:52:18.663377+00:00 [info] <0.1479.0> connection 172.31.29.0:36074 -> 172.17.0.2:5672 has a client-provided name: skitrak-ingest-leaderboard[0m
+2026-12-04 22:52:18.664024+00:00 [info] <0.1479.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:52:18.665676+00:00 [info] <0.1479.0> connection 172.31.29.0:36074 -> 172.17.0.2:5672 - skitrak-ingest-leaderboard: user 'skitrak' authenticated and granted access to vhost 'skitrak-a3'[0m
+2026-12-04 22:52:18.824152+00:00 [info] <0.1501.0> accepting AMQP connection 172.31.45.39:37468 -> 172.17.0.2:5672[0m
+2026-12-04 22:52:18.827294+00:00 [info] <0.1501.0> connection 172.31.45.39:37468 -> 172.17.0.2:5672 has a client-provided name: skitrak-ingest-leaderboard[0m
+2026-12-04 22:52:18.827546+00:00 [info] <0.1501.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:52:18.829234+00:00 [info] <0.1501.0> connection 172.31.45.39:37468 -> 172.17.0.2:5672 - skitrak-ingest-leaderboard: user 'skitrak' authenticated and granted access to vhost 'skitrak-a3'[0m
+2026-12-04 22:54:42.681859+00:00 [info] <0.1534.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:46.514955+00:00 [info] <0.1542.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:46.969456+00:00 [info] <0.1424.0> closing AMQP connection (172.31.16.7:33300 -> 172.17.0.2:5672 - skitrak-consumer-v3, vhost: 'skitrak-a3', user: 'skitrak', duration: '2M, 29s')[0m
+2026-12-04 22:54:47.127638+00:00 [info] <0.1558.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:47.423807+00:00 [info] <0.1561.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:47.715048+00:00 [info] <0.1564.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:48.013143+00:00 [info] <0.1567.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:48.309715+00:00 [info] <0.1570.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:48.606837+00:00 [info] <0.1573.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:48.901985+00:00 [info] <0.1576.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:49.202868+00:00 [info] <0.1579.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:49.498088+00:00 [info] <0.1582.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:49.790618+00:00 [info] <0.1585.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:50.088542+00:00 [info] <0.1588.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:50.384152+00:00 [info] <0.1591.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:50.682193+00:00 [info] <0.1594.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:50.975378+00:00 [info] <0.1597.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:51.273141+00:00 [info] <0.1600.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:51.573118+00:00 [info] <0.1603.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:51.871972+00:00 [info] <0.1606.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:52.165919+00:00 [info] <0.1609.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:52.468305+00:00 [info] <0.1612.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:52.770857+00:00 [info] <0.1615.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:53.067619+00:00 [info] <0.1618.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:53.364560+00:00 [info] <0.1621.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:53.415109+00:00 [info] <0.1624.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:55.135325+00:00 [info] <0.1629.0> accepting AMQP connection 172.31.16.7:60434 -> 172.17.0.2:5672[0m
+2026-12-04 22:54:55.209346+00:00 [info] <0.1629.0> connection 172.31.16.7:60434 -> 172.17.0.2:5672 has a client-provided name: skitrak-consumer-v3[0m
+2026-12-04 22:54:55.209551+00:00 [info] <0.1629.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:55.222687+00:00 [info] <0.1629.0> connection 172.31.16.7:60434 -> 172.17.0.2:5672 - skitrak-consumer-v3: user 'skitrak' authenticated and granted access to vhost 'skitrak-a3'[0m
+2026-12-04 22:54:57.713373+00:00 [info] <0.1683.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:58.013059+00:00 [info] <0.1686.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:54:58.307929+00:00 [info] <0.1689.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:55:10.725631+00:00 [info] <0.1692.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:55:13.644004+00:00 [info] <0.1695.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:55:47.382742+00:00 [info] <0.1703.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:55:47.684006+00:00 [info] <0.1706.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:55:47.984328+00:00 [info] <0.1709.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:55:48.286112+00:00 [info] <0.1712.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:55:49.412537+00:00 [info] <0.1715.0> User 'skitrak' authenticated successfully[0m
+2026-12-04 22:55:50.571503+00:00 [info] <0.1718.0> User 'skitrak' authenticated successfully[0m

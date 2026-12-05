@@ -1,0 +1,13 @@
+route,status,latencyMs,verified
+stats,200,109.752167,True
+stats,200,36.251833,True
+stats,200,40.157167,True
+stats,200,38.77,True
+stats,200,35.919292,True
+stats,200,45.110792,True
+stats,200,37.157542,True
+stats,200,36.202792,True
+stats,200,40.75125,True
+stats,200,44.282209,True
+metrics,200,462.388667,True
+metrics,200,455.076958,True

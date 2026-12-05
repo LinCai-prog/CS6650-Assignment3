@@ -1,0 +1,146 @@
+[
+  {
+    "timestamp": "2026-12-04 17:49:49.464310-0800",
+    "subsystem": "com.apple.WiFiManager",
+    "eventLabels": [
+      "disassociated"
+    ],
+    "mentionsActiveInterface": false
+  },
+  {
+    "timestamp": "2026-12-04 17:49:49.464968-0800",
+    "subsystem": "com.apple.WiFiManager",
+    "eventLabels": [
+      "disassociated"
+    ],
+    "mentionsActiveInterface": false
+  },
+  {
+    "timestamp": "2026-12-04 17:49:49.465440-0800",
+    "subsystem": "com.apple.WiFiManager",
+    "eventLabels": [
+      "disassociated"
+    ],
+    "mentionsActiveInterface": false
+  },
+  {
+    "timestamp": "2026-12-04 17:49:49.466153-0800",
+    "subsystem": "com.apple.WiFiManager",
+    "eventLabels": [
+      "disassociated"
+    ],
+    "mentionsActiveInterface": false
+  },
+  {
+    "timestamp": "2026-12-04 17:49:49.467451-0800",
+    "subsystem": "com.apple.WiFiManager",
+    "eventLabels": [
+      "disassociated"
+    ],
+    "mentionsActiveInterface": false
+  },
+  {
+    "timestamp": "2026-12-04 17:49:49.468651-0800",
+    "subsystem": "com.apple.WiFiManager",
+    "eventLabels": [
+      "disassociated"
+    ],
+    "mentionsActiveInterface": false
+  },
+  {
+    "timestamp": "2026-12-04 17:49:49.471426-0800",
+    "subsystem": "com.apple.WiFiManager",
+    "eventLabels": [
+      "disassociated"
+    ],
+    "mentionsActiveInterface": false
+  },
+  {
+    "timestamp": "2026-12-04 17:49:49.474196-0800",
+    "subsystem": "com.apple.WiFiManager",
+    "eventLabels": [
+      "disassociated"
+    ],
+    "mentionsActiveInterface": false
+  },
+  {
+    "timestamp": "2026-12-04 17:49:49.475102-0800",
+    "subsystem": "com.apple.WiFiManager",
+    "eventLabels": [
+      "disassociated"
+    ],
+    "mentionsActiveInterface": false
+  },
+  {
+    "timestamp": "2026-12-04 17:57:51.017146-0800",
+    "subsystem": "com.apple.WiFiManager",
+    "eventLabels": [
+      "disassociated"
+    ],
+    "mentionsActiveInterface": false
+  },
+  {
+    "timestamp": "2026-12-04 17:57:51.018115-0800",
+    "subsystem": "com.apple.WiFiManager",
+    "eventLabels": [
+      "disassociated"
+    ],
+    "mentionsActiveInterface": false
+  },
+  {
+    "timestamp": "2026-12-04 17:57:51.018400-0800",
+    "subsystem": "com.apple.WiFiManager",
+    "eventLabels": [
+      "disassociated"
+    ],
+    "mentionsActiveInterface": false
+  },
+  {
+    "timestamp": "2026-12-04 17:57:51.018993-0800",
+    "subsystem": "com.apple.WiFiManager",
+    "eventLabels": [
+      "disassociated"
+    ],
+    "mentionsActiveInterface": false
+  },
+  {
+    "timestamp": "2026-12-04 17:57:51.020681-0800",
+    "subsystem": "com.apple.WiFiManager",
+    "eventLabels": [
+      "disassociated"
+    ],
+    "mentionsActiveInterface": false
+  },
+  {
+    "timestamp": "2026-12-04 17:57:51.021793-0800",
+    "subsystem": "com.apple.WiFiManager",
+    "eventLabels": [
+      "disassociated"
+    ],
+    "mentionsActiveInterface": false
+  },
+  {
+    "timestamp": "2026-12-04 17:57:51.022862-0800",
+    "subsystem": "com.apple.WiFiManager",
+    "eventLabels": [
+      "disassociated"
+    ],
+    "mentionsActiveInterface": false
+  },
+  {
+    "timestamp": "2026-12-04 17:57:51.024738-0800",
+    "subsystem": "com.apple.WiFiManager",
+    "eventLabels": [
+      "disassociated"
+    ],
+    "mentionsActiveInterface": false
+  },
+  {
+    "timestamp": "2026-12-04 17:57:51.025575-0800",
+    "subsystem": "com.apple.WiFiManager",
+    "eventLabels": [
+      "disassociated"
+    ],
+    "mentionsActiveInterface": false
+  }
+]

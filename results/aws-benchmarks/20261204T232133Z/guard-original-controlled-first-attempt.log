@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/Users/lincai/Desktop/CS6650/Assignment3/results/aws-benchmarks/20261204T232133Z/test-guard-freshness.py", line 122, in <module>
+    main()
+    ~~~~^^
+  File "/Users/lincai/Desktop/CS6650/Assignment3/results/aws-benchmarks/20261204T232133Z/test-guard-freshness.py", line 118, in main
+    job.result()
+    ~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/Users/lincai/Desktop/CS6650/Assignment3/results/aws-benchmarks/20261204T232133Z/test-guard-freshness.py", line 52, in test
+    eventually(destination.exists)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lincai/Desktop/CS6650/Assignment3/results/aws-benchmarks/20261204T232133Z/test-guard-freshness.py", line 23, in eventually
+    raise AssertionError("expected condition was not reached")
+AssertionError: expected condition was not reached

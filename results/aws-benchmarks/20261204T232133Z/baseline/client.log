@@ -1,0 +1,53 @@
+========== CS6650 LOAD TEST ==========
+Mode: full
+Target RPS: 600
+Warmup Target RPS: 300
+Warmup Threads: 32
+Main Threads: 96
+Expected Requests: 500000
+HTTP Endpoint: http://cs6650-a3-alb-1711730961.us-west-2.elb.amazonaws.com/server-v2
+WebSocket Endpoint: ws://cs6650-a3-alb-1711730961.us-west-2.elb.amazonaws.com/server-v2/leaderboard
+WebSocket Drain Period: 30 seconds
+Waiting for all WebSocket subscriptions...
+Resort 10 WebSocket connected in 1097.40 ms
+Resort 5 WebSocket connected in 1099.82 ms
+Resort 4 WebSocket connected in 1100.13 ms
+Resort 8 WebSocket connected in 1098.55 ms
+Resort 3 WebSocket connected in 1100.48 ms
+Resort 6 WebSocket connected in 1099.54 ms
+Resort 9 WebSocket connected in 1098.01 ms
+Resort 1 WebSocket connected in 1110.87 ms
+Resort 2 WebSocket connected in 1100.68 ms
+Resort 7 WebSocket connected in 1098.97 ms
+Resort 10 Day 40 subscribed successfully
+Resort 3 Day 40 subscribed successfully
+Resort 4 Day 40 subscribed successfully
+Resort 5 Day 40 subscribed successfully
+Resort 7 Day 40 subscribed successfully
+Resort 1 Day 40 subscribed successfully
+Resort 2 Day 40 subscribed successfully
+Resort 6 Day 40 subscribed successfully
+All WebSocket subscriptions confirmed.
+
+========== WARMUP PHASE ==========
+Resort 9 Day 40 subscribed successfully
+Resort 8 Day 40 subscribed successfully
+Finished generating 32000 events.
+Generated Events: 32000
+Phase worker timeout: 3600 seconds
+Phase completed successfully.
+
+----- WARMUP RESULTS -----
+Expected Requests: 32000
+Completed Requests: 32000
+Successful Swipes: 32000
+Failed Swipes: 0
+Runtime: 107.67 seconds
+Throughput: 297.19 req/sec
+
+========== MAIN PHASE ==========
+Finished generating 468000 events.
+Generated Events: 468000
+Phase worker timeout: 3600 seconds
+Queue samples went stale; stopping the client
+CSV saved: swipe_metrics_full_partial.csv (489678 records)

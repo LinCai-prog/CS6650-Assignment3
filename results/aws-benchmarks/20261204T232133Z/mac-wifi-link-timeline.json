@@ -1,0 +1,228 @@
+[
+  {
+    "second": "2026-12-04 17:11:29",
+    "tags": [
+      "link_up"
+    ],
+    "mentions_en0": true,
+    "count": 1
+  },
+  {
+    "second": "2026-12-04 17:11:34",
+    "tags": [
+      "disassociated"
+    ],
+    "mentions_en0": false,
+    "count": 3
+  },
+  {
+    "second": "2026-12-04 17:11:34",
+    "tags": [
+      "link_down"
+    ],
+    "mentions_en0": false,
+    "count": 1
+  },
+  {
+    "second": "2026-12-04 17:11:37",
+    "tags": [
+      "disassociated"
+    ],
+    "mentions_en0": false,
+    "count": 1
+  },
+  {
+    "second": "2026-12-04 17:11:37",
+    "tags": [
+      "link_down"
+    ],
+    "mentions_en0": false,
+    "count": 10
+  },
+  {
+    "second": "2026-12-04 17:11:38",
+    "tags": [
+      "disassociated"
+    ],
+    "mentions_en0": false,
+    "count": 8
+  },
+  {
+    "second": "2026-12-04 17:11:38",
+    "tags": [
+      "link_down"
+    ],
+    "mentions_en0": false,
+    "count": 15
+  },
+  {
+    "second": "2026-12-04 17:11:38",
+    "tags": [
+      "link_down",
+      "disassociated"
+    ],
+    "mentions_en0": false,
+    "count": 1
+  },
+  {
+    "second": "2026-12-04 17:11:38",
+    "tags": [
+      "link_up"
+    ],
+    "mentions_en0": true,
+    "count": 1
+  },
+  {
+    "second": "2026-12-04 17:11:41",
+    "tags": [
+      "disassociated"
+    ],
+    "mentions_en0": false,
+    "count": 15
+  },
+  {
+    "second": "2026-12-04 17:11:41",
+    "tags": [
+      "link_up"
+    ],
+    "mentions_en0": true,
+    "count": 2
+  },
+  {
+    "second": "2026-12-04 17:11:41",
+    "tags": [
+      "link_down"
+    ],
+    "mentions_en0": false,
+    "count": 4
+  },
+  {
+    "second": "2026-12-04 17:11:42",
+    "tags": [
+      "link_down"
+    ],
+    "mentions_en0": false,
+    "count": 13
+  },
+  {
+    "second": "2026-12-04 17:11:42",
+    "tags": [
+      "link_up"
+    ],
+    "mentions_en0": true,
+    "count": 8
+  },
+  {
+    "second": "2026-12-04 17:11:42",
+    "tags": [
+      "disassociated"
+    ],
+    "mentions_en0": false,
+    "count": 7
+  },
+  {
+    "second": "2026-12-04 17:11:42",
+    "tags": [
+      "roam"
+    ],
+    "mentions_en0": false,
+    "count": 9
+  },
+  {
+    "second": "2026-12-04 17:11:42",
+    "tags": [
+      "roam"
+    ],
+    "mentions_en0": true,
+    "count": 1
+  },
+  {
+    "second": "2026-12-04 17:11:43",
+    "tags": [
+      "link_up"
+    ],
+    "mentions_en0": true,
+    "count": 2
+  },
+  {
+    "second": "2026-12-04 17:11:43",
+    "tags": [
+      "roam"
+    ],
+    "mentions_en0": false,
+    "count": 18
+  },
+  {
+    "second": "2026-12-04 17:11:43",
+    "tags": [
+      "roam"
+    ],
+    "mentions_en0": true,
+    "count": 2
+  },
+  {
+    "second": "2026-12-04 17:11:43",
+    "tags": [
+      "disassociated"
+    ],
+    "mentions_en0": false,
+    "count": 2
+  },
+  {
+    "second": "2026-12-04 17:11:43",
+    "tags": [
+      "link_down",
+      "disassociated"
+    ],
+    "mentions_en0": false,
+    "count": 1
+  },
+  {
+    "second": "2026-12-04 17:11:43",
+    "tags": [
+      "link_down"
+    ],
+    "mentions_en0": false,
+    "count": 1
+  },
+  {
+    "second": "2026-12-04 17:11:47",
+    "tags": [
+      "link_up"
+    ],
+    "mentions_en0": true,
+    "count": 2
+  },
+  {
+    "second": "2026-12-04 17:11:47",
+    "tags": [
+      "disassociated"
+    ],
+    "mentions_en0": false,
+    "count": 3
+  },
+  {
+    "second": "2026-12-04 17:11:51",
+    "tags": [
+      "link_up"
+    ],
+    "mentions_en0": true,
+    "count": 3
+  },
+  {
+    "second": "2026-12-04 17:11:51",
+    "tags": [
+      "disassociated"
+    ],
+    "mentions_en0": false,
+    "count": 10
+  },
+  {
+    "second": "2026-12-04 17:11:51",
+    "tags": [
+      "link_down"
+    ],
+    "mentions_en0": false,
+    "count": 1
+  }
+]

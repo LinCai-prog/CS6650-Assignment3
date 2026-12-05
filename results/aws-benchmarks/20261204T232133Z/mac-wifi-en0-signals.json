@@ -1,0 +1,30 @@
+[
+  {
+    "second": "2026-12-04 17:11:37",
+    "tags": [
+      "associated"
+    ],
+    "lines": 1
+  },
+  {
+    "second": "2026-12-04 17:11:42",
+    "tags": [
+      "roam"
+    ],
+    "lines": 1
+  },
+  {
+    "second": "2026-12-04 17:11:43",
+    "tags": [
+      "associated"
+    ],
+    "lines": 1
+  },
+  {
+    "second": "2026-12-04 17:11:43",
+    "tags": [
+      "roam"
+    ],
+    "lines": 2
+  }
+]

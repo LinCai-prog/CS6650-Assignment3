@@ -1,0 +1,7 @@
+{
+  "detectedUtc": "2026-12-04T23:48:00.199515+00:00",
+  "lastFreshBrokerUtc": "2026-12-04T23:47:55.112962+00:00",
+  "lastSeenBrokerUtc": "2026-12-04T23:47:55.112962+00:00",
+  "monotonicSecondsSinceFreshSample": 5.032503916998394,
+  "timeoutSeconds": 5.0
+}

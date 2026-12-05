@@ -1,0 +1,131 @@
+========== CS6650 LOAD TEST ==========
+Mode: full
+Target RPS: 1000
+Warmup Target RPS: 300
+Warmup Threads: 32
+Main Threads: 96
+Expected Requests: 1000000
+HTTP Endpoint: http://cs6650-a3-alb-1711730961.us-west-2.elb.amazonaws.com/server-v2
+WebSocket Endpoint: ws://cs6650-a3-alb-1711730961.us-west-2.elb.amazonaws.com/server-v2/leaderboard
+WebSocket Drain Period: 30 seconds
+Waiting for all WebSocket subscriptions...
+Resort 10 WebSocket connected in 1101.52 ms
+Resort 8 WebSocket connected in 1102.56 ms
+Resort 3 WebSocket connected in 1104.34 ms
+Resort 6 WebSocket connected in 1103.49 ms
+Resort 7 WebSocket connected in 1103.24 ms
+Resort 9 WebSocket connected in 1102.05 ms
+Resort 2 WebSocket connected in 1104.51 ms
+Resort 1 WebSocket connected in 1114.94 ms
+Resort 4 WebSocket connected in 1103.97 ms
+Resort 5 WebSocket connected in 1103.68 ms
+Resort 10 Day 45 subscribed successfully
+Resort 8 Day 45 subscribed successfully
+Resort 3 Day 45 subscribed successfully
+Resort 7 Day 45 subscribed successfully
+Resort 9 Day 45 subscribed successfully
+Resort 6 Day 45 subscribed successfully
+Resort 2 Day 45 subscribed successfully
+Resort 1 Day 45 subscribed successfully
+All WebSocket subscriptions confirmed.
+
+========== WARMUP PHASE ==========
+Resort 4 Day 45 subscribed successfully
+Resort 5 Day 45 subscribed successfully
+Finished generating 32000 events.
+Generated Events: 32000
+Phase worker timeout: 3600 seconds
+Phase completed successfully.
+
+----- WARMUP RESULTS -----
+Expected Requests: 32000
+Completed Requests: 32000
+Successful Swipes: 32000
+Failed Swipes: 0
+Runtime: 113.06 seconds
+Throughput: 283.03 req/sec
+
+========== MAIN PHASE ==========
+Finished generating 968000 events.
+Generated Events: 968000
+Phase worker timeout: 3600 seconds
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Request attempt 1 failed: request timed out
+Queue samples went stale; stopping the client
+CSV saved: swipe_metrics_full_partial.csv (772044 records)

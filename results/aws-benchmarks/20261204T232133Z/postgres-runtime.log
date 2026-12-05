@@ -1,0 +1,35 @@
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+2026-12-04T22:55:44Z
+ip-172-31-24-245.us-west-2.compute.internal
+
+Service sockets
+LISTEN 0      200    172.31.24.245:5432      0.0.0.0:*   
+LISTEN 0      200        127.0.0.1:5432      0.0.0.0:*   
+
+Host memory (MiB)
+               total        used        free      shared  buff/cache   available
+Mem:            7819         228        6922          23         668        7334
+Swap:              0           0           0
+
+Root filesystem
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p1   40G  2.1G   38G   6% /
+
+Host load
+0.11 0.05 0.01 1/136 32152
+MainPID=31395
+MemoryCurrent=70205440
+ActiveState=active
+SubState=running
+ database_size 
+---------------
+ 13 MB
+(1 row)
+
+ recorded_calls | execution_ms | shared_blocks_read | shared_blocks_hit 
+----------------+--------------+--------------------+-------------------
+           1454 |       886.90 |                197 |            206268
+(1 row)
+

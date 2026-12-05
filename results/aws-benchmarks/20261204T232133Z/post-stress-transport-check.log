@@ -1,0 +1,7 @@
+{
+  "queueSamples": 75,
+  "maxLocalWriterGapSeconds": 1.0883435419527814,
+  "httpSamples": 75,
+  "httpFailures": [],
+  "status": "PASS"
+}

@@ -1,0 +1,539 @@
+{
+  "status": "PASS",
+  "workload": "endurance",
+  "targetRps": 743,
+  "day": 42,
+  "verification": {
+    "httpStatus": {
+      "201": 1369400
+    },
+    "accepted": 1369400,
+    "persisted": 1369400,
+    "distinctEventIds": 1369400,
+    "expected": 1369400,
+    "clientExit": 0,
+    "payloadMatch": true,
+    "acceptedSortedSha256": "0ff3594d3b75cb47adee05c7a1e1fd04fc75256798f164534e30dc9837b4d294",
+    "databaseSortedSha256": "0ff3594d3b75cb47adee05c7a1e1fd04fc75256798f164534e30dc9837b4d294",
+    "aggregatesMatch": true,
+    "aggregateRows": 746054,
+    "metricsApiPersisted": 1369400,
+    "phases": {
+      "WARMUP": {
+        "count": 32000,
+        "firstSendMs": 1796428880007,
+        "lastResponseMs": 1796428990981
+      },
+      "MAIN": {
+        "count": 1337400,
+        "firstSendMs": 1796428991362,
+        "lastResponseMs": 1796430839300
+      }
+    },
+    "complete": true
+  },
+  "writePath": {
+    "newCommits": 1369400,
+    "previouslyCommitted": 0,
+    "transactionLatencyUpperMs": {
+      "p50UpperMs": 16.384,
+      "p95UpperMs": 32.768,
+      "p99UpperMs": 32.768
+    },
+    "transactionSamples": 18481,
+    "meanSustainedMainCommitsPerSecond": 723.6843021615388,
+    "intervalCommitRates": {
+      "n": 917,
+      "p50Ms": 740.1402918181764,
+      "p95Ms": 790.7366846840002,
+      "p99Ms": 893.7193361598644,
+      "maxMs": 944.19187256404
+    },
+    "peakResortQueueDepth": 63,
+    "queueSamples": 2016,
+    "maxQueues": {
+      "resort.5": 52,
+      "resort.4": 46,
+      "resort.9": 56,
+      "resort.1": 55,
+      "resort.7": 48,
+      "resort.3": 60,
+      "resort.2": 54,
+      "resort.8": 56,
+      "resort.6": 63,
+      "resort.10": 54
+    },
+    "batchSizes": {
+      "52": 49,
+      "51": 34,
+      "50": 33,
+      "49": 39,
+      "48": 39,
+      "47": 47,
+      "46": 24,
+      "45": 25,
+      "44": 29,
+      "43": 29,
+      "42": 37,
+      "41": 33,
+      "40": 33,
+      "39": 44,
+      "38": 38,
+      "37": 35,
+      "36": 42,
+      "35": 50,
+      "34": 70,
+      "33": 93,
+      "32": 204,
+      "31": 332,
+      "30": 212,
+      "29": 84,
+      "28": 43,
+      "27": 41,
+      "26": 48,
+      "25": 35,
+      "24": 30,
+      "23": 33,
+      "22": 20,
+      "21": 23,
+      "20": 8,
+      "19": 17,
+      "18": 12,
+      "17": 13,
+      "16": 9,
+      "15": 17,
+      "14": 15,
+      "13": 3,
+      "12": 8,
+      "11": 15,
+      "10": 12,
+      "9": 14,
+      "8": 8,
+      "7": 9,
+      "6": 9,
+      "5": 9,
+      "4": 7,
+      "3": 12,
+      "2": 9,
+      "1": 6,
+      "100": 3780,
+      "99": 23,
+      "98": 16,
+      "97": 26,
+      "96": 41,
+      "95": 27,
+      "94": 30,
+      "93": 23,
+      "92": 17,
+      "91": 39,
+      "90": 30,
+      "89": 43,
+      "88": 39,
+      "87": 43,
+      "86": 49,
+      "85": 58,
+      "84": 72,
+      "83": 78,
+      "82": 131,
+      "81": 168,
+      "80": 256,
+      "79": 466,
+      "78": 761,
+      "77": 1183,
+      "76": 1623,
+      "75": 1653,
+      "74": 1238,
+      "73": 768,
+      "72": 436,
+      "71": 256,
+      "70": 194,
+      "69": 184,
+      "68": 172,
+      "67": 196,
+      "66": 195,
+      "65": 234,
+      "64": 260,
+      "63": 296,
+      "62": 270,
+      "61": 210,
+      "60": 176,
+      "59": 131,
+      "58": 115,
+      "57": 93,
+      "56": 75,
+      "55": 65,
+      "54": 61,
+      "53": 41
+    },
+    "batchTriggers": {
+      "TIME": 14701,
+      "SIZE": 3780
+    },
+    "timings": {
+      "BUFFER_WAIT": {
+        "samples": 1369400,
+        "meanMs": 47.92071453676136
+      },
+      "WRITER_WAIT": {
+        "samples": 1369400,
+        "meanMs": 2.415591986090259
+      },
+      "TRANSACTION": {
+        "samples": 18481,
+        "meanMs": 14.036518268546075
+      },
+      "CONNECTION_ACQUISITION": {
+        "samples": 18481,
+        "meanMs": 0.04348727990909583
+      }
+    },
+    "peakPoolWaiters": 0,
+    "peakPoolActive": 3,
+    "unresolvedAtEnd": 0,
+    "sampleStart": "2026-12-05T00:01:18.745974Z",
+    "sampleEnd": "2026-12-05T00:34:55.958085Z"
+  },
+  "finished": "2026-12-05T00:34:58.022035Z",
+  "window": {
+    "lo": 1796428991.362,
+    "hi": 1796430839.3
+  },
+  "clientMainSeconds": 1847.9379999637604,
+  "verifiedHttpRps": 723.7255795520346,
+  "latencies": {
+    "WARMUP/201": {
+      "n": 32000,
+      "p50Ms": 20.120416,
+      "p95Ms": 39.642833,
+      "p99Ms": 72.178167,
+      "maxMs": 7298.97175
+    },
+    "MAIN/201": {
+      "n": 1337400,
+      "p50Ms": 20.473209,
+      "p95Ms": 90.7375,
+      "p99Ms": 176.218583,
+      "maxMs": 1834.351333
+    }
+  },
+  "websocket": {
+    "updates": 2165,
+    "invalid": 0,
+    "olderVersions": 0,
+    "duplicates": 0,
+    "gaps": 0,
+    "recoverySnapshots": 10,
+    "reconnections": 0,
+    "ingestToClient": {
+      "n": 2165,
+      "p95Ms": 63.0,
+      "p99Ms": 181.0
+    },
+    "aggregateToClient": {
+      "n": 2165,
+      "p95Ms": 20.0,
+      "p99Ms": 76.0
+    },
+    "push": {
+      "n": 2165.0,
+      "p50Ms": 7.0,
+      "p95Ms": 15.0,
+      "p99Ms": 73.0
+    }
+  },
+  "httpRetryLogLines": 0,
+  "postgres": {
+    "statementCalls": 73458,
+    "blocksHit": 33084300,
+    "blocksRead": 2907822,
+    "lockWaiters": 0,
+    "instanceReadBytes": 23838064640,
+    "instanceWriteBytes": 22319783936,
+    "instanceReadMs": 9797.416,
+    "instanceWriteMs": 16145.886000000002,
+    "databaseReadMs": 8600.141,
+    "databaseWriteMs": 10749.691,
+    "deadlocks": 0,
+    "rollbackCount": 0,
+    "samples": 923,
+    "queriesPerSecond": 39.797485634625566,
+    "databaseBlockHitPct": 91.92094870094073,
+    "peakActiveConnections": 2,
+    "peakConnections": 7,
+    "peakLockWaiters": 0,
+    "maximumSampledLockWaitAgeMs": 0,
+    "instanceReadMiBPerSec": 12.31650860418428,
+    "instanceWriteMiBPerSec": 11.53205241460735
+  },
+  "ec2Linux": {
+    "db": {
+      "guestBlockDevices": {
+        "reads": 13,
+        "readSectors": 1080,
+        "readTotalMs": 11,
+        "writes": 1482412,
+        "writeSectors": 42056448,
+        "writeTotalMs": 1542931,
+        "busyMs": 198750,
+        "readMiBPerSecond": 0.00028555156229686103,
+        "writeMiBPerSecond": 11.119707806533977,
+        "meanReadMs": 0.8461538461538461,
+        "meanWriteMs": 1.0408246830165973
+      },
+      "guestNetworkInterfaces": {
+        "ens5": {
+          "rxMiBPerSecond": 0.1469365079527583,
+          "txMiBPerSecond": 0.039718139135874034
+        }
+      },
+      "instanceType": "t3.large",
+      "samples": 370,
+      "meanCpuBusyPct": 7.031870777692693,
+      "p95CpuBusyPct": 9.262948207171315,
+      "peakCpuBusyPct": 18.977384464110127,
+      "meanIoWaitPct": 5.106495351677166,
+      "peakIoWaitPct": 25.274725274725274,
+      "peakStealPct": 7.335907335907336,
+      "guestCreditEstimateUsed": 4.328692513251402,
+      "theoreticalCreditsEarned": 18.467549109458922,
+      "minMemAvailableMiB": 7179.9296875,
+      "minRootFreeGiB": 35.622093200683594,
+      "servicePeakMiB": 2118.57421875,
+      "serviceFirstDecileMiB": 1410.3515625,
+      "serviceLastDecileMiB": 2101.06640625,
+      "rootFreeDeltaGiB": -0.9016227722167969,
+      "serviceRestartsObserved": [
+        "0"
+      ]
+    },
+    "processing": {
+      "guestBlockDevices": {
+        "reads": 11,
+        "readSectors": 1000,
+        "readTotalMs": 7,
+        "writes": 5696,
+        "writeSectors": 1572312,
+        "writeTotalMs": 12438,
+        "busyMs": 2320,
+        "readMiBPerSecond": 0.0002644403868135898,
+        "writeMiBPerSecond": 0.415782793471649,
+        "meanReadMs": 0.6363636363636364,
+        "meanWriteMs": 2.1836376404494384
+      },
+      "guestNetworkInterfaces": {
+        "ens5": {
+          "rxMiBPerSecond": 0.3277281866753548,
+          "txMiBPerSecond": 0.22520414823363463
+        }
+      },
+      "instanceType": "t3.large",
+      "samples": 370,
+      "meanCpuBusyPct": 43.66621342759517,
+      "p95CpuBusyPct": 48.51190476190476,
+      "peakCpuBusyPct": 63.78269617706237,
+      "meanIoWaitPct": 0.026663701661243513,
+      "peakIoWaitPct": 0.2997002997002997,
+      "peakStealPct": 31.539187913125588,
+      "guestCreditEstimateUsed": 26.876115921078366,
+      "theoreticalCreditsEarned": 18.464700338840483,
+      "minMemAvailableMiB": 5395.14453125,
+      "minRootFreeGiB": 17.32416534423828,
+      "servicePeakMiB": 1566.11328125,
+      "serviceFirstDecileMiB": 786.03515625,
+      "serviceLastDecileMiB": 1513.421875,
+      "rootFreeDeltaGiB": -0.0089111328125,
+      "serviceRestartsObserved": [
+        "0"
+      ]
+    },
+    "ingest1": {
+      "guestBlockDevices": {
+        "reads": 13,
+        "readSectors": 1152,
+        "readTotalMs": 10,
+        "writes": 1863,
+        "writeSectors": 432184,
+        "writeTotalMs": 3425,
+        "busyMs": 350,
+        "readMiBPerSecond": 0.0003045826511611081,
+        "writeMiBPerSecond": 0.11426714280330932,
+        "meanReadMs": 0.7692307692307693,
+        "meanWriteMs": 1.8384326355340848
+      },
+      "guestNetworkInterfaces": {
+        "ens5": {
+          "rxMiBPerSecond": 0.23270866421030048,
+          "txMiBPerSecond": 0.2609216537050402
+        }
+      },
+      "instanceType": "t3.medium",
+      "samples": 370,
+      "meanCpuBusyPct": 8.169606654773432,
+      "p95CpuBusyPct": 10.3515625,
+      "peakCpuBusyPct": 26.56716417910448,
+      "meanIoWaitPct": 0.012926548945526889,
+      "peakIoWaitPct": 0.20161290322580644,
+      "peakStealPct": 17.955555555555556,
+      "guestCreditEstimateUsed": 5.029189809637996,
+      "theoreticalCreditsEarned": 12.311929079691568,
+      "minMemAvailableMiB": 3194.61328125,
+      "minRootFreeGiB": 17.697166442871094,
+      "servicePeakMiB": 397.2265625,
+      "serviceFirstDecileMiB": 319.640625,
+      "serviceLastDecileMiB": 393.1875,
+      "rootFreeDeltaGiB": -0.11734390258789062,
+      "serviceRestartsObserved": [
+        "0"
+      ]
+    },
+    "ingest2": {
+      "guestBlockDevices": {
+        "reads": 13,
+        "readSectors": 1152,
+        "readTotalMs": 9,
+        "writes": 1934,
+        "writeSectors": 434520,
+        "writeTotalMs": 3597,
+        "busyMs": 330,
+        "readMiBPerSecond": 0.00030458832599923065,
+        "writeMiBPerSecond": 0.11488690921283481,
+        "meanReadMs": 0.6923076923076923,
+        "meanWriteMs": 1.859875904860393
+      },
+      "guestNetworkInterfaces": {
+        "ens5": {
+          "rxMiBPerSecond": 0.23290508932621906,
+          "txMiBPerSecond": 0.26126528943891186
+        }
+      },
+      "instanceType": "t3.medium",
+      "samples": 370,
+      "meanCpuBusyPct": 7.06869250817032,
+      "p95CpuBusyPct": 8.846918489065606,
+      "peakCpuBusyPct": 25.5,
+      "meanIoWaitPct": 0.013824527082307393,
+      "peakIoWaitPct": 0.3080082135523614,
+      "peakStealPct": 15.10989010989011,
+      "guestCreditEstimateUsed": 4.351396937462599,
+      "theoreticalCreditsEarned": 12.311699693997701,
+      "minMemAvailableMiB": 3193.28515625,
+      "minRootFreeGiB": 17.696186065673828,
+      "servicePeakMiB": 388.55859375,
+      "serviceFirstDecileMiB": 311.28125,
+      "serviceLastDecileMiB": 384.76953125,
+      "rootFreeDeltaGiB": -0.1174163818359375,
+      "serviceRestartsObserved": [
+        "0"
+      ]
+    }
+  },
+  "rabbitDocker": {
+    "samples": 159,
+    "meanOneCoreCpuPct": 65.13465408805031,
+    "peakOneCoreCpuPct": 80.8,
+    "peakMemoryMiB": 207.8
+  },
+  "localLoadClient": {
+    "samples": 185,
+    "peakRssMiB": 437.453125,
+    "peakOneCoreCpuPct": 115.4
+  },
+  "guardTelemetry": {
+    "implementation": "buffer-aware guard with source and client timestamps",
+    "staleTimeoutSeconds": 5,
+    "queueThreshold": 1000,
+    "samples": 1996,
+    "staleObservations": 0,
+    "brokerIntervalMaxMs": 1136.9998455047607,
+    "clientIntervalMaxMs": 4679.090042016469,
+    "observationAgeMs": {
+      "n": 1996,
+      "p50Ms": 39.539,
+      "p95Ms": 94.399,
+      "p99Ms": 149.484,
+      "maxMs": 3691.462
+    },
+    "lastBrokerUtc": "2026-12-05T00:34:37.896000+00:00",
+    "lastClientObservedUtc": "2026-12-05T00:34:37.924355+00:00",
+    "transportSplit": {
+      "pairedSamples": 1996,
+      "brokerToLocalWriterMs": {
+        "n": 1996,
+        "p50Ms": 8.61978530883789,
+        "p95Ms": 62.599897384643555,
+        "p99Ms": 112.05601692199707,
+        "maxMs": 3645.864963531494
+      },
+      "localWriterToGuardMs": {
+        "n": 1996,
+        "p50Ms": 26.60083770751953,
+        "p95Ms": 50.87399482727051,
+        "p99Ms": 53.720951080322266,
+        "maxMs": 58.19106101989746
+      },
+      "largestObservation": {
+        "brokerUtc": "2026-12-05T00:02:43.728000+00:00",
+        "totalMs": 3691.462,
+        "brokerToLocalWriterMs": 3645.864963531494,
+        "localWriterToGuardMs": 45.597076416015625
+      }
+    }
+  },
+  "queueDepthLast": {
+    "resort.1": {
+      "ready": 0,
+      "unacknowledged": 0,
+      "consumers": 1
+    },
+    "resort.10": {
+      "ready": 0,
+      "unacknowledged": 0,
+      "consumers": 1
+    },
+    "resort.2": {
+      "ready": 0,
+      "unacknowledged": 0,
+      "consumers": 1
+    },
+    "resort.3": {
+      "ready": 0,
+      "unacknowledged": 0,
+      "consumers": 1
+    },
+    "resort.4": {
+      "ready": 0,
+      "unacknowledged": 0,
+      "consumers": 1
+    },
+    "resort.5": {
+      "ready": 0,
+      "unacknowledged": 0,
+      "consumers": 1
+    },
+    "resort.6": {
+      "ready": 0,
+      "unacknowledged": 0,
+      "consumers": 1
+    },
+    "resort.7": {
+      "ready": 0,
+      "unacknowledged": 0,
+      "consumers": 1
+    },
+    "resort.8": {
+      "ready": 0,
+      "unacknowledged": 0,
+      "consumers": 1
+    },
+    "resort.9": {
+      "ready": 0,
+      "unacknowledged": 0,
+      "consumers": 1
+    }
+  },
+  "rabbitAcks": {
+    "meanAckBatch": 7.90328728529659,
+    "peakCompletedUnacked": 23,
+    "peakPrefetchFraction": 0.03916666666666667
+  }
+}

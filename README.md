@@ -4,11 +4,15 @@
 
 Consumer v3 adds PostgreSQL write-behind, a durable Stats API, and a post-load Metrics API while keeping the live leaderboard on the A2 WebSocket path. The locally verified deployment uses two Tomcat ingest hosts, RabbitMQ, Consumer v3, and PostgreSQL.
 
+- [Final Canvas PDF with primary AWS evaluation and local appendix](output/pdf/CS6650_Assignment_3_AWS.pdf)
+- [AWS benchmark evidence and reproduction steps](results/aws-benchmarks/20261204T232133Z/README.md)
+- [AWS deployment and role verification](results/aws-deployment/20261204T224450Z/DEPLOYMENT_REPORT.md)
+- [AWS submission checklist](results/aws-benchmarks/20261204T232133Z/SUBMISSION_CHECKLIST.md)
 - [Local benchmark evidence and reproduction steps](results/local-benchmarks/20261201-local/README.md)
 - [Stage 7 integration results](results/stage7/README.md) and [final integration log](results/stage7/12-final-local-integration.log)
 - [500K baseline](results/local-benchmarks/20261201-local/baseline-b100-f100-003245-7b8f/summary.json), [1M stress](results/local-benchmarks/20261201-local/stress-b100-f100-004833-c25b/summary.json), and [30-minute endurance](results/local-benchmarks/20261201-local/endurance-b100-f100-011201-51a9/summary.json)
 - Metrics API evidence for [500K](results/local-benchmarks/20261201-local/baseline-b100-f100-003245-7b8f/client.log) ([JSON](results/local-benchmarks/20261201-local/baseline-b100-f100-003245-7b8f/persisted_metrics_full.json)), [1M](results/local-benchmarks/20261201-local/stress-b100-f100-004833-c25b/client.log) ([JSON](results/local-benchmarks/20261201-local/stress-b100-f100-004833-c25b/persisted_metrics_full.json)), and [endurance](results/local-benchmarks/20261201-local/endurance-b100-f100-011201-51a9/client.log) ([JSON](results/local-benchmarks/20261201-local/endurance-b100-f100-011201-51a9/persisted_metrics_full.json)).
-- [Canvas PDF](output/pdf/CS6650_Assignment_3.pdf) · [AI usage reflection](AI_USAGE.md)
+- [Original local-only Canvas PDF](output/pdf/CS6650_Assignment_3.pdf) · [AI usage reflection](AI_USAGE.md)
 - [Build, integration runner and prepared load profiles](load-tests/README.md)
 - [Rubric and PDF checklist](results/local-benchmarks/20261201-local/SUBMISSION_CHECKLIST.md)
 - [Database design](architecture/A3_DATABASE_DESIGN.md) and [AWS cost estimate](deployment/A3_AWS_PLAN.md)

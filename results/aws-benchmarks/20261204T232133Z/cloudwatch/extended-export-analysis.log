@@ -1,0 +1,2 @@
+Validated 11 source files with 1412 points in 36 EC2 series
+The first attempt to merge all six extension files was rejected because the second health CSV labels its series Minimum 300. It remains preserved with the original CSVs. The rerun merged the five CPU and credit files with the first Maximum health export without conflicts in overlapping observations.

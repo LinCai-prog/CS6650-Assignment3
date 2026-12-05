@@ -1,0 +1,14 @@
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+instance-id=i-0083b51aece3b1e2c
+local-ipv4=172.31.45.39
+public-ipv4=44.244.119.144
+placement/availability-zone=us-west-2b
+instance-type=t3.medium
+vpc-id=vpc-00fc00e5be324aeb1
+subnet-id=subnet-0984c972334597926
+security-group-ids=sg-09576c2e1b8598379
+
+aws: [ERROR]: An error occurred (NoCredentials): Unable to locate credentials. You can configure credentials by running "aws login".
+AWS CLI identity unavailable

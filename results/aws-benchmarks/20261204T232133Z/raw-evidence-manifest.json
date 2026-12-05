@@ -1,0 +1,1450 @@
+{
+  "policy": "Raw evidence retained locally. Listed row exports and high-volume time series were omitted from GitHub.",
+  "files": [
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline/accepted-payloads.csv.gz",
+      "bytes": 15551681,
+      "sha256": "4108c03329a178b2fb4743f64a4d05f8c3459177fe659538927dca52bb9bef73"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline/consumer.log",
+      "bytes": 2403515,
+      "sha256": "4d062a95940af28eaef8158cc5e39e64a5236bb5465686786d5c5a38461303f5"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline/consumer.log.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline/db-host.jsonl",
+      "bytes": 814579,
+      "sha256": "479b0fdb0d2aef993d2c83b1eef3cb252523c5b248f147643d553798baa1e102"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline/db-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline/ingest1-host.jsonl",
+      "bytes": 815060,
+      "sha256": "82ddbddfef763ee0e0a51695f0950726d4a2d5615ddbc1a1db62ef066546f669"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline/ingest1-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline/ingest2-host.jsonl",
+      "bytes": 814896,
+      "sha256": "6ed44871fefc2a4401cb70c331679362f052075bf98f1988f5194a01fbc6f1be"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline/ingest2-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline/postgres-payloads.csv.gz",
+      "bytes": 15554703,
+      "sha256": "b6a98f0693cf3dcfdbd4509ddef4e64d0dece3ba6cadbebc7120ccad3cf50114"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline/postgres-totals.csv.gz",
+      "bytes": 1951760,
+      "sha256": "d76d009f259597ea8ec300e479b7d9b54d9e85bc8fc6f7b76ee1516871f1ef11"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline/postgres.jsonl",
+      "bytes": 209613,
+      "sha256": "2c2f01d42f85eab6c4ba5eeae437ce19556cff09d0f93775c48dc1f4a07fc1f3"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline/postgres.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline/processing-host.jsonl",
+      "bytes": 865490,
+      "sha256": "495f38d32132d0bea4577a385f18903baa37ed8306620101530f1991ee3bfb5c"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline/processing-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline/queues.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline/rabbit-docker.log",
+      "bytes": 18529,
+      "sha256": "60b63348ddf6d9e464c78a567d1a21ef1d975ea7242dc8ccddebb952a84650c7"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline/rabbit-docker.log.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline/swipe_metrics_full_partial.csv.gz",
+      "bytes": 25337920,
+      "sha256": "7ff1af27b76890c72c25585e9503421d00b2a2c067194358eca38c9d3e1a6bc6"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline-retry/accepted-payloads.csv.gz",
+      "bytes": 15882777,
+      "sha256": "ec84e04d5b260b874dead70fc55afec5cfab236af1fd3bcb926c158d853ea7ae"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline-retry/consumer.log",
+      "bytes": 2762097,
+      "sha256": "83e854321476f856ace728c752eec684d656193a9901d6634c839234f4213b91"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline-retry/consumer.log.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline-retry/db-host.jsonl",
+      "bytes": 876834,
+      "sha256": "4d473cd3ac23bef1e13ad5ca1b04809e7b1cf466718da8a0711f09454a13146b"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline-retry/db-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline-retry/ingest1-host.jsonl",
+      "bytes": 873901,
+      "sha256": "f18476dbc2c66fa6e22e0a4f8e08b2be7afc85c28f81f471887ea823dcf30208"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline-retry/ingest1-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline-retry/ingest2-host.jsonl",
+      "bytes": 873506,
+      "sha256": "981ec1536675920f174fab1038910abefef56422081f6f88f864791874bd5d68"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline-retry/ingest2-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline-retry/metrics-api-log.html",
+      "bytes": 2625,
+      "sha256": "ace4c7c6ca08e6fc885d2643f73da1f212e5cf162df9336a9f3a8a1e70be67e9"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline-retry/postgres-payloads.csv.gz",
+      "bytes": 15882777,
+      "sha256": "e27d4e21578f059933084d79cea584d10354df050a76fe2213245acd5c12ffce"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline-retry/postgres-totals.csv.gz",
+      "bytes": 1985429,
+      "sha256": "e32aaf57efb5980905e745adcef5b8e8b720f97b19828cb6588358a168d060cf"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline-retry/postgres.jsonl",
+      "bytes": 237666,
+      "sha256": "fc4f39da5d7f0dc7a88c1dcce714f5d26e57cd76394b5878ad57a6bf91bf2540"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline-retry/postgres.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline-retry/processing-host.jsonl",
+      "bytes": 928775,
+      "sha256": "241dfd64d3693d06953287ed6a23b377dc5465643542c03cd932e5f26eb389d9"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline-retry/processing-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline-retry/queues.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline-retry/rabbit-docker.log",
+      "bytes": 19793,
+      "sha256": "3be4689638e1f435fdaf85462e3c598e4e07d4d0d03319e18478516b65c7119a"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline-retry/rabbit-docker.log.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/baseline-retry/swipe_metrics_full.csv.gz",
+      "bytes": 25939344,
+      "sha256": "acabb171dd9a00d6ff5226d4030c1482758695e4f9cf31f5d19cc8ff21a03c8c"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/client-resource-sampling.stop",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/cloudwatch-originals/through-1805-pst/CPUCreditBalance-2026_12_04_15_05_00-2026_12_04_18_00_00-UTC-8.csv",
+      "bytes": 3664,
+      "sha256": "ead60f2f5dcf79d87d14c9458f439c875abb96c8930d9b5f6ac2366a41b6d362"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/cloudwatch-originals/through-1805-pst/CPUCreditUsage-2026_12_04_15_05_00-2026_12_04_18_00_00-UTC-8 (1).csv",
+      "bytes": 3602,
+      "sha256": "066aab99a9b244b9dbd0fbdd6e16f7b8187c1058af4b3e2688e1f66d5ff6b552"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/cloudwatch-originals/through-1805-pst/CPUSurplusCreditBalance-2026_12_04_15_10_00-2026_12_04_18_00_00-UTC-8.csv",
+      "bytes": 1577,
+      "sha256": "a8bb051688c2ef7329576f7d678c6e369e183844a4c7b4a6135c2720317364b2"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/cloudwatch-originals/through-1805-pst/CPUSurplusCreditsCharged-2026_12_04_15_10_00-2026_12_04_18_00_00-UTC-8.csv",
+      "bytes": 1565,
+      "sha256": "f2049eecad4a567c11ae21e98e837b06cd18afc7a7fdd6fbe980e3f9afb92c55"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/cloudwatch-originals/through-1805-pst/CPUUtilization-2026_12_04_15_10_00-2026_12_04_18_00_00-UTC-8.csv",
+      "bytes": 3832,
+      "sha256": "69b1b3821efc3588df025ef486423215bb4003f81ab9215f9170d187dac1268d"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/cloudwatch-originals/through-1805-pst/StatusCheckFailed__StatusCheckFailed_AttachedEBS__-2026_12_04_15_10_00-2026_12_04_18_05_00-UTC-8.csv",
+      "bytes": 4566,
+      "sha256": "8217d285f4c10f314409b25fe7a912394de7abd6d04a4b010ad9321b0dbad430"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/cloudwatch-originals/tuning-extension/CPUCreditBalance-2026_12_04_15_35_00-2026_12_04_18_30_00-UTC-8.csv",
+      "bytes": 3678,
+      "sha256": "20d54e5d106135d842197c8a4948b1e2cbf878ff852c698cd2ae79d99660995e"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/cloudwatch-originals/tuning-extension/CPUCreditUsage-2026_12_04_15_35_00-2026_12_04_18_30_00-UTC-8.csv",
+      "bytes": 3630,
+      "sha256": "30036a514bb98629a65e63828fbe0746a65ca84162efc1a46083b7d4056793b2"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/cloudwatch-originals/tuning-extension/CPUSurplusCreditBalance-2026_12_04_15_40_00-2026_12_04_18_30_00-UTC-8.csv",
+      "bytes": 1577,
+      "sha256": "073b93ee1883f456e4999fff778304e33c06ed50782590c5c87002d4d2fdbc9c"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/cloudwatch-originals/tuning-extension/CPUSurplusCreditsCharged-2026_12_04_15_40_00-2026_12_04_18_35_00-UTC-8.csv",
+      "bytes": 1593,
+      "sha256": "59c9a1978d2f2235e49e97801fa3e533da466e7f28fb9a421bc79c1e90486718"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/cloudwatch-originals/tuning-extension/CPUUtilization-2026_12_04_15_40_00-2026_12_04_18_35_00-UTC-8.csv",
+      "bytes": 3913,
+      "sha256": "f4953b2f49e693cd4954416a8e8644117dda243e1b976155ca84bb81430182a0"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/cloudwatch-originals/tuning-extension/StatusCheckFailed__StatusCheckFailed_AttachedEBS__-2026_12_04_15_40_00-2026_12_04_18_35_00-UTC-8.csv",
+      "bytes": 4566,
+      "sha256": "efa04535c122fb5e2f3ec0ea2771c87ad2102e4b60ae05cd3b76190d30643709"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/cloudwatch-originals/tuning-extension/StatusCheckFailed__StatusCheckFailed_AttachedEBS__-2026_12_04_15_45_00-2026_12_04_18_35_00-UTC-8.csv",
+      "bytes": 4514,
+      "sha256": "9e7360bb4a5e47e70f37c2d84230bbe23228257efc7033b52f1091e216a34bc0"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/endurance/accepted-payloads.csv.gz",
+      "bytes": 43276714,
+      "sha256": "84913c5cad1c9c6d630337a409ec2c400d25f73093d20cffffec95e5c7d4b78c"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/endurance/consumer.log",
+      "bytes": 5683945,
+      "sha256": "d3838b53a09875f5655b3c4bdb785e358db36f52dad57b72303790d9fcf557ae"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/endurance/consumer.log.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/endurance/db-host.jsonl",
+      "bytes": 1814048,
+      "sha256": "73d1763e5d5789bc1fd88ed7b3e858ad2bc8094576bec511d8d3c692c732808e"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/endurance/db-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/endurance/ingest1-host.jsonl",
+      "bytes": 1808071,
+      "sha256": "f609283797fbed99a2346e69b6ef15df4babc3e307207e57238c4be0dbca5927"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/endurance/ingest1-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/endurance/ingest2-host.jsonl",
+      "bytes": 1807803,
+      "sha256": "a23676a285eea79cd5f310d1f75ad46aad32dec1bd899789f7e4a0ea74995f8c"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/endurance/ingest2-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/endurance/metrics-api-log.html",
+      "bytes": 2624,
+      "sha256": "ff75dddfca96a552feaf8d4bc7e6d77a2c155db0de504591a7051f413efc5713"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/endurance/postgres-payloads.csv.gz",
+      "bytes": 43276714,
+      "sha256": "5c259de843506f7268150c3e036468c0db825998d51c55386638aa9022e4063a"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/endurance/postgres-totals.csv.gz",
+      "bytes": 3976717,
+      "sha256": "d97a35f892ced08faf4b7ea634da1ce38dc88f9fd2c3a09f4b2898293a3dfe75"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/endurance/postgres.jsonl",
+      "bytes": 486635,
+      "sha256": "e9e61d3ea4f85785b1eefa7abb721401bad59d9683cf54abb24f38a2dfdbfc38"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/endurance/postgres.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/endurance/processing-host.jsonl",
+      "bytes": 1919951,
+      "sha256": "1b48a7ae9e30b80f5d8ed32a858c585698f33561364891f2e4d2232021668d3b"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/endurance/processing-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/endurance/queues.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/endurance/rabbit-docker.log",
+      "bytes": 40833,
+      "sha256": "8880955b5e0f8084cee5a4480706f255a86b3831b07cb64eaa14c1ac589daefe"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/endurance/rabbit-docker.log.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/endurance/swipe_metrics_full.csv.gz",
+      "bytes": 70788692,
+      "sha256": "07e7b455f0ab9b948cc068c7dfca86f98eefe45cd813d84eea429b68c4a91b58"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/guard-candidate-final/buffered-breach/child-ready",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/guard-candidate-final/buffered-recovery/child-done",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/guard-candidate-final/buffered-recovery/child-ready",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/guard-candidate-final/genuinely-stale/child-ready",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/guard-candidate-final/partial-line/child-done",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/guard-candidate-final/partial-line/child-ready",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/guard-candidate-final/threshold-boundary/child-ready",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/guard-candidate-final/timestamp-validation/child-done",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/guard-candidate-final/timestamp-validation/child-ready",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/guard-candidate-observation/buffered-breach/child-ready",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/guard-candidate-observation/buffered-recovery/child-done",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/guard-candidate-observation/buffered-recovery/child-ready",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/guard-candidate-observation/genuinely-stale/child-ready",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/guard-candidate-observation/partial-line/child-done",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/guard-candidate-observation/partial-line/child-ready",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/guard-candidate-observation/threshold-boundary/child-ready",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/guard-candidate-observation/timestamp-validation/child-done",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/guard-candidate-observation/timestamp-validation/child-ready",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/guard-candidate-verified/buffered-breach/child-ready",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/guard-candidate-verified/buffered-recovery/child-done",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/guard-candidate-verified/buffered-recovery/child-ready",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/guard-candidate-verified/genuinely-stale/child-ready",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/guard-candidate-verified/partial-line/child-done",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/guard-candidate-verified/partial-line/child-ready",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/guard-candidate-verified/threshold-boundary/child-ready",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/guard-original-verified/buffered-recovery/child-ready",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/load-client-resources.jsonl",
+      "bytes": 20645,
+      "sha256": "76636e1e3d62f0beb803d5995348fc22337d20ad76d54d73982aab5878d3c26b"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/mac-wifi-read.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/rate-check/accepted-payloads.csv.gz",
+      "bytes": 2947003,
+      "sha256": "f6903f9e8724e1d62606f58da154ef341637ee29e29e54e0ad8f4085490087a8"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/rate-check/consumer.log",
+      "bytes": 629970,
+      "sha256": "6521eaa9546656db3e1322a0671eb8ca066b99c0ed7f4019cef2af5ac51499f3"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/rate-check/consumer.log.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/rate-check/db-host.jsonl",
+      "bytes": 206034,
+      "sha256": "ca3c18984fa26a892c384df9709eb9e878f8f10bf224168f3c828dc952afac60"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/rate-check/db-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/rate-check/ingest1-host.jsonl",
+      "bytes": 205648,
+      "sha256": "886118d009a7c7d5c621e68142a14654fe30af3dc90e6f87828d162eb05dac55"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/rate-check/ingest1-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/rate-check/ingest2-host.jsonl",
+      "bytes": 205552,
+      "sha256": "c7c5945a2448a27a5780e9c7245b7a4201fc41ec0c4bbc04bbdbae4e998c9dc2"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/rate-check/ingest2-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/rate-check/postgres-payloads.csv.gz",
+      "bytes": 2947003,
+      "sha256": "e553bb20edba8e9f6347ab88b534ca372884e288ba546b05ed09e49ada2cf145"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/rate-check/postgres-totals.csv.gz",
+      "bytes": 448050,
+      "sha256": "13b74aa6bf1e7291149498cc6b245426aa8c95ddfce9331fc76edb72392512e8"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/rate-check/postgres.jsonl",
+      "bytes": 53794,
+      "sha256": "53d3414889ececd4ca5e628a3d83128b14d32fd94eb38b81e731ec8879437360"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/rate-check/postgres.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/rate-check/processing-host.jsonl",
+      "bytes": 218226,
+      "sha256": "ab6626563c17b468527b3d60129999fa5d612aac767abc223f0b9b48926fbd2f"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/rate-check/processing-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/rate-check/queues.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/rate-check/rabbit-docker.log",
+      "bytes": 4673,
+      "sha256": "190a484c9e8ade663430e7121a9ba9ce3fabad9e0cec214d437bc8291fd8b0a5"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/rate-check/rabbit-docker.log.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/rate-check/swipe_metrics_full.csv.gz",
+      "bytes": 4754693,
+      "sha256": "56450523d76c4bf3a96a7fef6fe9e878deba223c6084c50eb8040f3f31c80606"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stationary-wifi-details.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress/accepted-payloads.csv.gz",
+      "bytes": 26467015,
+      "sha256": "f7422126c3a0128411a148ce2050b4002ba1679409c2b1f2393897e7da6fbf51"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress/consumer.log",
+      "bytes": 2876293,
+      "sha256": "6bb38d02872b02331411894c5ea2a365b96d64838465284bde9aad5291b74dd7"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress/consumer.log.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress/db-host.jsonl",
+      "bytes": 925190,
+      "sha256": "16bcec8f7827d02c541bb3fc44116735b46d35525a4c42095d345f1d01e1fb61"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress/db-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress/ingest1-host.jsonl",
+      "bytes": 924438,
+      "sha256": "d8fba1483c5cfddc577653c8a3cb1e393e320c1380607ef5931eeeba12e542a5"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress/ingest1-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress/ingest2-host.jsonl",
+      "bytes": 924217,
+      "sha256": "e13c5d4ae2e5156eb6fe1b7005070be74c35d8643dab8dd1f169aef2bc2d4c6a"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress/ingest2-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress/postgres-payloads.csv.gz",
+      "bytes": 26483606,
+      "sha256": "cf869774828167b60738e895111516341920c2dfb24587bc73a120404dad9960"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress/postgres-totals.csv.gz",
+      "bytes": 2923422,
+      "sha256": "6cde076fe75ae06e7881955960d6d6a2b6527b785f2ae84d819554a3fda9e9d7"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress/postgres.jsonl",
+      "bytes": 244823,
+      "sha256": "851253ded5f651ec3fcbf702af52c8f950e14420b62edfe38fdecc686698aee2"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress/postgres.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress/processing-host.jsonl",
+      "bytes": 981201,
+      "sha256": "fb54fc37a70a50437d77d01187eec0e2d8e9af8a12b1c5446bde592d93e2b58e"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress/processing-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress/queues.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress/rabbit-docker.log",
+      "bytes": 20802,
+      "sha256": "09bbde80e0c9dd11eb8a4ecee5c6ea519076edbeda6b019dd954ae59b29af441"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress/rabbit-docker.log.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress/swipe_metrics_full_partial.csv.gz",
+      "bytes": 42992509,
+      "sha256": "f9cc0c08135fd9d67f2a90333199a88051215e7026b6d49caa080a8e949d6b98"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry/accepted-payloads.csv.gz",
+      "bytes": 24468913,
+      "sha256": "e408647a74b3ddca512fe95b23462b7aa5ae5e888b55b6cdad5f9d566f4642a2"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry/consumer.log",
+      "bytes": 2728096,
+      "sha256": "4b2ac73c0bb6bb4061eff4aff8a3ad143a5b37fa2927f8c292d222091e2783d5"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry/consumer.log.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry/db-host.jsonl",
+      "bytes": 832511,
+      "sha256": "e9bc08fcd94e2ac6a4dc12d26497db0d16aa9ae16360eb7361422fb4fecb370d"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry/db-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry/ingest1-host.jsonl",
+      "bytes": 860974,
+      "sha256": "2aa914f417e40aa03155d7460b0b0b13a19afa29176a6cb699009d061c1e18c5"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry/ingest1-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry/ingest2-host.jsonl",
+      "bytes": 860707,
+      "sha256": "e516a69c813a34feb85ea3696b9a138b0b0c2ecec70870439ed56fe8a4263e35"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry/ingest2-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry/postgres-payloads.csv.gz",
+      "bytes": 24469217,
+      "sha256": "a4a7660c67caaef042e52824b2a00d44684342821605faf3eaf08827faced197"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry/postgres-totals.csv.gz",
+      "bytes": 2767387,
+      "sha256": "046944e22cd627e133af9ba83b5c77f511629837f862ac7e8e30eaba684e82e0"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry/postgres.jsonl",
+      "bytes": 233194,
+      "sha256": "b6a3987328a678cdbb746ef4d57b794465262a7e88440eb10913a6806636e129"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry/postgres.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry/processing-host.jsonl",
+      "bytes": 915019,
+      "sha256": "f4a1c6d08787d20722ed1943a27a1375ba19cd9caf4d974778bcd61a164466ed"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry/processing-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry/queues.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry/rabbit-docker.log",
+      "bytes": 19547,
+      "sha256": "4afffcf8da9366ce81983db37d167e1391152c151854d7ec8fe41b43e1e95d0c"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry/rabbit-docker.log.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry/swipe_metrics_full_partial.csv.gz",
+      "bytes": 39774598,
+      "sha256": "dc04f943ec464ecbb231b60137b4e88cea64063b491cb5e315c0d5c8fe50f88f"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry-2/accepted-payloads.csv.gz",
+      "bytes": 31652535,
+      "sha256": "6a04ae16bad87c78392b54acd26b19aef67d4d14fb6056ab253f2ae80c684b0a"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry-2/consumer.log",
+      "bytes": 3387121,
+      "sha256": "8e93c2c48df89022672b7c96c919e58443bc9337b28549998148d6b5b5e423ff"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry-2/consumer.log.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry-2/db-host.jsonl",
+      "bytes": 1072561,
+      "sha256": "574bf9f2845a98dbb85568763b16746de3266fa725dca2109c14a8d5ceef3016"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry-2/db-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry-2/ingest1-host.jsonl",
+      "bytes": 1067733,
+      "sha256": "6846ae37135a43c0d3d32b4d61625fee6682d56dd0e2ec939cfbf9c8c807580d"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry-2/ingest1-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry-2/ingest2-host.jsonl",
+      "bytes": 1067527,
+      "sha256": "41e61ca4f22c15d2521ef403649c479c2ee1f98cde34c1f5c0d7bcbd7b2c5e48"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry-2/ingest2-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry-2/metrics-api-log.html",
+      "bytes": 2628,
+      "sha256": "962fa7394f6a7078d5cdc720437a762003e314fd2494aa0d4b88b3325b1303bc"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry-2/postgres-payloads.csv.gz",
+      "bytes": 31652535,
+      "sha256": "863fef3acdf54c737c2316dc1eac3bffbe1d7dedcdfceca45cde5558e3b7c0f3"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry-2/postgres-totals.csv.gz",
+      "bytes": 3299243,
+      "sha256": "c86e726a0754bcb29f89a6b0542fdf8c39c5df30ad39167420b2198db8be7695"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry-2/postgres.jsonl",
+      "bytes": 289111,
+      "sha256": "2cb58497f88fa2dc532e83899da4b1f50bc44a64190c5f844ff06feb3c0bd3ae"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry-2/postgres.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry-2/processing-host.jsonl",
+      "bytes": 1135993,
+      "sha256": "0eae1574d4b26af52f8374226f347ea8ce15dd73e508f9a2f4e8a122df12220e"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry-2/processing-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry-2/queues.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry-2/rabbit-docker.log",
+      "bytes": 24264,
+      "sha256": "a27ba27e1f7ec107876356579b84e705e98e2ba8b2fc775482243f4d256852ba"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry-2/rabbit-docker.log.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-retry-2/swipe_metrics_full.csv.gz",
+      "bytes": 51486787,
+      "sha256": "ef23fef2e92e510f8b148910dba70d87566127c4b85ead9d2cb1829dca500612"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/stress-third-source-network/mac-wifi.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/transport-check-011334/queue.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b100-f100/accepted-payloads.csv.gz",
+      "bytes": 3204358,
+      "sha256": "dab326aa3c260a90b32c6ac18c2a15c508df7df6f65b475801493f3ec1d3a6da"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b100-f100/consumer.log",
+      "bytes": 628800,
+      "sha256": "0838871231377831c845409d26781362125c3c915be1c03fe4fc0bfb555ece8b"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b100-f100/consumer.log.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b100-f100/db-host.jsonl",
+      "bytes": 229857,
+      "sha256": "cc684f8ed3db22ac36153012f978a249467fa969e81eb0334e4635a041bd2536"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b100-f100/db-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b100-f100/ingest1-host.jsonl",
+      "bytes": 228784,
+      "sha256": "a4f733c6a1c7e37dfc0e0363353e28d8de9792655871c35c54a9d2c6d7192572"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b100-f100/ingest1-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b100-f100/ingest2-host.jsonl",
+      "bytes": 228811,
+      "sha256": "c5dee995cfda6fe196ee55e90b23d5dfd3b6568e3c346aac89b70ebe6b2d5568"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b100-f100/ingest2-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b100-f100/postgres-payloads.csv.gz",
+      "bytes": 3204358,
+      "sha256": "75c5cc2d3e3eadd92bbd5cc05d8194bfd09da2009a6d4f1df80af9bacb343e6b"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b100-f100/postgres-totals.csv.gz",
+      "bytes": 483898,
+      "sha256": "71e6e0dad28586fa55d3d71fe18508849c49271175ff07114c01a7864e2434d5"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b100-f100/postgres.jsonl",
+      "bytes": 59600,
+      "sha256": "99387339a6ddd65701ca02a54d8261b6c20a6b67096439646601163b80fad08e"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b100-f100/postgres.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b100-f100/processing-host.jsonl",
+      "bytes": 243316,
+      "sha256": "23bed02b7abafa3b941cd6ce5cae764b7b12fcd5d1dc721285d475471a52211d"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b100-f100/processing-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b100-f100/queues.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b100-f100/rabbit-docker.log",
+      "bytes": 5189,
+      "sha256": "360f3e96c3181cdae4423e082a7335ad3aeec045e1d5d4129c6743f1f1fa0e4b"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b100-f100/rabbit-docker.log.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b100-f100/swipe_metrics_full.csv.gz",
+      "bytes": 5201569,
+      "sha256": "c6e5ee1964fd91b3324c5c8abd46fda03eee268c4f82e38a09e15e0d9e423452"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b1000-f500/accepted-payloads.csv.gz",
+      "bytes": 3204398,
+      "sha256": "327dc9b1c2803e5bb11d3d424562c6d43dc5733b0eda3c733a1f5dfa29f6c439"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b1000-f500/consumer.log",
+      "bytes": 622634,
+      "sha256": "ef35ac71f1fb74e5f447f52398706aae34f7bd9981fed4ef9209bc7b69a3ae95"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b1000-f500/consumer.log.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b1000-f500/db-host.jsonl",
+      "bytes": 234513,
+      "sha256": "b0171df4803ce9636c8841c1509168ca777ddbda150ec64ff9d92a0e86b6346c"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b1000-f500/db-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b1000-f500/ingest1-host.jsonl",
+      "bytes": 233270,
+      "sha256": "3aaeb6455011f3ccc8b6b7b754547ab14a44e79507b678bea597e0b750fb0d1a"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b1000-f500/ingest1-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b1000-f500/ingest2-host.jsonl",
+      "bytes": 233322,
+      "sha256": "db322aedafee7de93a4eff547e60773b424eeb08816b190831ef3eaf00a5d091"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b1000-f500/ingest2-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b1000-f500/postgres-payloads.csv.gz",
+      "bytes": 3204398,
+      "sha256": "042941b989157a0a4a28711ee9161c6a47389721bc5dfde19a15f35d404c2314"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b1000-f500/postgres-totals.csv.gz",
+      "bytes": 483562,
+      "sha256": "f96a866d126267e9e22aed18efdaea0179d1e1c0ad193bdf6e7d902c91bbc53e"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b1000-f500/postgres.jsonl",
+      "bytes": 60143,
+      "sha256": "b4de08c3b72e8158c6a0947b9ae117e88608648cb5f4ea2eb3f9765a137b1751"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b1000-f500/postgres.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b1000-f500/processing-host.jsonl",
+      "bytes": 248138,
+      "sha256": "ef644a61d55f402d21cd1aba0022f1ec9a30d9140f5db06989f54587dc8ee9a2"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b1000-f500/processing-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b1000-f500/queues.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b1000-f500/rabbit-docker.log",
+      "bytes": 5179,
+      "sha256": "5cb5aca3ce3ff0018c03e315a89620cb68adce7805362f9360b73ecb8fae1295"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b1000-f500/rabbit-docker.log.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b1000-f500/swipe_metrics_full.csv.gz",
+      "bytes": 5208580,
+      "sha256": "2db703365a73d87d7d58ad7753da58506e0cd2c5d5921fd6431bafb855e7b10e"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b500-f100/accepted-payloads.csv.gz",
+      "bytes": 3203775,
+      "sha256": "3489243ee189b36956d4ccd57b04b6651dbcaf2865f083c848f48cb2a65b07cf"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b500-f100/consumer.log",
+      "bytes": 662527,
+      "sha256": "b7a616e7aa5ec11ef12a8626c836de98a6f88835abf00178d4c5c9d0ed9b9adc"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b500-f100/consumer.log.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b500-f100/db-host.jsonl",
+      "bytes": 234416,
+      "sha256": "f7e9a960143942b73c431d22485696bcb6ac23ddc8d35e29652fb685a5a84071"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b500-f100/db-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b500-f100/ingest1-host.jsonl",
+      "bytes": 233270,
+      "sha256": "e24a2e5babdffdeecf1ebde592f1e61b58bc70a9fcf355dd66139efaeb19ca6c"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b500-f100/ingest1-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b500-f100/ingest2-host.jsonl",
+      "bytes": 233322,
+      "sha256": "c64d1fd306e8cf1f31b41cfaaf7b5f73d2eabd3968d2708bca989c9035b6ff66"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b500-f100/ingest2-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b500-f100/postgres-payloads.csv.gz",
+      "bytes": 3203775,
+      "sha256": "5adac61ede5d46a09371e2f4f1b45a92c5ef98c892a3931ca9eab07dcffc4458"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b500-f100/postgres-totals.csv.gz",
+      "bytes": 484310,
+      "sha256": "a7cf72f567db86d1a505af7e3984e3005a6354310fd943972528369edd2c367b"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b500-f100/postgres.jsonl",
+      "bytes": 61247,
+      "sha256": "b7a021c186494e6b19e09df09f04dab2ed3de7a1a6d79bb131153f8f067ee39e"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b500-f100/postgres.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b500-f100/processing-host.jsonl",
+      "bytes": 248121,
+      "sha256": "adf3d8ef4a945f066f9be55914116052dcfbe5072ceebfcb218820f6f0f5e10f"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b500-f100/processing-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b500-f100/queues.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b500-f100/rabbit-docker.log",
+      "bytes": 5409,
+      "sha256": "372289ab9e031005925da905035d5edf6031a5254b9d8e436db078afd31eef38"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b500-f100/rabbit-docker.log.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b500-f100/swipe_metrics_full.csv.gz",
+      "bytes": 5203288,
+      "sha256": "618a92b3787b1fa0f8032c97cd0ac39446e679d6e02606151f5b9614130ed25d"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f1000/accepted-payloads.csv.gz",
+      "bytes": 3203617,
+      "sha256": "e98702e54a648b93bb1ea0008f69c0f10bf0cf01f30a27dfe6a7deb241ce2cab"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f1000/consumer.log",
+      "bytes": 619645,
+      "sha256": "edb785ba9768250516b23fe36b01d156116c979b0f72d9abcb1fb569ede3844d"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f1000/consumer.log.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f1000/db-host.jsonl",
+      "bytes": 230061,
+      "sha256": "70fafae965f11a3069926a68189e1be85c8a0bedc2832b96ea4cfeb56bbd56eb"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f1000/db-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f1000/ingest1-host.jsonl",
+      "bytes": 233306,
+      "sha256": "85f9da15837f44723032b4bad2533336d176a82c62689453a6ff111c61c2445d"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f1000/ingest1-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f1000/ingest2-host.jsonl",
+      "bytes": 233322,
+      "sha256": "a71ed6c7b1c78bc70b1c3fb859022a44f9826f86ff39db9b865c9ec71414fa5d"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f1000/ingest2-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f1000/postgres-payloads.csv.gz",
+      "bytes": 3203617,
+      "sha256": "7f0a1e548e297227ad6993610aff0ea235f3bb030de8b1a9a46702c99fb9914d"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f1000/postgres-totals.csv.gz",
+      "bytes": 484127,
+      "sha256": "c3b2448492fb6f0ae89dbefd1ab98088a8a01b7e0a91a9d98ba5a72dba1d48df"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f1000/postgres.jsonl",
+      "bytes": 59388,
+      "sha256": "f44f66d64cab5a3d7466f0a29ded58a2f6d6f410aa82769381c0c602b5c99656"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f1000/postgres.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f1000/processing-host.jsonl",
+      "bytes": 243679,
+      "sha256": "d382498052bca7ff8f118eb716c238399588d4ff1cb9c804863be29d80069a77"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f1000/processing-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f1000/queues.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f1000/rabbit-docker.log",
+      "bytes": 5180,
+      "sha256": "2c14c159cb2427a082ebb65ad5f4d42130c3516b3cd86b78429ef4929368c79b"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f1000/rabbit-docker.log.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f1000/swipe_metrics_full.csv.gz",
+      "bytes": 5210125,
+      "sha256": "1cc79f1bd519ee83e64e46c13aabcafc1c606160a67844d5f7afb6d229a3ea6e"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f500/accepted-payloads.csv.gz",
+      "bytes": 3202974,
+      "sha256": "122b45157605cd02767ff3f943588eeaa8abcab9061c8bb2a89b3178875d2a80"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f500/consumer.log",
+      "bytes": 626632,
+      "sha256": "da8a1b75d21cd2ec3a754353b93b3697312e72495cda6431ebea8796cae6edf4"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f500/consumer.log.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f500/db-host.jsonl",
+      "bytes": 234573,
+      "sha256": "f702ae986673996a25e8657b91e6e950479016cf326f162ad18c909b1a725398"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f500/db-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f500/ingest1-host.jsonl",
+      "bytes": 233271,
+      "sha256": "aefebe54d4357f01dc9ff3e2bea09485639da04f33d4126a02104b52857a901d"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f500/ingest1-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f500/ingest2-host.jsonl",
+      "bytes": 233322,
+      "sha256": "14e7a11713914e960266f12a5ee734ebf5b9755261c2ea6892bb7020a6cb01d3"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f500/ingest2-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f500/postgres-payloads.csv.gz",
+      "bytes": 3202974,
+      "sha256": "6f947cfc4a39c4f975d33052e7a4197201a9397112277902f9dd814aa92d0960"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f500/postgres-totals.csv.gz",
+      "bytes": 484056,
+      "sha256": "9a1be3832e16984c7164655e74036da9120404b6b618d27688a84e1611386509"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f500/postgres.jsonl",
+      "bytes": 60627,
+      "sha256": "c6d7ca534ec5d06d423af28e25e4846fdbab4c3886dcf47bcdbed911bb6507f0"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f500/postgres.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f500/processing-host.jsonl",
+      "bytes": 248288,
+      "sha256": "882d211e0bb333bd61706d94fcb4a4ceaddf779577580f67ef50d7fecb82775c"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f500/processing-host.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f500/queues.jsonl.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f500/rabbit-docker.log",
+      "bytes": 5205,
+      "sha256": "98a2541eb5977572479ab6e4193160cb6ab84fe4ecc13baf5a5e6fd3fc63e4dc"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f500/rabbit-docker.log.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-b5000-f500/swipe_metrics_full.csv.gz",
+      "bytes": 5213079,
+      "sha256": "7cb286c9f62fed67cc106fcc7bfb033b3cf29b765d397917aab6874d877e11ee"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-source-network/mac-wifi.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-source-network-first-profile/mac-wifi.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/tuning-source-network-first-provisioning-attempt/mac-wifi.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/wifi-preflight-012206/queue.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/wifi-preflight-012206/route-start.json",
+      "bytes": 377,
+      "sha256": "0297375fb6bbbd65d71283e20ec328d5069434e4e801c189bf8ad74d4821436d"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/wifi-preflight-012206/wifi-monitor.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/wifi-preflight-013133/queue.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/wifi-preflight-013133/route-start.json",
+      "bytes": 377,
+      "sha256": "98fa7ee20a472f22d703654b192ec3aa43e54d6e9bb91ee6594825cbb2cd493a"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/wifi-preflight-013133/wifi-monitor.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/wifi-preflight-013250/queue.stderr",
+      "bytes": 222,
+      "sha256": "048e2ba89ae430962e02f5341cf60c694fb7e131cb417790075a56b32ca09992"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/wifi-preflight-013250/route-start.json",
+      "bytes": 377,
+      "sha256": "03c296838fd39261ed76d619e2546b05e36db8035385476a74500cc85ba1a3de"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/wifi-preflight-013250/wifi-monitor.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "results/aws-benchmarks/20261204T232133Z/wifi-preflight-analysis.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

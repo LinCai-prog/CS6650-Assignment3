@@ -1,0 +1,953 @@
+{
+  "Before": {
+    "startUtc": "2026-12-05T01:51:15+00:00",
+    "endUtc": "2026-12-05T01:52:15+00:00",
+    "client": {
+      "observedHttp201": 58394,
+      "logicalSends": 58398
+    },
+    "client201": {
+      "n": 58394,
+      "p50Ms": 20.344667,
+      "p95Ms": 86.461458,
+      "p99Ms": 102.062167,
+      "maxMs": 1060.361709
+    },
+    "clientOccupiedWorkers": {
+      "mean": 31.749140552679698,
+      "peak": 96,
+      "all96Seconds": 1.5447826385498047
+    },
+    "tomcat201Counts": {
+      "ingest1": 29200,
+      "ingest2": 29199
+    },
+    "broker": {
+      "publish": 55416,
+      "deliver": 58322,
+      "ack": 58339,
+      "redeliver": 0
+    },
+    "consumer": {
+      "sampleStart": "2026-12-05T01:51:14.007439Z",
+      "sampleEnd": "2026-12-05T01:52:14.367117Z",
+      "seconds": 60.35967803001404,
+      "newSwipeRows": 58700,
+      "newSwipeRowsPerSecond": 972.5035307645485,
+      "ackDeliveriesSent": 58800,
+      "registeredDeliveries": 58761,
+      "registeredPerSecond": 973.5141392036735,
+      "jdbc": {
+        "peakWaiting": 0,
+        "peakActive": 1
+      },
+      "txP95UpperMs": 32.768
+    },
+    "postgres": {
+      "statementCalls": 2600,
+      "blocksHit": 1393344,
+      "blocksRead": 98301,
+      "lockWaiters": 0,
+      "instanceReadBytes": 805838848,
+      "instanceWriteBytes": 840990720,
+      "instanceReadMs": 328.91999999999825,
+      "instanceWriteMs": 621.0880000000034,
+      "databaseReadMs": 286.21099999999933,
+      "databaseWriteMs": 440.42199999999866,
+      "deadlocks": 0,
+      "rollbackCount": 0,
+      "samples": 30,
+      "queriesPerSecond": 44.79051811678287,
+      "databaseBlockHitPct": 93.40989310459258,
+      "peakActiveConnections": 1,
+      "peakConnections": 6,
+      "peakLockWaiters": 0,
+      "maximumSampledLockWaitAgeMs": 0,
+      "instanceReadMiBPerSec": 13.23917811487324,
+      "instanceWriteMiBPerSec": 13.816690474365775
+    },
+    "host": {
+      "db": {
+        "meanCpuBusyPct": 7.909920856081752,
+        "meanIoWaitPct": 7.224140466607524,
+        "peakStealPct": 4.236453201970444
+      },
+      "processing": {
+        "meanCpuBusyPct": 61.944296675070234,
+        "meanIoWaitPct": 0.027230288917655804,
+        "peakStealPct": 3.300970873786408
+      },
+      "ingest1": {
+        "meanCpuBusyPct": 10.108607819088872,
+        "meanIoWaitPct": 0.009036688957166092,
+        "peakStealPct": 10.486891385767791
+      },
+      "ingest2": {
+        "meanCpuBusyPct": 7.900698042767587,
+        "meanIoWaitPct": 0.0,
+        "peakStealPct": 9.177820267686425
+      }
+    },
+    "clientMeanPctOneCore": 25.3,
+    "cloudWatchOverlappingBuckets": {
+      "ingest2": {
+        "CPUCreditBalance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 90.4611919
+          }
+        ],
+        "CPUCreditUsage": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.87348965
+          }
+        ],
+        "CPUSurplusCreditBalance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "CPUSurplusCreditsCharged": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "CPUUtilization": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 10.147183965289093
+          }
+        ],
+        "StatusCheckFailed": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_AttachedEBS": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_Instance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_System": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ]
+      },
+      "processing": {
+        "CPUCreditBalance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 71.62577121666666
+          }
+        ],
+        "CPUCreditUsage": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 4.347875416666667
+          }
+        ],
+        "CPUSurplusCreditBalance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "CPUSurplusCreditsCharged": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "CPUUtilization": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 52.51302754856812
+          }
+        ],
+        "StatusCheckFailed": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_AttachedEBS": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_Instance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_System": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ]
+      },
+      "db": {
+        "CPUCreditBalance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 158.32952768333334
+          }
+        ],
+        "CPUCreditUsage": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.7340476166666666
+          }
+        ],
+        "CPUSurplusCreditBalance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "CPUSurplusCreditsCharged": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "CPUUtilization": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 8.464984372118654
+          }
+        ],
+        "StatusCheckFailed": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_AttachedEBS": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_Instance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_System": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ]
+      },
+      "ingest1": {
+        "CPUCreditBalance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 89.9269809
+          }
+        ],
+        "CPUCreditUsage": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.9279079666666666
+          }
+        ],
+        "CPUSurplusCreditBalance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "CPUSurplusCreditsCharged": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "CPUUtilization": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 11.227480795379634
+          }
+        ],
+        "StatusCheckFailed": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_AttachedEBS": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_Instance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_System": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ]
+      }
+    }
+  },
+  "Dip": {
+    "startUtc": "2026-12-05T01:52:15+00:00",
+    "endUtc": "2026-12-05T01:53:15+00:00",
+    "client": {
+      "observedHttp201": 47339,
+      "logicalSends": 47332
+    },
+    "client201": {
+      "n": 47339,
+      "p50Ms": 20.514084,
+      "p95Ms": 226.367292,
+      "p99Ms": 423.150041,
+      "maxMs": 1519.862917
+    },
+    "clientOccupiedWorkers": {
+      "mean": 46.67709370454153,
+      "peak": 96,
+      "all96Seconds": 12.389447212219238
+    },
+    "tomcat201Counts": {
+      "ingest1": 23665,
+      "ingest2": 23668
+    },
+    "broker": {
+      "publish": 56276,
+      "deliver": 49964,
+      "ack": 49941,
+      "redeliver": 0
+    },
+    "consumer": {
+      "sampleStart": "2026-12-05T01:52:14.367117Z",
+      "sampleEnd": "2026-12-05T01:53:14.439460Z",
+      "seconds": 60.07234311103821,
+      "newSwipeRows": 47424,
+      "newSwipeRowsPerSecond": 789.4481477498072,
+      "ackDeliveriesSent": 47424,
+      "registeredDeliveries": 47410,
+      "registeredPerSecond": 789.215095411993,
+      "jdbc": {
+        "peakWaiting": 0,
+        "peakActive": 1
+      },
+      "txP95UpperMs": 32.768
+    },
+    "postgres": {
+      "statementCalls": 2214,
+      "blocksHit": 1114444,
+      "blocksRead": 103584,
+      "lockWaiters": 0,
+      "instanceReadBytes": 849117184,
+      "instanceWriteBytes": 699514880,
+      "instanceReadMs": 317.55599999999686,
+      "instanceWriteMs": 449.0929999999935,
+      "databaseReadMs": 281.3739999999998,
+      "databaseWriteMs": 302.41899999999805,
+      "deadlocks": 0,
+      "rollbackCount": 0,
+      "samples": 30,
+      "queriesPerSecond": 38.134936250411215,
+      "databaseBlockHitPct": 91.49576200218713,
+      "peakActiveConnections": 1,
+      "peakConnections": 6,
+      "peakLockWaiters": 0,
+      "maximumSampledLockWaitAgeMs": 0,
+      "instanceReadMiBPerSec": 13.948038096444584,
+      "instanceWriteMiBPerSec": 11.490593264533276
+    },
+    "host": {
+      "db": {
+        "meanCpuBusyPct": 6.8835008342378226,
+        "meanIoWaitPct": 5.9371228170229395,
+        "peakStealPct": 1.3013013013013013
+      },
+      "processing": {
+        "meanCpuBusyPct": 41.127379343385726,
+        "meanIoWaitPct": 0.0638039481667923,
+        "peakStealPct": 3.0632411067193677
+      },
+      "ingest1": {
+        "meanCpuBusyPct": 8.239892215143115,
+        "meanIoWaitPct": 0.03593478391121777,
+        "peakStealPct": 2.270483711747285
+      },
+      "ingest2": {
+        "meanCpuBusyPct": 6.830989938868767,
+        "meanIoWaitPct": 0.01851508979818552,
+        "peakStealPct": 2.5440313111545985
+      }
+    },
+    "clientMeanPctOneCore": 17.983333333333334,
+    "cloudWatchOverlappingBuckets": {
+      "ingest2": {
+        "CPUCreditBalance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 90.4611919
+          }
+        ],
+        "CPUCreditUsage": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.87348965
+          }
+        ],
+        "CPUSurplusCreditBalance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "CPUSurplusCreditsCharged": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "CPUUtilization": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 10.147183965289093
+          }
+        ],
+        "StatusCheckFailed": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_AttachedEBS": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_Instance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_System": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ]
+      },
+      "processing": {
+        "CPUCreditBalance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 71.62577121666666
+          }
+        ],
+        "CPUCreditUsage": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 4.347875416666667
+          }
+        ],
+        "CPUSurplusCreditBalance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "CPUSurplusCreditsCharged": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "CPUUtilization": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 52.51302754856812
+          }
+        ],
+        "StatusCheckFailed": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_AttachedEBS": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_Instance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_System": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ]
+      },
+      "db": {
+        "CPUCreditBalance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 158.32952768333334
+          }
+        ],
+        "CPUCreditUsage": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.7340476166666666
+          }
+        ],
+        "CPUSurplusCreditBalance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "CPUSurplusCreditsCharged": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "CPUUtilization": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 8.464984372118654
+          }
+        ],
+        "StatusCheckFailed": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_AttachedEBS": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_Instance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_System": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ]
+      },
+      "ingest1": {
+        "CPUCreditBalance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 89.9269809
+          }
+        ],
+        "CPUCreditUsage": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.9279079666666666
+          }
+        ],
+        "CPUSurplusCreditBalance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "CPUSurplusCreditsCharged": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "CPUUtilization": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 11.227480795379634
+          }
+        ],
+        "StatusCheckFailed": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_AttachedEBS": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_Instance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_System": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ]
+      }
+    }
+  },
+  "After": {
+    "startUtc": "2026-12-05T01:53:15+00:00",
+    "endUtc": "2026-12-05T01:54:15+00:00",
+    "client": {
+      "observedHttp201": 59182,
+      "logicalSends": 59182
+    },
+    "client201": {
+      "n": 59182,
+      "p50Ms": 20.019333,
+      "p95Ms": 86.799083,
+      "p99Ms": 106.189334,
+      "maxMs": 245.520042
+    },
+    "clientOccupiedWorkers": {
+      "mean": 30.55665930509567,
+      "peak": 96,
+      "all96Seconds": 0.7297890186309814
+    },
+    "tomcat201Counts": {
+      "ingest1": 29593,
+      "ingest2": 29592
+    },
+    "broker": {
+      "publish": 49990,
+      "deliver": 56841,
+      "ack": 56752,
+      "redeliver": 0
+    },
+    "consumer": {
+      "sampleStart": "2026-12-05T01:53:14.439460Z",
+      "sampleEnd": "2026-12-05T01:54:15.058593Z",
+      "seconds": 60.61913299560547,
+      "newSwipeRows": 59798,
+      "newSwipeRowsPerSecond": 986.4542273201929,
+      "ackDeliveriesSent": 59798,
+      "registeredDeliveries": 59794,
+      "registeredPerSecond": 986.3882415529552,
+      "jdbc": {
+        "peakWaiting": 0,
+        "peakActive": 1
+      },
+      "txP95UpperMs": 32.768
+    },
+    "postgres": {
+      "statementCalls": 2654,
+      "blocksHit": 1406550,
+      "blocksRead": 111306,
+      "lockWaiters": 0,
+      "instanceReadBytes": 912375808,
+      "instanceWriteBytes": 936894464,
+      "instanceReadMs": 388.77200000000084,
+      "instanceWriteMs": 677.6869999999981,
+      "databaseReadMs": 340.95500000000175,
+      "databaseWriteMs": 516.0149999999994,
+      "deadlocks": 0,
+      "rollbackCount": 0,
+      "samples": 30,
+      "queriesPerSecond": 45.71526995001596,
+      "databaseBlockHitPct": 92.66689330213143,
+      "peakActiveConnections": 1,
+      "peakConnections": 6,
+      "peakLockWaiters": 0,
+      "maximumSampledLockWaitAgeMs": 0,
+      "instanceReadMiBPerSec": 14.98767330978322,
+      "instanceWriteMiBPerSec": 15.390443311903834
+    },
+    "host": {
+      "db": {
+        "meanCpuBusyPct": 7.962369070804634,
+        "meanIoWaitPct": 9.20044734332742,
+        "peakStealPct": 3.2803180914512926
+      },
+      "processing": {
+        "meanCpuBusyPct": 54.619262464725324,
+        "meanIoWaitPct": 0.04466983044663266,
+        "peakStealPct": 3.0511811023622046
+      },
+      "ingest1": {
+        "meanCpuBusyPct": 9.682681790120181,
+        "meanIoWaitPct": 0.0,
+        "peakStealPct": 14.618834080717487
+      },
+      "ingest2": {
+        "meanCpuBusyPct": 8.285487961395063,
+        "meanIoWaitPct": 0.01831117659451762,
+        "peakStealPct": 14.722222222222223
+      }
+    },
+    "clientMeanPctOneCore": 25.166666666666668,
+    "cloudWatchOverlappingBuckets": {
+      "ingest2": {
+        "CPUCreditBalance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 90.4611919
+          }
+        ],
+        "CPUCreditUsage": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.87348965
+          }
+        ],
+        "CPUSurplusCreditBalance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "CPUSurplusCreditsCharged": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "CPUUtilization": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 10.147183965289093
+          }
+        ],
+        "StatusCheckFailed": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_AttachedEBS": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_Instance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_System": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ]
+      },
+      "processing": {
+        "CPUCreditBalance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 71.62577121666666
+          }
+        ],
+        "CPUCreditUsage": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 4.347875416666667
+          }
+        ],
+        "CPUSurplusCreditBalance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "CPUSurplusCreditsCharged": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "CPUUtilization": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 52.51302754856812
+          }
+        ],
+        "StatusCheckFailed": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_AttachedEBS": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_Instance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_System": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ]
+      },
+      "db": {
+        "CPUCreditBalance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 158.32952768333334
+          }
+        ],
+        "CPUCreditUsage": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.7340476166666666
+          }
+        ],
+        "CPUSurplusCreditBalance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "CPUSurplusCreditsCharged": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "CPUUtilization": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 8.464984372118654
+          }
+        ],
+        "StatusCheckFailed": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_AttachedEBS": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_Instance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_System": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ]
+      },
+      "ingest1": {
+        "CPUCreditBalance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 89.9269809
+          }
+        ],
+        "CPUCreditUsage": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.9279079666666666
+          }
+        ],
+        "CPUSurplusCreditBalance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "CPUSurplusCreditsCharged": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "CPUUtilization": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 11.227480795379634
+          }
+        ],
+        "StatusCheckFailed": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_AttachedEBS": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_Instance": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ],
+        "StatusCheckFailed_System": [
+          {
+            "bucketStart": "2026-12-05T01:50:00+00:00",
+            "value": 0.0
+          }
+        ]
+      }
+    }
+  }
+}

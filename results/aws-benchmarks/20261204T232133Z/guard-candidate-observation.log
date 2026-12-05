@@ -1,0 +1,6 @@
+PASS threshold-boundary (original guard=False)
+PASS partial-line (original guard=False)
+PASS timestamp-validation (original guard=False)
+PASS genuinely-stale (original guard=False)
+PASS buffered-breach (original guard=False)
+PASS buffered-recovery (original guard=False)

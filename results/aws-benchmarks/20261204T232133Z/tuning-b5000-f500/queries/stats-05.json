@@ -1,0 +1,50 @@
+{
+  "skierId": "57840",
+  "consistency": "committed",
+  "totalRuns": 7,
+  "totalVertical": 2032,
+  "perResortDay": [
+    {
+      "resortId": "1",
+      "dayId": "34",
+      "totalRuns": 1,
+      "totalVertical": 223,
+      "favoriteLift": 27
+    },
+    {
+      "resortId": "2",
+      "dayId": "34",
+      "totalRuns": 1,
+      "totalVertical": 340,
+      "favoriteLift": 35
+    },
+    {
+      "resortId": "3",
+      "dayId": "34",
+      "totalRuns": 1,
+      "totalVertical": 296,
+      "favoriteLift": 37
+    },
+    {
+      "resortId": "6",
+      "dayId": "34",
+      "totalRuns": 2,
+      "totalVertical": 469,
+      "favoriteLift": 19
+    },
+    {
+      "resortId": "7",
+      "dayId": "34",
+      "totalRuns": 1,
+      "totalVertical": 368,
+      "favoriteLift": 25
+    },
+    {
+      "resortId": "9",
+      "dayId": "34",
+      "totalRuns": 1,
+      "totalVertical": 336,
+      "favoriteLift": 18
+    }
+  ]
+}

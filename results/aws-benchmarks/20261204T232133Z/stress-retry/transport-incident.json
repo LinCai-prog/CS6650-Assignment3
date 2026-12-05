@@ -1,0 +1,193 @@
+{
+  "trigger": {
+    "detectedUtc": "2026-12-05T01:11:33.380855+00:00",
+    "lastFreshBrokerUtc": "2026-12-05T01:11:28.297000+00:00",
+    "lastSeenBrokerUtc": "2026-12-05T01:11:28.297000+00:00",
+    "monotonicSecondsSinceFreshSample": 5.012304125004448,
+    "timeoutSeconds": 5.0
+  },
+  "lastCapturedBefore": {
+    "brokerUtc": "2026-12-05T01:11:28.297Z",
+    "receivedUtc": "2026-12-05T01:11:28.350985Z",
+    "brokerToWriterMs": 53.985,
+    "maxResortMessages": 3
+  },
+  "firstCapturedAfter": {
+    "brokerUtc": "2026-12-05T01:11:29.299Z",
+    "receivedUtc": "2026-12-05T01:11:53.946783Z",
+    "brokerToWriterMs": 24647.783,
+    "maxResortMessages": 0
+  },
+  "arrivalGapMs": 25595.798,
+  "httpRequestTimeoutLogLines": 78,
+  "surrounding": [
+    {
+      "brokerUtc": "2026-12-05T01:11:20.283Z",
+      "receivedUtc": "2026-12-05T01:11:20.294258Z",
+      "brokerToWriterMs": 11.258,
+      "maxResortMessages": 7
+    },
+    {
+      "brokerUtc": "2026-12-05T01:11:21.298Z",
+      "receivedUtc": "2026-12-05T01:11:21.310802Z",
+      "brokerToWriterMs": 12.802,
+      "maxResortMessages": 19
+    },
+    {
+      "brokerUtc": "2026-12-05T01:11:22.290Z",
+      "receivedUtc": "2026-12-05T01:11:22.299190Z",
+      "brokerToWriterMs": 9.19,
+      "maxResortMessages": 14
+    },
+    {
+      "brokerUtc": "2026-12-05T01:11:23.294Z",
+      "receivedUtc": "2026-12-05T01:11:23.327086Z",
+      "brokerToWriterMs": 33.086,
+      "maxResortMessages": 15
+    },
+    {
+      "brokerUtc": "2026-12-05T01:11:24.290Z",
+      "receivedUtc": "2026-12-05T01:11:24.309536Z",
+      "brokerToWriterMs": 19.536,
+      "maxResortMessages": 15
+    },
+    {
+      "brokerUtc": "2026-12-05T01:11:25.291Z",
+      "receivedUtc": "2026-12-05T01:11:25.299182Z",
+      "brokerToWriterMs": 8.182,
+      "maxResortMessages": 14
+    },
+    {
+      "brokerUtc": "2026-12-05T01:11:26.292Z",
+      "receivedUtc": "2026-12-05T01:11:26.306713Z",
+      "brokerToWriterMs": 14.713,
+      "maxResortMessages": 15
+    },
+    {
+      "brokerUtc": "2026-12-05T01:11:27.297Z",
+      "receivedUtc": "2026-12-05T01:11:27.632092Z",
+      "brokerToWriterMs": 335.092,
+      "maxResortMessages": 5
+    },
+    {
+      "brokerUtc": "2026-12-05T01:11:28.297Z",
+      "receivedUtc": "2026-12-05T01:11:28.350985Z",
+      "brokerToWriterMs": 53.985,
+      "maxResortMessages": 3
+    },
+    {
+      "brokerUtc": "2026-12-05T01:11:29.299Z",
+      "receivedUtc": "2026-12-05T01:11:53.946783Z",
+      "brokerToWriterMs": 24647.783,
+      "maxResortMessages": 0
+    },
+    {
+      "brokerUtc": "2026-12-05T01:11:30.299Z",
+      "receivedUtc": "2026-12-05T01:11:53.947895Z",
+      "brokerToWriterMs": 23648.895,
+      "maxResortMessages": 3
+    },
+    {
+      "brokerUtc": "2026-12-05T01:11:31.300Z",
+      "receivedUtc": "2026-12-05T01:11:53.947919Z",
+      "brokerToWriterMs": 22647.919,
+      "maxResortMessages": 0
+    },
+    {
+      "brokerUtc": "2026-12-05T01:11:32.301Z",
+      "receivedUtc": "2026-12-05T01:11:53.959578Z",
+      "brokerToWriterMs": 21658.578,
+      "maxResortMessages": 0
+    },
+    {
+      "brokerUtc": "2026-12-05T01:11:33.302Z",
+      "receivedUtc": "2026-12-05T01:11:53.959608Z",
+      "brokerToWriterMs": 20657.608,
+      "maxResortMessages": 0
+    },
+    {
+      "brokerUtc": "2026-12-05T01:11:34.303Z",
+      "receivedUtc": "2026-12-05T01:11:53.959952Z",
+      "brokerToWriterMs": 19656.952,
+      "maxResortMessages": 0
+    },
+    {
+      "brokerUtc": "2026-12-05T01:11:35.304Z",
+      "receivedUtc": "2026-12-05T01:11:53.959966Z",
+      "brokerToWriterMs": 18655.966,
+      "maxResortMessages": 0
+    },
+    {
+      "brokerUtc": "2026-12-05T01:11:36.305Z",
+      "receivedUtc": "2026-12-05T01:11:53.972826Z",
+      "brokerToWriterMs": 17667.826,
+      "maxResortMessages": 0
+    },
+    {
+      "brokerUtc": "2026-12-05T01:11:37.306Z",
+      "receivedUtc": "2026-12-05T01:11:53.974398Z",
+      "brokerToWriterMs": 16668.398,
+      "maxResortMessages": 0
+    },
+    {
+      "brokerUtc": "2026-12-05T01:11:38.308Z",
+      "receivedUtc": "2026-12-05T01:11:53.974413Z",
+      "brokerToWriterMs": 15666.413,
+      "maxResortMessages": 0
+    },
+    {
+      "brokerUtc": "2026-12-05T01:11:39.308Z",
+      "receivedUtc": "2026-12-05T01:11:54.060268Z",
+      "brokerToWriterMs": 14752.268,
+      "maxResortMessages": 0
+    },
+    {
+      "brokerUtc": "2026-12-05T01:11:40.309Z",
+      "receivedUtc": "2026-12-05T01:11:54.060596Z",
+      "brokerToWriterMs": 13751.596,
+      "maxResortMessages": 0
+    },
+    {
+      "brokerUtc": "2026-12-05T01:11:41.310Z",
+      "receivedUtc": "2026-12-05T01:11:54.060928Z",
+      "brokerToWriterMs": 12750.928,
+      "maxResortMessages": 0
+    },
+    {
+      "brokerUtc": "2026-12-05T01:11:42.311Z",
+      "receivedUtc": "2026-12-05T01:11:54.060943Z",
+      "brokerToWriterMs": 11749.943,
+      "maxResortMessages": 0
+    },
+    {
+      "brokerUtc": "2026-12-05T01:11:43.312Z",
+      "receivedUtc": "2026-12-05T01:11:54.060954Z",
+      "brokerToWriterMs": 10748.954,
+      "maxResortMessages": 0
+    },
+    {
+      "brokerUtc": "2026-12-05T01:11:44.320Z",
+      "receivedUtc": "2026-12-05T01:11:54.060965Z",
+      "brokerToWriterMs": 9740.965,
+      "maxResortMessages": 0
+    },
+    {
+      "brokerUtc": "2026-12-05T01:11:45.320Z",
+      "receivedUtc": "2026-12-05T01:11:54.060975Z",
+      "brokerToWriterMs": 8740.975,
+      "maxResortMessages": 0
+    },
+    {
+      "brokerUtc": "2026-12-05T01:11:46.321Z",
+      "receivedUtc": "2026-12-05T01:11:54.075518Z",
+      "brokerToWriterMs": 7754.518,
+      "maxResortMessages": 0
+    },
+    {
+      "brokerUtc": "2026-12-05T01:11:47.322Z",
+      "receivedUtc": "2026-12-05T01:11:54.075546Z",
+      "brokerToWriterMs": 6753.546,
+      "maxResortMessages": 0
+    }
+  ]
+}

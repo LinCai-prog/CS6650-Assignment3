@@ -1,0 +1,23 @@
+Waiting for endurance before baseline. No submission-clock cutoff is applied to the queued reruns.
+Verified /Users/lincai/Desktop/CS6650/Assignment3/results/aws-benchmarks/20261204T232133Z/endurance/result.json
+kex_exchange_identification: read: Connection reset by peer
+Connection reset by 35.88.146.200 port 22
+Traceback (most recent call last):
+  File "/Users/lincai/Desktop/CS6650/Assignment3/results/aws-benchmarks/20261204T232133Z/benchmark-aws.py", line 395, in <module>
+    main()
+    ~~~~^^
+  File "/Users/lincai/Desktop/CS6650/Assignment3/results/aws-benchmarks/20261204T232133Z/benchmark-aws.py", line 360, in main
+    generation = int(stack.sql("SELECT generation FROM skitrak.consumer_owner"))
+                     ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lincai/Desktop/CS6650/Assignment3/results/aws-benchmarks/20261204T232133Z/benchmark-aws.py", line 49, in sql
+    return deploy.remote(deploy.DATABASE, command, stdin=statement + "\n").stdout.strip()
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lincai/Desktop/CS6650/Assignment3/results/aws-deployment/20261204T224450Z/aws-integration.py", line 21, in remote
+    return subprocess.run([*SSH, "ec2-user@" + host, command], input=stdin, text=True,
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                          stdout=subprocess.PIPE if capture else None, check=check, timeout=90)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['ssh', '-T', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=8', '-o', 'StrictHostKeyChecking=yes', '-i', '/Users/lincai/.ssh/cs6650-a3-key.pem', 'ec2-user@35.88.146.200', 'sudo -n -u postgres psql -XAt -v ON_ERROR_STOP=1 -d skitrak']' returned non-zero exit status 255.

@@ -1,0 +1,15 @@
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+sha256 Fingerprint=7C:3D:DB:3A:33:1E:09:65:84:B7:68:F3:F3:5B:75:CF:29:53:62:43:24:E1:4D:3F:2E:0C:80:D8:09:FE:93:4E
+Connecting to 172.31.24.245
+Can't use SSL_get_servername
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: CN=172.31.24.245
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: ECDH, prime256v1, 256 bits
+DONE

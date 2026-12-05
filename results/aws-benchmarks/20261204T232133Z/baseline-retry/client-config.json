@@ -1,0 +1,41 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "/Users/lincai/Desktop/CS6650/Assignment3/monitoring/guarded_client.py",
+    "--queues",
+    "/Users/lincai/Desktop/CS6650/Assignment3/results/aws-benchmarks/20261204T232133Z/baseline-retry/queues.jsonl",
+    "--output-dir",
+    "/Users/lincai/Desktop/CS6650/Assignment3/results/aws-benchmarks/20261204T232133Z/baseline-retry/guard",
+    "--stale-seconds",
+    "5",
+    "--",
+    "/Library/Java/JavaVirtualMachines/amazon-corretto-11.jdk/Contents/Home/bin/java",
+    "-Xms256m",
+    "-Xmx1400m",
+    "-Xlog:gc:file=client-gc.log",
+    "-cp",
+    "/Users/lincai/Desktop/CS6650/Assignment3/client-part2/target/classes",
+    "LoadClient",
+    "full",
+    "30",
+    "96",
+    "32"
+  ],
+  "env": {
+    "HTTP_BASE_URL": "http://cs6650-a3-alb-1711730961.us-west-2.elb.amazonaws.com/server-v2",
+    "WS_BASE_URL": "ws://cs6650-a3-alb-1711730961.us-west-2.elb.amazonaws.com/server-v2/leaderboard",
+    "LOAD_DAY_ID": "43",
+    "SKITRAK_REPORT_METRICS": "true",
+    "LOAD_TOTAL_EVENTS": "500000",
+    "TARGET_RPS": "600",
+    "WARMUP_TARGET_RPS": "300"
+  },
+  "started": "2026-12-05T00:39:16.514895Z",
+  "idealSendSeconds": 886.6666666666666,
+  "batchSize": 100,
+  "flushMs": 100,
+  "profile": null,
+  "database": "skitrak",
+  "rabbitVhost": "skitrak-a3",
+  "queueGuardSourceSha256": "42ef690bf4e238de17c2d1c176445424f950c827f72600b17c70fca4b4bef49a"
+}

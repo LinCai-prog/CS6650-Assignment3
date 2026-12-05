@@ -1,0 +1,54 @@
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+2026-12-04T22:55:43Z
+ip-172-31-16-7.us-west-2.compute.internal
+
+Service sockets
+LISTEN 0      4096     172.31.16.7:5672       0.0.0.0:*   
+LISTEN 0      4096       127.0.0.1:15672      0.0.0.0:*   
+
+Host memory (MiB)
+               total        used        free      shared  buff/cache   available
+Mem:            7819         614        5795          18        1410        6918
+Swap:              0           0           0
+
+Root filesystem
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p1   20G  2.6G   18G  13% /
+
+Host load
+2.03 0.66 0.27 1/244 34371
+rabbit=cs6650-a3-rabbitmq cpu=0.28% memory=124MiB / 7.637GiB
+MainPID=34133
+MemoryCurrent=190988288
+ActiveState=active
+SubState=running
+SKITRAK_JDBC_URL="jdbc:postgresql://172.31.24.245:5432/skitrak?sslmode=verify-full&sslrootcert=/etc/cs6650/postgres-ca.crt"
+SKITRAK_DB_USER="skitrak_writer"
+RABBITMQ_HOST="172.31.16.7"
+RABBITMQ_PORT="5672"
+RABBITMQ_USERNAME="skitrak"
+RABBITMQ_VHOST="skitrak-a3"
+SKITRAK_BATCH_MODE="MIXED"
+SKITRAK_BATCH_SIZE="100"
+SKITRAK_FLUSH_MS="100"
+SKITRAK_PREFETCH="1200"
+SKITRAK_RESORT_CAPACITY="1200"
+SKITRAK_GLOBAL_CAPACITY="12000"
+SKITRAK_PUBLICATION_CAPACITY="24000"
+SKITRAK_INTAKE_THREADS="4"
+SKITRAK_AGGREGATION_THREADS="4"
+SKITRAK_WRITERS="4"
+SKITRAK_WRITE_CONNECTIONS="6"
+SKITRAK_CHECKOUT_MS="2000"
+SKITRAK_BREAKER_THRESHOLD="3"
+SKITRAK_BREAKER_COOLDOWN_MS="2000"
+SKITRAK_ATTEMPTS="6"
+SKITRAK_RETRY_WINDOW_MS="30000"
+SKITRAK_RETRY_INITIAL_MS="100"
+SKITRAK_RETRY_CAP_MS="5000"
+SKITRAK_REPORT_MS="2000"
+SKITRAK_SHUTDOWN_MS="30000"
+600 root root /etc/cs6650/consumer-v3.env
+644 root root /etc/cs6650/postgres-ca.crt

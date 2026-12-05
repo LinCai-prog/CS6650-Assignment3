@@ -1,0 +1,22 @@
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+           name           |      setting       | unit |       source       | pending_restart 
+--------------------------+--------------------+------+--------------------+-----------------
+ autovacuum               | on                 |      | default            | f
+ checkpoint_timeout       | 300                | s    | default            | f
+ deadlock_timeout         | 200                | ms   | configuration file | f
+ effective_cache_size     | 524288             | 8kB  | default            | f
+ fsync                    | on                 |      | default            | f
+ log_lock_waits           | on                 |      | configuration file | f
+ max_connections          | 100                |      | configuration file | f
+ max_wal_size             | 1024               | MB   | configuration file | f
+ server_version           | 17.12              |      | default            | f
+ shared_buffers           | 16384              | 8kB  | configuration file | f
+ shared_preload_libraries | pg_stat_statements |      | configuration file | f
+ synchronous_commit       | on                 |      | default            | f
+ track_io_timing          | on                 |      | configuration file | f
+ wal_level                | replica            |      | default            | f
+ work_mem                 | 4096               | kB   | default            | f
+(15 rows)
+

@@ -1,0 +1,12 @@
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+a3t_20261204_b100_f100
+a3t_20261204_b500_f100
+0
+{a3t_20261204_b100_f100,a3t_20261204_b500_f100,a3t_20261204_b1000_f500,a3t_20261204_b5000_f500,a3t_20261204_b5000_f1000}|{skitrak_writer}|scram-sha-256
+{a3t_20261204_b100_f100,a3t_20261204_b500_f100,a3t_20261204_b1000_f500,a3t_20261204_b5000_f500,a3t_20261204_b5000_f1000}|{skitrak_reader}|scram-sha-256
+{a3t_20261204_b100_f100,a3t_20261204_b500_f100,a3t_20261204_b1000_f500,a3t_20261204_b5000_f500,a3t_20261204_b5000_f1000}|{skitrak_reader}|scram-sha-256
+{a3t_20261204_b100_f100,a3t_20261204_b500_f100,a3t_20261204_b1000_f500,a3t_20261204_b5000_f500,a3t_20261204_b5000_f1000}|{skitrak_writer,skitrak_reader}|reject
+{a3t_20261204_b100_f100,a3t_20261204_b500_f100,a3t_20261204_b1000_f500,a3t_20261204_b5000_f500,a3t_20261204_b5000_f1000}|{skitrak_writer,skitrak_reader}|reject
+2

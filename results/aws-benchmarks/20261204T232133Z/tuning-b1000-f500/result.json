@@ -1,0 +1,171 @@
+{
+  "status": "PASS",
+  "workload": "tuning-b1000-f500",
+  "targetRps": 600,
+  "day": 33,
+  "verification": {
+    "httpStatus": {
+      "201": 100000
+    },
+    "accepted": 100000,
+    "persisted": 100000,
+    "distinctEventIds": 100000,
+    "expected": 100000,
+    "clientExit": 0,
+    "payloadMatch": true,
+    "acceptedSortedSha256": "4dea561b86827dcc5d7e5c865344819e2885ac0d3680dedaa99657d6ea841873",
+    "databaseSortedSha256": "4dea561b86827dcc5d7e5c865344819e2885ac0d3680dedaa99657d6ea841873",
+    "aggregatesMatch": true,
+    "aggregateRows": 95085,
+    "metricsApiPersisted": 100000,
+    "phases": {
+      "WARMUP": {
+        "count": 32000,
+        "firstSendMs": 1796437249961,
+        "lastResponseMs": 1796437358823
+      },
+      "MAIN": {
+        "count": 68000,
+        "firstSendMs": 1796437358876,
+        "lastResponseMs": 1796437476981
+      }
+    },
+    "complete": true
+  },
+  "writePath": {
+    "newCommits": 100000,
+    "previouslyCommitted": 0,
+    "transactionLatencyUpperMs": {
+      "p50UpperMs": 32.768,
+      "p95UpperMs": 32.768,
+      "p99UpperMs": 65.536
+    },
+    "transactionSamples": 430,
+    "meanSustainedMainCommitsPerSecond": 574.3469223396487,
+    "intervalCommitRates": {
+      "n": 58,
+      "p50Ms": 626.1374955998112,
+      "p95Ms": 630.6726808786241,
+      "p99Ms": 631.2787368027507,
+      "maxMs": 631.2787368027507
+    },
+    "peakResortQueueDepth": 48,
+    "queueSamples": 254,
+    "maxQueues": {
+      "resort.2": 47,
+      "resort.6": 43,
+      "resort.8": 48,
+      "resort.9": 44,
+      "resort.1": 47,
+      "resort.7": 41,
+      "resort.3": 40,
+      "resort.5": 44,
+      "resort.10": 40,
+      "resort.4": 48
+    },
+    "batchSizes": {
+      "352": 1,
+      "204": 1,
+      "208": 1,
+      "74": 1,
+      "377": 1,
+      "382": 1,
+      "239": 1,
+      "242": 1,
+      "260": 1,
+      "263": 2,
+      "271": 1,
+      "272": 1,
+      "273": 1,
+      "123": 1,
+      "275": 1,
+      "276": 2,
+      "126": 1,
+      "278": 2,
+      "129": 2,
+      "279": 1,
+      "131": 1,
+      "132": 2,
+      "281": 1,
+      "134": 1,
+      "286": 3,
+      "288": 2,
+      "293": 1,
+      "144": 1,
+      "297": 1,
+      "298": 3,
+      "149": 3,
+      "150": 7,
+      "151": 16,
+      "152": 8,
+      "153": 3,
+      "299": 1,
+      "155": 3,
+      "156": 18,
+      "7": 1,
+      "157": 77,
+      "158": 52,
+      "159": 4,
+      "300": 4,
+      "301": 6,
+      "302": 2,
+      "303": 5,
+      "165": 2,
+      "304": 3,
+      "305": 3,
+      "309": 1,
+      "310": 4,
+      "311": 3,
+      "312": 10,
+      "313": 21,
+      "173": 1,
+      "174": 1,
+      "314": 36,
+      "176": 1,
+      "177": 1,
+      "315": 39,
+      "179": 1,
+      "316": 25,
+      "317": 10,
+      "318": 4,
+      "183": 1,
+      "184": 1,
+      "320": 4,
+      "321": 1,
+      "332": 1,
+      "188": 1,
+      "337": 1,
+      "192": 1,
+      "343": 1,
+      "345": 1,
+      "199": 1
+    },
+    "batchTriggers": {
+      "TIME": 430
+    },
+    "timings": {
+      "CONNECTION_ACQUISITION": {
+        "samples": 430,
+        "meanMs": 0.3589732372093023
+      },
+      "TRANSACTION": {
+        "samples": 430,
+        "meanMs": 20.835405548837212
+      },
+      "WRITER_WAIT": {
+        "samples": 100000,
+        "meanMs": 0.36373326268
+      },
+      "BUFFER_WAIT": {
+        "samples": 100000,
+        "meanMs": 294.44206057292996
+      }
+    },
+    "peakPoolWaiters": 0,
+    "peakPoolActive": 1,
+    "unresolvedAtEnd": 0,
+    "sampleStart": "2026-12-05T02:20:47.249565Z",
+    "sampleEnd": "2026-12-05T02:24:59.446810Z"
+  },
+  "finished": "2026-12-05T02:25:00.755611Z"
+}

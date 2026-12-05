@@ -1,0 +1,3 @@
+{"brokerUtc": "2026-12-04T23:47:55.112451+00:00", "clientObservedUtc": "2026-12-04T23:47:55.164677+00:00", "clientMonotonicSeconds": 759476.988784583, "ageMs": 52.226, "fresh": true}
+{"brokerUtc": "2026-12-04T23:47:55.215552+00:00", "clientObservedUtc": "2026-12-04T23:47:55.220429+00:00", "clientMonotonicSeconds": 759477.04448975, "ageMs": 4.877, "fresh": true}
+{"brokerUtc": "2026-12-04T23:47:55.336958+00:00", "clientObservedUtc": "2026-12-04T23:47:55.379293+00:00", "clientMonotonicSeconds": 759477.203369416, "ageMs": 42.335, "fresh": true}

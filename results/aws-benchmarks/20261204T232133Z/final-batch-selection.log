@@ -1,0 +1,17 @@
+{
+  "status": "SELECTED",
+  "preferredAws": {
+    "id": "b100-f100",
+    "run": "tuning-b100-f100",
+    "sustainableCandidates": [
+      "tuning-b100-f100"
+    ],
+    "nearFastest": [
+      "tuning-b100-f100"
+    ],
+    "scoresMs": {
+      "tuning-b100-f100": 72.86459453081721
+    },
+    "rule": "Meet sustainable-load gates, retain runs within 2% of fastest commits/s, minimize mean buffer wait plus upper p95 JDBC transaction latency. Tie by fewer batches."
+  }
+}

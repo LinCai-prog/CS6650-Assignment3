@@ -1,0 +1,7 @@
+{
+  "passingWorkload": "rate-check",
+  "offeredRps": 1000,
+  "measuredSustainedCommitsPerSecond": 929.7271324526477,
+  "targetRps": 743,
+  "mainSeconds": 1800
+}

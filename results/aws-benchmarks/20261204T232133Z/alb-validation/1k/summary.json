@@ -1,0 +1,7 @@
+{
+  "case": "smoke",
+  "accepted": 1000,
+  "persisted": 1000,
+  "duplicateHttpReplays": 1,
+  "generation": 2
+}

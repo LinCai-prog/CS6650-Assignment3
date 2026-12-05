@@ -1,0 +1,632 @@
+[
+  {
+    "type": "leaderboard_snapshot",
+    "eventId": "bdebfd03-49e2-4de1-b6dd-9f9291bd8ffe",
+    "resortId": "1",
+    "dayId": "43",
+    "version": 2000000161,
+    "generation": 2,
+    "sourceTimestamp": "2026-12-05T00:54:24.945572Z",
+    "aggregatedTimestamp": "2026-12-05T00:54:24.946544Z",
+    "top10": [
+      {
+        "rank": 1,
+        "skierId": "92424",
+        "totalVertical": 1566
+      },
+      {
+        "rank": 2,
+        "skierId": "63589",
+        "totalVertical": 1401
+      },
+      {
+        "rank": 3,
+        "skierId": "15819",
+        "totalVertical": 1351
+      },
+      {
+        "rank": 4,
+        "skierId": "26204",
+        "totalVertical": 1335
+      },
+      {
+        "rank": 5,
+        "skierId": "43467",
+        "totalVertical": 1313
+      },
+      {
+        "rank": 6,
+        "skierId": "64583",
+        "totalVertical": 1283
+      },
+      {
+        "rank": 7,
+        "skierId": "82809",
+        "totalVertical": 1277
+      },
+      {
+        "rank": 8,
+        "skierId": "30878",
+        "totalVertical": 1229
+      },
+      {
+        "rank": 9,
+        "skierId": "97170",
+        "totalVertical": 1225
+      },
+      {
+        "rank": 10,
+        "skierId": "52884",
+        "totalVertical": 1219
+      }
+    ],
+    "serverId": "ingest2@ip-172-31-45-39.us-west-2.compute.internal"
+  },
+  {
+    "type": "leaderboard_snapshot",
+    "eventId": "eca47f09-8100-46be-82b9-0a918a1a05f6",
+    "resortId": "2",
+    "dayId": "43",
+    "version": 2000000160,
+    "generation": 2,
+    "sourceTimestamp": "2026-12-05T00:54:28.400348Z",
+    "aggregatedTimestamp": "2026-12-05T00:54:28.402686Z",
+    "top10": [
+      {
+        "rank": 1,
+        "skierId": "84286",
+        "totalVertical": 1650
+      },
+      {
+        "rank": 2,
+        "skierId": "20570",
+        "totalVertical": 1453
+      },
+      {
+        "rank": 3,
+        "skierId": "39361",
+        "totalVertical": 1431
+      },
+      {
+        "rank": 4,
+        "skierId": "65289",
+        "totalVertical": 1395
+      },
+      {
+        "rank": 5,
+        "skierId": "88699",
+        "totalVertical": 1394
+      },
+      {
+        "rank": 6,
+        "skierId": "75399",
+        "totalVertical": 1386
+      },
+      {
+        "rank": 7,
+        "skierId": "78898",
+        "totalVertical": 1372
+      },
+      {
+        "rank": 8,
+        "skierId": "67878",
+        "totalVertical": 1301
+      },
+      {
+        "rank": 9,
+        "skierId": "20145",
+        "totalVertical": 1296
+      },
+      {
+        "rank": 10,
+        "skierId": "62599",
+        "totalVertical": 1292
+      }
+    ],
+    "serverId": "ingest2@ip-172-31-45-39.us-west-2.compute.internal"
+  },
+  {
+    "type": "leaderboard_snapshot",
+    "eventId": "39ad57a5-d58b-4642-92a2-dfd4c0d009ed",
+    "resortId": "3",
+    "dayId": "43",
+    "version": 2000000152,
+    "generation": 2,
+    "sourceTimestamp": "2026-12-05T00:54:23.935516Z",
+    "aggregatedTimestamp": "2026-12-05T00:54:23.936865Z",
+    "top10": [
+      {
+        "rank": 1,
+        "skierId": "86116",
+        "totalVertical": 1419
+      },
+      {
+        "rank": 2,
+        "skierId": "36055",
+        "totalVertical": 1358
+      },
+      {
+        "rank": 3,
+        "skierId": "12403",
+        "totalVertical": 1320
+      },
+      {
+        "rank": 4,
+        "skierId": "42803",
+        "totalVertical": 1314
+      },
+      {
+        "rank": 5,
+        "skierId": "34232",
+        "totalVertical": 1308
+      },
+      {
+        "rank": 6,
+        "skierId": "91427",
+        "totalVertical": 1289
+      },
+      {
+        "rank": 7,
+        "skierId": "70193",
+        "totalVertical": 1284
+      },
+      {
+        "rank": 8,
+        "skierId": "49884",
+        "totalVertical": 1280
+      },
+      {
+        "rank": 9,
+        "skierId": "55115",
+        "totalVertical": 1278
+      },
+      {
+        "rank": 10,
+        "skierId": "96309",
+        "totalVertical": 1278
+      }
+    ],
+    "serverId": "ingest2@ip-172-31-45-39.us-west-2.compute.internal"
+  },
+  {
+    "type": "leaderboard_snapshot",
+    "eventId": "15df9dc6-9bdf-4721-b175-5f5780702011",
+    "resortId": "4",
+    "dayId": "43",
+    "version": 2000000157,
+    "generation": 2,
+    "sourceTimestamp": "2026-12-05T00:54:31.242169Z",
+    "aggregatedTimestamp": "2026-12-05T00:54:31.244020Z",
+    "top10": [
+      {
+        "rank": 1,
+        "skierId": "6545",
+        "totalVertical": 1500
+      },
+      {
+        "rank": 2,
+        "skierId": "16951",
+        "totalVertical": 1488
+      },
+      {
+        "rank": 3,
+        "skierId": "41961",
+        "totalVertical": 1446
+      },
+      {
+        "rank": 4,
+        "skierId": "80859",
+        "totalVertical": 1421
+      },
+      {
+        "rank": 5,
+        "skierId": "84651",
+        "totalVertical": 1401
+      },
+      {
+        "rank": 6,
+        "skierId": "10249",
+        "totalVertical": 1398
+      },
+      {
+        "rank": 7,
+        "skierId": "97566",
+        "totalVertical": 1374
+      },
+      {
+        "rank": 8,
+        "skierId": "4412",
+        "totalVertical": 1349
+      },
+      {
+        "rank": 9,
+        "skierId": "99092",
+        "totalVertical": 1335
+      },
+      {
+        "rank": 10,
+        "skierId": "29487",
+        "totalVertical": 1309
+      }
+    ],
+    "serverId": "ingest2@ip-172-31-45-39.us-west-2.compute.internal"
+  },
+  {
+    "type": "leaderboard_snapshot",
+    "eventId": "0929de46-6a6e-4d84-82f2-184e424e1ece",
+    "resortId": "5",
+    "dayId": "43",
+    "version": 2000000175,
+    "generation": 2,
+    "sourceTimestamp": "2026-12-05T00:53:59.445068Z",
+    "aggregatedTimestamp": "2026-12-05T00:53:59.446609Z",
+    "top10": [
+      {
+        "rank": 1,
+        "skierId": "78524",
+        "totalVertical": 1529
+      },
+      {
+        "rank": 2,
+        "skierId": "17116",
+        "totalVertical": 1450
+      },
+      {
+        "rank": 3,
+        "skierId": "64796",
+        "totalVertical": 1416
+      },
+      {
+        "rank": 4,
+        "skierId": "47885",
+        "totalVertical": 1412
+      },
+      {
+        "rank": 5,
+        "skierId": "98651",
+        "totalVertical": 1404
+      },
+      {
+        "rank": 6,
+        "skierId": "34681",
+        "totalVertical": 1402
+      },
+      {
+        "rank": 7,
+        "skierId": "85219",
+        "totalVertical": 1336
+      },
+      {
+        "rank": 8,
+        "skierId": "91749",
+        "totalVertical": 1334
+      },
+      {
+        "rank": 9,
+        "skierId": "21418",
+        "totalVertical": 1298
+      },
+      {
+        "rank": 10,
+        "skierId": "77828",
+        "totalVertical": 1269
+      }
+    ],
+    "serverId": "ingest2@ip-172-31-45-39.us-west-2.compute.internal"
+  },
+  {
+    "type": "leaderboard_snapshot",
+    "eventId": "28beacdd-7f0d-4959-a51d-f8548ca7ee8e",
+    "resortId": "6",
+    "dayId": "43",
+    "version": 2000000164,
+    "generation": 2,
+    "sourceTimestamp": "2026-12-05T00:54:26.484393Z",
+    "aggregatedTimestamp": "2026-12-05T00:54:26.487220Z",
+    "top10": [
+      {
+        "rank": 1,
+        "skierId": "35371",
+        "totalVertical": 1567
+      },
+      {
+        "rank": 2,
+        "skierId": "37236",
+        "totalVertical": 1537
+      },
+      {
+        "rank": 3,
+        "skierId": "93749",
+        "totalVertical": 1425
+      },
+      {
+        "rank": 4,
+        "skierId": "75136",
+        "totalVertical": 1355
+      },
+      {
+        "rank": 5,
+        "skierId": "4659",
+        "totalVertical": 1328
+      },
+      {
+        "rank": 6,
+        "skierId": "27956",
+        "totalVertical": 1323
+      },
+      {
+        "rank": 7,
+        "skierId": "34355",
+        "totalVertical": 1299
+      },
+      {
+        "rank": 8,
+        "skierId": "86881",
+        "totalVertical": 1294
+      },
+      {
+        "rank": 9,
+        "skierId": "30084",
+        "totalVertical": 1291
+      },
+      {
+        "rank": 10,
+        "skierId": "70970",
+        "totalVertical": 1286
+      }
+    ],
+    "serverId": "ingest2@ip-172-31-45-39.us-west-2.compute.internal"
+  },
+  {
+    "type": "leaderboard_snapshot",
+    "eventId": "62a946ac-022f-4863-aef1-39220d10cc97",
+    "resortId": "7",
+    "dayId": "43",
+    "version": 2000000146,
+    "generation": 2,
+    "sourceTimestamp": "2026-12-05T00:54:20.531932Z",
+    "aggregatedTimestamp": "2026-12-05T00:54:20.538909Z",
+    "top10": [
+      {
+        "rank": 1,
+        "skierId": "45373",
+        "totalVertical": 1612
+      },
+      {
+        "rank": 2,
+        "skierId": "15844",
+        "totalVertical": 1583
+      },
+      {
+        "rank": 3,
+        "skierId": "34196",
+        "totalVertical": 1399
+      },
+      {
+        "rank": 4,
+        "skierId": "91878",
+        "totalVertical": 1350
+      },
+      {
+        "rank": 5,
+        "skierId": "14984",
+        "totalVertical": 1304
+      },
+      {
+        "rank": 6,
+        "skierId": "36407",
+        "totalVertical": 1288
+      },
+      {
+        "rank": 7,
+        "skierId": "77328",
+        "totalVertical": 1266
+      },
+      {
+        "rank": 8,
+        "skierId": "35307",
+        "totalVertical": 1255
+      },
+      {
+        "rank": 9,
+        "skierId": "4257",
+        "totalVertical": 1221
+      },
+      {
+        "rank": 10,
+        "skierId": "56650",
+        "totalVertical": 1210
+      }
+    ],
+    "serverId": "ingest2@ip-172-31-45-39.us-west-2.compute.internal"
+  },
+  {
+    "type": "leaderboard_snapshot",
+    "eventId": "5cbfa061-8eb5-47a6-9e66-1ec9dcede594",
+    "resortId": "8",
+    "dayId": "43",
+    "version": 2000000171,
+    "generation": 2,
+    "sourceTimestamp": "2026-12-05T00:54:20.193269Z",
+    "aggregatedTimestamp": "2026-12-05T00:54:20.197203Z",
+    "top10": [
+      {
+        "rank": 1,
+        "skierId": "39499",
+        "totalVertical": 1594
+      },
+      {
+        "rank": 2,
+        "skierId": "3513",
+        "totalVertical": 1441
+      },
+      {
+        "rank": 3,
+        "skierId": "64564",
+        "totalVertical": 1416
+      },
+      {
+        "rank": 4,
+        "skierId": "24232",
+        "totalVertical": 1407
+      },
+      {
+        "rank": 5,
+        "skierId": "85505",
+        "totalVertical": 1347
+      },
+      {
+        "rank": 6,
+        "skierId": "42942",
+        "totalVertical": 1334
+      },
+      {
+        "rank": 7,
+        "skierId": "61161",
+        "totalVertical": 1313
+      },
+      {
+        "rank": 8,
+        "skierId": "1804",
+        "totalVertical": 1262
+      },
+      {
+        "rank": 9,
+        "skierId": "39823",
+        "totalVertical": 1250
+      },
+      {
+        "rank": 10,
+        "skierId": "39654",
+        "totalVertical": 1238
+      }
+    ],
+    "serverId": "ingest2@ip-172-31-45-39.us-west-2.compute.internal"
+  },
+  {
+    "type": "leaderboard_snapshot",
+    "eventId": "744d22ce-7c74-4614-9726-43d5b2b2cf18",
+    "resortId": "9",
+    "dayId": "43",
+    "version": 2000000159,
+    "generation": 2,
+    "sourceTimestamp": "2026-12-05T00:54:38.374635Z",
+    "aggregatedTimestamp": "2026-12-05T00:54:38.375651Z",
+    "top10": [
+      {
+        "rank": 1,
+        "skierId": "58013",
+        "totalVertical": 1360
+      },
+      {
+        "rank": 2,
+        "skierId": "6008",
+        "totalVertical": 1326
+      },
+      {
+        "rank": 3,
+        "skierId": "97972",
+        "totalVertical": 1324
+      },
+      {
+        "rank": 4,
+        "skierId": "11830",
+        "totalVertical": 1315
+      },
+      {
+        "rank": 5,
+        "skierId": "47092",
+        "totalVertical": 1312
+      },
+      {
+        "rank": 6,
+        "skierId": "99833",
+        "totalVertical": 1250
+      },
+      {
+        "rank": 7,
+        "skierId": "68786",
+        "totalVertical": 1248
+      },
+      {
+        "rank": 8,
+        "skierId": "57652",
+        "totalVertical": 1198
+      },
+      {
+        "rank": 9,
+        "skierId": "13226",
+        "totalVertical": 1194
+      },
+      {
+        "rank": 10,
+        "skierId": "83626",
+        "totalVertical": 1190
+      }
+    ],
+    "serverId": "ingest2@ip-172-31-45-39.us-west-2.compute.internal"
+  },
+  {
+    "type": "leaderboard_snapshot",
+    "eventId": "04cd2910-58d1-412e-b5b3-04e12aa3b56a",
+    "resortId": "10",
+    "dayId": "43",
+    "version": 2000000153,
+    "generation": 2,
+    "sourceTimestamp": "2026-12-05T00:54:32.965284Z",
+    "aggregatedTimestamp": "2026-12-05T00:54:32.966573Z",
+    "top10": [
+      {
+        "rank": 1,
+        "skierId": "66562",
+        "totalVertical": 1641
+      },
+      {
+        "rank": 2,
+        "skierId": "64876",
+        "totalVertical": 1509
+      },
+      {
+        "rank": 3,
+        "skierId": "88751",
+        "totalVertical": 1480
+      },
+      {
+        "rank": 4,
+        "skierId": "67045",
+        "totalVertical": 1435
+      },
+      {
+        "rank": 5,
+        "skierId": "39888",
+        "totalVertical": 1407
+      },
+      {
+        "rank": 6,
+        "skierId": "70960",
+        "totalVertical": 1393
+      },
+      {
+        "rank": 7,
+        "skierId": "58795",
+        "totalVertical": 1324
+      },
+      {
+        "rank": 8,
+        "skierId": "81166",
+        "totalVertical": 1323
+      },
+      {
+        "rank": 9,
+        "skierId": "9469",
+        "totalVertical": 1297
+      },
+      {
+        "rank": 10,
+        "skierId": "41625",
+        "totalVertical": 1284
+      }
+    ],
+    "serverId": "ingest2@ip-172-31-45-39.us-west-2.compute.internal"
+  }
+]

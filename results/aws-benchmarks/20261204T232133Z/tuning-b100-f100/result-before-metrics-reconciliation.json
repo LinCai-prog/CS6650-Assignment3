@@ -1,0 +1,7 @@
+{
+  "status": "FAIL",
+  "workload": "tuning-b100-f100",
+  "targetRps": 600,
+  "day": 31,
+  "error": "KeyError('BUFFER_WAIT')"
+}

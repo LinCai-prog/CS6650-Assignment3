@@ -1,0 +1,20 @@
+{
+  "brokerSampleInterval": {
+    "samples": 1032,
+    "p50Ms": 1000.9999999999999,
+    "p95Ms": 1014.9999999999999,
+    "p99Ms": 1045.0,
+    "maxMs": 1118.0,
+    "minMs": 886.0,
+    "exceeds1s": 658,
+    "exceeds3s": 0,
+    "exceeds5s": 0
+  },
+  "brokerToLocalWriter": null,
+  "localWriterToGuard": null,
+  "brokerToGuardObservationAge": null,
+  "clientObservationInterval": null,
+  "sourceSamples": 1033,
+  "guardObservations": 0,
+  "matchedSamples": 0
+}

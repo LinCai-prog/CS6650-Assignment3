@@ -1,0 +1,49 @@
+{
+  "initial": {
+    "type": "leaderboard_snapshot",
+    "eventId": "snapshot",
+    "resortId": "1",
+    "dayId": "23",
+    "version": 2000000000,
+    "generation": 2,
+    "top10": [],
+    "serverId": "ingest2@ip-172-31-45-39.us-west-2.compute.internal"
+  },
+  "live": {
+    "type": "leaderboard_update",
+    "eventId": "00000000-0000-0000-0000-000000000053",
+    "resortId": "1",
+    "dayId": "23",
+    "version": 2000000001,
+    "generation": 2,
+    "sourceTimestamp": "2026-12-04T23:22:37.282418Z",
+    "aggregatedTimestamp": "2026-12-04T23:22:37.284169Z",
+    "top10": [
+      {
+        "rank": 1,
+        "skierId": "900023",
+        "totalVertical": 167
+      }
+    ],
+    "serverTimestamp": "2026-12-04T23:22:37.285941Z",
+    "serverId": "ingest2@ip-172-31-45-39.us-west-2.compute.internal"
+  },
+  "reconnect": {
+    "type": "leaderboard_snapshot",
+    "eventId": "00000000-0000-0000-0000-000000000053",
+    "resortId": "1",
+    "dayId": "23",
+    "version": 2000000001,
+    "generation": 2,
+    "sourceTimestamp": "2026-12-04T23:22:37.282418Z",
+    "aggregatedTimestamp": "2026-12-04T23:22:37.284169Z",
+    "top10": [
+      {
+        "rank": 1,
+        "skierId": "900023",
+        "totalVertical": 167
+      }
+    ],
+    "serverId": "ingest2@ip-172-31-45-39.us-west-2.compute.internal"
+  }
+}

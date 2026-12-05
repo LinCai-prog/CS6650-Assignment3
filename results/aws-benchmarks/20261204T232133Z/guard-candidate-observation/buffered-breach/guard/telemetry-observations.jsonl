@@ -1,0 +1,2 @@
+{"brokerUtc": "2026-12-04T23:47:55.128586+00:00", "clientObservedUtc": "2026-12-04T23:47:55.162408+00:00", "clientMonotonicSeconds": 759476.986510791, "ageMs": 33.822, "fresh": true}
+{"brokerUtc": "2026-12-04T23:47:55.233783+00:00", "clientObservedUtc": "2026-12-04T23:48:00.490278+00:00", "clientMonotonicSeconds": 759482.314442083, "ageMs": 5256.495, "fresh": false}

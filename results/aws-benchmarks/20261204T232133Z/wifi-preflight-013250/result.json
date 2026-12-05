@@ -1,0 +1,239 @@
+{
+  "status": "FAIL",
+  "seconds": 480,
+  "wifi": "en0",
+  "routeAfter": {
+    "35.88.146.200": "en0",
+    "16.146.99.160": "en0",
+    "34.217.45.87": "en0",
+    "44.244.119.144": "en0",
+    "34.208.129.100": "en0",
+    "34.223.184.104": "en0"
+  },
+  "publicIpStable": true,
+  "sshChecks": 20,
+  "sshFailures": [],
+  "wifiChecks": 96,
+  "wifiRouteFailures": [],
+  "linkDiagnostics": 26,
+  "wifiDownOrDisassociate": [
+    {
+      "timestamp": "2026-12-04 17:33:48.685780-0800",
+      "subsystem": "com.apple.WiFiManager",
+      "eventLabels": [
+        "disassociated"
+      ],
+      "mentionsActiveInterface": false
+    },
+    {
+      "timestamp": "2026-12-04 17:33:48.686164-0800",
+      "subsystem": "com.apple.WiFiManager",
+      "eventLabels": [
+        "disassociated"
+      ],
+      "mentionsActiveInterface": false
+    },
+    {
+      "timestamp": "2026-12-04 17:33:48.686753-0800",
+      "subsystem": "com.apple.WiFiManager",
+      "eventLabels": [
+        "disassociated"
+      ],
+      "mentionsActiveInterface": false
+    },
+    {
+      "timestamp": "2026-12-04 17:33:48.687243-0800",
+      "subsystem": "com.apple.WiFiManager",
+      "eventLabels": [
+        "disassociated"
+      ],
+      "mentionsActiveInterface": false
+    },
+    {
+      "timestamp": "2026-12-04 17:33:48.688128-0800",
+      "subsystem": "com.apple.WiFiManager",
+      "eventLabels": [
+        "disassociated"
+      ],
+      "mentionsActiveInterface": false
+    },
+    {
+      "timestamp": "2026-12-04 17:33:48.688779-0800",
+      "subsystem": "com.apple.WiFiManager",
+      "eventLabels": [
+        "disassociated"
+      ],
+      "mentionsActiveInterface": false
+    },
+    {
+      "timestamp": "2026-12-04 17:33:48.689375-0800",
+      "subsystem": "com.apple.WiFiManager",
+      "eventLabels": [
+        "disassociated"
+      ],
+      "mentionsActiveInterface": false
+    },
+    {
+      "timestamp": "2026-12-04 17:33:48.689676-0800",
+      "subsystem": "com.apple.WiFiManager",
+      "eventLabels": [
+        "disassociated"
+      ],
+      "mentionsActiveInterface": false
+    },
+    {
+      "timestamp": "2026-12-04 17:33:48.690078-0800",
+      "subsystem": "com.apple.WiFiManager",
+      "eventLabels": [
+        "disassociated"
+      ],
+      "mentionsActiveInterface": false
+    },
+    {
+      "timestamp": "2026-12-04 17:33:48.690287-0800",
+      "subsystem": "com.apple.WiFiManager",
+      "eventLabels": [
+        "disassociated"
+      ],
+      "mentionsActiveInterface": false
+    },
+    {
+      "timestamp": "2026-12-04 17:33:48.691148-0800",
+      "subsystem": "com.apple.WiFiManager",
+      "eventLabels": [
+        "disassociated"
+      ],
+      "mentionsActiveInterface": false
+    },
+    {
+      "timestamp": "2026-12-04 17:33:48.692497-0800",
+      "subsystem": "com.apple.WiFiManager",
+      "eventLabels": [
+        "disassociated"
+      ],
+      "mentionsActiveInterface": false
+    },
+    {
+      "timestamp": "2026-12-04 17:33:48.693562-0800",
+      "subsystem": "com.apple.WiFiManager",
+      "eventLabels": [
+        "disassociated"
+      ],
+      "mentionsActiveInterface": false
+    },
+    {
+      "timestamp": "2026-12-04 17:33:48.693970-0800",
+      "subsystem": "com.apple.WiFiManager",
+      "eventLabels": [
+        "disassociated"
+      ],
+      "mentionsActiveInterface": false
+    },
+    {
+      "timestamp": "2026-12-04 17:33:48.694143-0800",
+      "subsystem": "com.apple.WiFiManager",
+      "eventLabels": [
+        "disassociated"
+      ],
+      "mentionsActiveInterface": false
+    },
+    {
+      "timestamp": "2026-12-04 17:33:48.694742-0800",
+      "subsystem": "com.apple.WiFiManager",
+      "eventLabels": [
+        "disassociated"
+      ],
+      "mentionsActiveInterface": false
+    },
+    {
+      "timestamp": "2026-12-04 17:33:48.695031-0800",
+      "subsystem": "com.apple.WiFiManager",
+      "eventLabels": [
+        "disassociated"
+      ],
+      "mentionsActiveInterface": false
+    },
+    {
+      "timestamp": "2026-12-04 17:33:48.697020-0800",
+      "subsystem": "com.apple.WiFiManager",
+      "eventLabels": [
+        "disassociated"
+      ],
+      "mentionsActiveInterface": false
+    },
+    {
+      "timestamp": "2026-12-04 17:33:48.697388-0800",
+      "subsystem": "com.apple.WiFiManager",
+      "eventLabels": [
+        "disassociated"
+      ],
+      "mentionsActiveInterface": false
+    },
+    {
+      "timestamp": "2026-12-04 17:33:48.697573-0800",
+      "subsystem": "com.apple.WiFiManager",
+      "eventLabels": [
+        "disassociated"
+      ],
+      "mentionsActiveInterface": false
+    },
+    {
+      "timestamp": "2026-12-04 17:33:48.697979-0800",
+      "subsystem": "com.apple.WiFiManager",
+      "eventLabels": [
+        "disassociated"
+      ],
+      "mentionsActiveInterface": false
+    },
+    {
+      "timestamp": "2026-12-04 17:33:48.698964-0800",
+      "subsystem": "com.apple.WiFiManager",
+      "eventLabels": [
+        "disassociated"
+      ],
+      "mentionsActiveInterface": false
+    },
+    {
+      "timestamp": "2026-12-04 17:33:48.700569-0800",
+      "subsystem": "com.apple.WiFiManager",
+      "eventLabels": [
+        "disassociated"
+      ],
+      "mentionsActiveInterface": false
+    },
+    {
+      "timestamp": "2026-12-04 17:33:48.701596-0800",
+      "subsystem": "com.apple.WiFiManager",
+      "eventLabels": [
+        "disassociated"
+      ],
+      "mentionsActiveInterface": false
+    },
+    {
+      "timestamp": "2026-12-04 17:33:48.703127-0800",
+      "subsystem": "com.apple.WiFiManager",
+      "eventLabels": [
+        "disassociated"
+      ],
+      "mentionsActiveInterface": false
+    },
+    {
+      "timestamp": "2026-12-04 17:33:48.703889-0800",
+      "subsystem": "com.apple.WiFiManager",
+      "eventLabels": [
+        "disassociated"
+      ],
+      "mentionsActiveInterface": false
+    }
+  ],
+  "queueSamples": 480,
+  "maxWriterGapSeconds": 1.1202063329983503,
+  "maxBrokerToLocalWriterAgeMs": 172.19899999999998,
+  "peakResortDepth": 0,
+  "httpSamples": 479,
+  "httpFailures": [],
+  "readyTargetIds": [
+    "ingest1@ip-172-31-29-0.us-west-2.compute.internal",
+    "ingest2@ip-172-31-45-39.us-west-2.compute.internal"
+  ]
+}

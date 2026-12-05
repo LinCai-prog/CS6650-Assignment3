@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/Users/lincai/Desktop/CS6650/Assignment3/results/aws-benchmarks/20261204T232133Z/render-aws-report.py", line 653, in <module>
+    main()
+  File "/Users/lincai/Desktop/CS6650/Assignment3/results/aws-benchmarks/20261204T232133Z/render-aws-report.py", line 572, in main
+    create(REPORT, PDF, "AWS performance and ALB validation", None, "main")
+  File "/Users/lincai/Desktop/CS6650/Assignment3/load-tests/report_pdf.py", line 177, in create
+    doc.build(flows(source, repository, ref), onFirstPage=footer, onLaterPages=footer)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lincai/Desktop/CS6650/Assignment3/load-tests/report_pdf.py", line 146, in flows
+    elements.extend([table(rows), Spacer(1, 10)])
+                     ^^^^^^^^^^^
+  File "/Users/lincai/Desktop/CS6650/Assignment3/load-tests/report_pdf.py", line 66, in table
+    assert all(len(row) == maximum for row in data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

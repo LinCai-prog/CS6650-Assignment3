@@ -1,0 +1,20 @@
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+name	messages_ready	messages_unacknowledged	consumers
+amq.gen-3VYPRPO5Q8i1zNg8sBPcCA	0	0	1
+amq.gen-f1leW1YYSyCDrNJTTtNntA	0	0	1
+resort.5	0	0	1
+amq.gen-2cEH-BLsTB6V2ePVyGRGvA	0	0	1
+resort.4	0	0	1
+resort.9	0	0	1
+resort.1	0	0	1
+amq.gen-TAdUTjm7QWWiwd88WDjtyg	0	0	1
+resort.7	0	0	1
+resort.3	0	0	1
+skitrak.leaderboard.snapshots	0	0	1
+resort.2	0	0	1
+resort.8	0	0	1
+resort.6	0	0	1
+resort.10	0	0	1
+active

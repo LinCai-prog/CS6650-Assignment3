@@ -1,0 +1,5 @@
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+{"status":"ok","leaderboardReady":true,"serverId":"ingest1@ip-172-31-29-0.us-west-2.compute.internal"}
+{"skierId":"42","consistency":"committed","totalRuns":0,"totalVertical":0,"perResortDay":[]}

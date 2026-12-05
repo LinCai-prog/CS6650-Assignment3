@@ -1,0 +1,78 @@
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+4-management: Pulling from library/rabbitmq
+07873f573b71: Pulling fs layer
+061e132f6062: Pulling fs layer
+653a03b0a84f: Pulling fs layer
+0bd35d4a9222: Pulling fs layer
+208f85ecff31: Pulling fs layer
+ed898bb68767: Pulling fs layer
+7b2b89c20043: Pulling fs layer
+7bc54bae6b4d: Pulling fs layer
+26b7555ef488: Pulling fs layer
+d0997eaeb1bb: Pulling fs layer
+d7dee779ad61: Pulling fs layer
+32a72cc53c9c: Pulling fs layer
+7b2b89c20043: Waiting
+7bc54bae6b4d: Waiting
+26b7555ef488: Waiting
+d0997eaeb1bb: Waiting
+d7dee779ad61: Waiting
+32a72cc53c9c: Waiting
+0bd35d4a9222: Waiting
+208f85ecff31: Waiting
+ed898bb68767: Waiting
+061e132f6062: Verifying Checksum
+061e132f6062: Download complete
+07873f573b71: Verifying Checksum
+07873f573b71: Download complete
+653a03b0a84f: Verifying Checksum
+653a03b0a84f: Download complete
+208f85ecff31: Verifying Checksum
+208f85ecff31: Download complete
+0bd35d4a9222: Verifying Checksum
+0bd35d4a9222: Download complete
+7b2b89c20043: Verifying Checksum
+7b2b89c20043: Download complete
+7bc54bae6b4d: Verifying Checksum
+7bc54bae6b4d: Download complete
+ed898bb68767: Verifying Checksum
+ed898bb68767: Download complete
+26b7555ef488: Verifying Checksum
+26b7555ef488: Download complete
+d0997eaeb1bb: Verifying Checksum
+d0997eaeb1bb: Download complete
+d7dee779ad61: Verifying Checksum
+d7dee779ad61: Download complete
+32a72cc53c9c: Verifying Checksum
+32a72cc53c9c: Download complete
+07873f573b71: Pull complete
+061e132f6062: Pull complete
+653a03b0a84f: Pull complete
+0bd35d4a9222: Pull complete
+208f85ecff31: Pull complete
+ed898bb68767: Pull complete
+7b2b89c20043: Pull complete
+7bc54bae6b4d: Pull complete
+26b7555ef488: Pull complete
+d0997eaeb1bb: Pull complete
+d7dee779ad61: Pull complete
+32a72cc53c9c: Pull complete
+Digest: sha256:d74949457982b2e9d353f8c983f6b490b3b19b83c75209761c338df4c886fc52
+Status: Downloaded newer image for rabbitmq:4-management
+docker.io/library/rabbitmq:4-management
+cs6650-a3-rabbitmq-data
+b7478b9ad3595f29b371cc92f155beca915f3956b6f5afcf66cc25772393adc5
+RabbitMQ on node rabbit@rabbitmq-a3 is fully booted and running
+4.4.1
+rabbitmq@sha256:d74949457982b2e9d353f8c983f6b490b3b19b83c75209761c338df4c886fc52
+
+5672/tcp -> 172.31.16.7:5672
+15672/tcp -> 127.0.0.1:15672
+Listing vhosts ...
+name
+skitrak-a3
+Listing permissions for vhost "skitrak-a3" ...
+user	configure	write	read
+skitrak	.*	.*	.*

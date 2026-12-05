@@ -1,0 +1,75 @@
+{
+  "brokerSampleInterval": {
+    "samples": 955,
+    "p50Ms": 1000.9999999999999,
+    "p95Ms": 1014.9999999999999,
+    "p99Ms": 1038.0,
+    "maxMs": 1097.0,
+    "minMs": 923.0,
+    "exceeds1s": 598,
+    "exceeds3s": 0,
+    "exceeds5s": 0
+  },
+  "brokerToLocalWriter": {
+    "samples": 956,
+    "p50Ms": 9.054,
+    "p95Ms": 144.30499999999998,
+    "p99Ms": 15666.413,
+    "maxMs": 24647.783,
+    "minMs": 4.595,
+    "exceeds1s": 33,
+    "exceeds3s": 25,
+    "exceeds5s": 20
+  },
+  "localWriterToGuard": {
+    "samples": 918,
+    "p50Ms": 26.548,
+    "p95Ms": 51.032000000000004,
+    "p99Ms": 54.329,
+    "maxMs": 58.756,
+    "minMs": 0.14300000000000002,
+    "exceeds1s": 0,
+    "exceeds3s": 0,
+    "exceeds5s": 0
+  },
+  "brokerToGuardObservationAge": {
+    "samples": 918,
+    "p50Ms": 42.85,
+    "p95Ms": 107.825,
+    "p99Ms": 898.845,
+    "maxMs": 3900.642,
+    "minMs": 7.103,
+    "exceeds1s": 9,
+    "exceeds3s": 3,
+    "exceeds5s": 0
+  },
+  "clientObservationInterval": {
+    "samples": 917,
+    "p50Ms": 1007.2452089516446,
+    "p95Ms": 1063.4589579422027,
+    "p99Ms": 1129.9664999824017,
+    "maxMs": 4826.226167031564,
+    "minMs": 0.042708939872682095,
+    "exceeds1s": 629,
+    "exceeds3s": 3,
+    "exceeds5s": 0
+  },
+  "sourceSamples": 956,
+  "guardObservations": 918,
+  "matchedSamples": 918,
+  "maximumPairedAge": {
+    "brokerUtc": "2026-12-05T01:10:57.260000+00:00",
+    "localWriterUtc": "2026-12-05T01:11:01.138112+00:00",
+    "clientObservedUtc": "2026-12-05T01:11:01.160642+00:00",
+    "ageMs": 3900.642,
+    "brokerToLocalWriterMs": 3878.1119999999996,
+    "localWriterToGuardMs": 22.53
+  },
+  "staleStop": {
+    "detectedUtc": "2026-12-05T01:11:33.380855+00:00",
+    "lastFreshBrokerUtc": "2026-12-05T01:11:28.297000+00:00",
+    "lastSeenBrokerUtc": "2026-12-05T01:11:28.297000+00:00",
+    "monotonicSecondsSinceFreshSample": 5.012304125004448,
+    "timeoutSeconds": 5.0
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "resort.1": {
+    "ready": 0,
+    "unacknowledged": 0,
+    "consumers": 1
+  },
+  "resort.10": {
+    "ready": 0,
+    "unacknowledged": 0,
+    "consumers": 1
+  },
+  "resort.2": {
+    "ready": 0,
+    "unacknowledged": 0,
+    "consumers": 1
+  },
+  "resort.3": {
+    "ready": 0,
+    "unacknowledged": 0,
+    "consumers": 1
+  },
+  "resort.4": {
+    "ready": 0,
+    "unacknowledged": 0,
+    "consumers": 1
+  },
+  "resort.5": {
+    "ready": 0,
+    "unacknowledged": 0,
+    "consumers": 1
+  },
+  "resort.6": {
+    "ready": 0,
+    "unacknowledged": 0,
+    "consumers": 1
+  },
+  "resort.7": {
+    "ready": 0,
+    "unacknowledged": 0,
+    "consumers": 1
+  },
+  "resort.8": {
+    "ready": 0,
+    "unacknowledged": 0,
+    "consumers": 1
+  },
+  "resort.9": {
+    "ready": 0,
+    "unacknowledged": 0,
+    "consumers": 1
+  }
+}

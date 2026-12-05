@@ -1,0 +1,4 @@
+  File "/Users/lincai/Desktop/CS6650/Assignment3/results/aws-benchmarks/20261204T232133Z/render-aws-report.py", line 339
+    r"(?ms)^## AWS scope
+    ^
+SyntaxError: unterminated string literal (detected at line 339)

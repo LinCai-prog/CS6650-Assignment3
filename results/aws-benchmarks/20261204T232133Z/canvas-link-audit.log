@@ -1,0 +1,48 @@
+1, 4 https://github.com/LinCai-prog/CS6650-Assignment3
+1, 28 https://github.com/LinCai-prog/CS6650-Assignment3/tree/main/results/aws-benchmarks/20261204T232133Z
+1, 28 https://github.com/LinCai-prog/CS6650-Assignment3/tree/main/results/local-benchmarks/20261201-local
+3 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/database/sql/schema.sql
+3 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/database/sql/queries.sql
+3 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/database/sql/write.sql
+3 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/architecture/adr/0002-consumer-v3-pipeline.md
+3 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/consumer-v3/README.md
+4 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/results/aws-benchmarks/20261204T232133Z/processing-runtime.log
+4 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/results/aws-benchmarks/20261204T232133Z/postgres-effective-settings.log
+4 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/results/aws-benchmarks/20261204T232133Z/profiles.json
+16 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/viewing_metrics_with_cloudwatch.html
+17 https://github.com/LinCai-prog/CS6650-Assignment3/tree/main/results/aws-benchmarks/20261204T232133Z/cloudwatch
+18, 18 https://raw.githubusercontent.com/apache/tomcat/9.0.124/java/org/apache/catalina/valves/AbstractAccessLogValve.java
+19, 19 https://www.rabbitmq.com/docs/http-api-reference
+19 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/results/aws-benchmarks/20261204T232133Z/STRESS_370K_THROUGHPUT_DIP.md
+27, 27 https://www.postgresql.org/docs/17/runtime-config-resource.html
+27 https://www.postgresql.org/docs/17/indexes-intro.html
+27 https://www.postgresql.org/docs/17/sql-refreshmaterializedview.html
+27 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/results/stage7/runs/20261201T202526Z-17b149/deterministic/live-and-recovery.json
+27 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/results/aws-benchmarks/20261204T232133Z/alb-validation/skier-42-stats.json
+44 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/results/stage7/runs/20261201T202526Z-17b149/deterministic/live-and-recovery.json#L140
+44 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/results/stage7/runs/20261201T202526Z-17b149/deterministic/metrics.json#L9
+44 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/load-tests/integration.py#L258-L288
+46 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/results/stage7/README.md
+46 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/results/stage7/12-final-local-integration.log
+46, 46 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/results/local-benchmarks/20261201-local/README.md
+46 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/load-tests/README.md
+46 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/results/local-benchmarks/20261201-local/baseline-b100-f100-003245-7b8f/summary.json
+46 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/results/local-benchmarks/20261201-local/stress-b100-f100-004833-c25b/summary.json
+46 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/results/local-benchmarks/20261201-local/endurance-b100-f100-011201-51a9/summary.json
+46 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/deployment/assignment3.compose.yaml
+46 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/monitoring/postgres-benchmark.compose.yaml
+46 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/load-tests/profiles.json
+46 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/consumer-v3/src/main/java/skitrak/consumer/v3/ConsumerApplication.java#L52-L54
+46 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/AI_USAGE.md
+47 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/results/local-benchmarks/20261201-local/baseline-b100-f100-003245-7b8f/client.log
+47 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/results/local-benchmarks/20261201-local/baseline-b100-f100-003245-7b8f/persisted_metrics_full.json
+47 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/results/local-benchmarks/20261201-local/baseline-b100-f100-003245-7b8f/environment.json
+48 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/results/local-benchmarks/20261201-local/stress-b100-f100-004833-c25b/client.log
+48 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/results/local-benchmarks/20261201-local/stress-b100-f100-004833-c25b/persisted_metrics_full.json
+48 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/results/local-benchmarks/20261201-local/stress-b100-f100-004833-c25b/environment.json
+49 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/results/local-benchmarks/20261201-local/endurance-b100-f100-011201-51a9/client.log
+49 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/results/local-benchmarks/20261201-local/endurance-b100-f100-011201-51a9/persisted_metrics_full.json
+49 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/results/local-benchmarks/20261201-local/endurance-b100-f100-011201-51a9/environment.json
+50 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/results/local-benchmarks/20261201-local/endurance-b100-f100-011201-51a9/io-attribution.log
+50 https://github.com/LinCai-prog/CS6650-Assignment3/blob/main/results/local-benchmarks/20261201-local/endurance-b100-f100-011201-51a9/io-attribution.sql
+PASS verified 50 Canvas pages, appendix starting on page 32, 47 links and matching evidence attachment.

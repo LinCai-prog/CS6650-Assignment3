@@ -1,0 +1,51 @@
+{
+  "processing": {
+    "pid": 101646,
+    "environment": {
+      "SKITRAK_JDBC_URL": "jdbc:postgresql://172.31.24.245:5432/a3t_20261204_b5000_f1000?sslmode=verify-full&sslrootcert=/etc/cs6650/postgres-ca.crt",
+      "RABBITMQ_VHOST": "a3t_20261204_b5000_f1000",
+      "SKITRAK_BATCH_MODE": "MIXED",
+      "SKITRAK_BATCH_SIZE": "5000",
+      "SKITRAK_FLUSH_MS": "1000",
+      "SKITRAK_PREFETCH": "1200",
+      "SKITRAK_RESORT_CAPACITY": "1200",
+      "SKITRAK_GLOBAL_CAPACITY": "12000",
+      "SKITRAK_PUBLICATION_CAPACITY": "24000",
+      "SKITRAK_INTAKE_THREADS": "4",
+      "SKITRAK_AGGREGATION_THREADS": "4",
+      "SKITRAK_WRITERS": "4",
+      "SKITRAK_WRITE_CONNECTIONS": "6",
+      "SKITRAK_CHECKOUT_MS": "2000",
+      "SKITRAK_BREAKER_THRESHOLD": "3",
+      "SKITRAK_BREAKER_COOLDOWN_MS": "2000",
+      "SKITRAK_ATTEMPTS": "6",
+      "SKITRAK_RETRY_WINDOW_MS": "30000",
+      "SKITRAK_RETRY_INITIAL_MS": "100",
+      "SKITRAK_RETRY_CAP_MS": "5000"
+    }
+  },
+  "ingest1": {
+    "pid": 45599,
+    "environment": {
+      "RABBITMQ_CHANNEL_POOL_SIZE": "24",
+      "SKITRAK_JDBC_URL": "jdbc:postgresql://172.31.24.245:5432/a3t_20261204_b5000_f1000?sslmode=verify-full&sslrootcert=/etc/cs6650/postgres-ca.crt",
+      "RABBITMQ_VHOST": "a3t_20261204_b5000_f1000",
+      "SKITRAK_SWIPE_QUEUE_TTL_MS": "0",
+      "SKITRAK_LEADERBOARD_GENERATION_PROBES": "true",
+      "SKITRAK_READ_CONNECTIONS": "4",
+      "SKITRAK_DECLARE_SWIPE_TOPOLOGY": "true"
+    }
+  },
+  "ingest2": {
+    "pid": 45464,
+    "environment": {
+      "RABBITMQ_CHANNEL_POOL_SIZE": "24",
+      "SKITRAK_JDBC_URL": "jdbc:postgresql://172.31.24.245:5432/a3t_20261204_b5000_f1000?sslmode=verify-full&sslrootcert=/etc/cs6650/postgres-ca.crt",
+      "RABBITMQ_VHOST": "a3t_20261204_b5000_f1000",
+      "SKITRAK_SWIPE_QUEUE_TTL_MS": "0",
+      "SKITRAK_LEADERBOARD_GENERATION_PROBES": "true",
+      "SKITRAK_READ_CONNECTIONS": "4",
+      "SKITRAK_DECLARE_SWIPE_TOPOLOGY": "true"
+    }
+  }
+}

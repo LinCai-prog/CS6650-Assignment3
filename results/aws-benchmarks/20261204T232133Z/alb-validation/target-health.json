@@ -1,0 +1,7 @@
+{
+  "responses": {
+    "ingest1@ip-172-31-29-0.us-west-2.compute.internal": 21,
+    "ingest2@ip-172-31-45-39.us-west-2.compute.internal": 19
+  },
+  "rootHttpStatus": 404
+}

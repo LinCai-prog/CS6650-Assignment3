@@ -1,0 +1,8 @@
+{
+  "matched": 835404,
+  "missingFromDatabase": 0,
+  "databaseOnly": 525,
+  "sameIdDifferentPayload": 0,
+  "maxBrokerSourceIntervalSeconds": 1.118,
+  "brokerSamples": 1033
+}

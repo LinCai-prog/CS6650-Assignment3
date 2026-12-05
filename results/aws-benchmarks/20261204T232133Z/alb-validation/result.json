@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "generation": 2,
+  "runDay": 24,
+  "accepted": 1000,
+  "persisted": 1000,
+  "replays": 1,
+  "postDeltas": {
+    "ingest1@ip-172-31-29-0.us-west-2.compute.internal": 503,
+    "ingest2@ip-172-31-45-39.us-west-2.compute.internal": 499
+  }
+}

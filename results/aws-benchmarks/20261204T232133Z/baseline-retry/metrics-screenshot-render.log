@@ -1,0 +1,8 @@
+[55482:12204893:1204/183539.363980:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[55482:12204893:1204/183539.365766:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[55482:12204893:1204/183539.365809:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[55482:12204893:1204/183539.365846:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+Trying to load the allocator multiple times. This is *not* supported.
+137545 bytes written to file /Users/lincai/Desktop/CS6650/Assignment3/results/aws-benchmarks/20261204T232133Z/baseline-retry/metrics-api-log.png
+[55477:12204857:1204/183539.821743:ERROR:base/process/process_mac.cc:45] task_policy_set TASK_CATEGORY_POLICY: (os/kern) invalid argument (4)
+[55477:12204857:1204/183539.821752:ERROR:base/process/process_mac.cc:90] task_policy_set TASK_SUPPRESSION_POLICY: (os/kern) invalid argument (4)

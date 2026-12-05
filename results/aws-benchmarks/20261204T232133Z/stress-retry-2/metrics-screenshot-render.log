@@ -1,0 +1,6 @@
+[55521:12205352:1204/183540.116681:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[55521:12205352:1204/183540.117984:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[55521:12205352:1204/183540.118371:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[55521:12205352:1204/183540.118468:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+Trying to load the allocator multiple times. This is *not* supported.
+138725 bytes written to file /Users/lincai/Desktop/CS6650/Assignment3/results/aws-benchmarks/20261204T232133Z/stress-retry-2/metrics-api-log.png

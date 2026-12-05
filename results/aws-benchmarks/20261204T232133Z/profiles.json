@@ -1,0 +1,16 @@
+{
+  "batchTuning": [
+    {"id": "b100-f100", "batchSize": 100, "flushMs": 100},
+    {"id": "b500-f100", "batchSize": 500, "flushMs": 100},
+    {"id": "b1000-f500", "batchSize": 1000, "flushMs": 500},
+    {"id": "b5000-f500", "batchSize": 5000, "flushMs": 500},
+    {"id": "b5000-f1000", "batchSize": 5000, "flushMs": 1000}
+  ],
+  "workloads": {
+    "tuning": {"total": 100000, "targetRps": 600},
+    "baseline": {"total": 500000, "targetRps": 600},
+    "stress": {"total": 1000000, "targetRps": 1000},
+    "endurance": {"mainSeconds": 1800, "fractionOfMeasuredMax": 0.8}
+  },
+  "defaults": {"warmupCount": 32000, "warmupRps": 300, "wsDrainSeconds": 30, "mainThreads": 96, "warmupThreads": 32}
+}

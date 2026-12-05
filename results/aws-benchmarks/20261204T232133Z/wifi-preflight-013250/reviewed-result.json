@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "automatedStatus": "FAIL",
+  "source": "result.json",
+  "decision": "Full stationary Wi-Fi connectivity preflight passed. The automated rule flagged a single uncorroborated diagnostic burst; no active-interface link-down or concurrent HTTP, SSH, route, or broker transport failure was observed.",
+  "wifiState": "Mac stationary and connected to power per operator. en0 remained the active route at each observation.",
+  "durationSeconds": 480,
+  "nativeDiagnosticCount": 26,
+  "nativeDiagnosticBurstMs": 18.109,
+  "httpSamplesAroundDiagnostic": [
+    {
+      "utc": "2026-12-05T01:33:46.900873Z",
+      "status": 200,
+      "leaderboardReady": true,
+      "serverId": "ingest1@ip-172-31-29-0.us-west-2.compute.internal",
+      "latencyMs": 31.393166980706155
+    },
+    {
+      "utc": "2026-12-05T01:33:47.902936Z",
+      "status": 200,
+      "leaderboardReady": true,
+      "serverId": "ingest1@ip-172-31-29-0.us-west-2.compute.internal",
+      "latencyMs": 31.953709083609283
+    },
+    {
+      "utc": "2026-12-05T01:33:48.902680Z",
+      "status": 200,
+      "leaderboardReady": true,
+      "serverId": "ingest2@ip-172-31-45-39.us-west-2.compute.internal",
+      "latencyMs": 31.484875013120472
+    },
+    {
+      "utc": "2026-12-05T01:33:49.906579Z",
+      "status": 200,
+      "leaderboardReady": true,
+      "serverId": "ingest2@ip-172-31-45-39.us-west-2.compute.internal",
+      "latencyMs": 30.815750011242926
+    }
+  ],
+  "queueSamplesAroundDiagnostic": [
+    {
+      "brokerUtc": "2026-12-05T01:33:47.321Z",
+      "writerUtc": "2026-12-05T01:33:47.330355Z",
+      "writerMonotonic": 765829.16504575,
+      "brokerToWriterAgeMs": 9.355,
+      "maximumResortDepth": 0
+    },
+    {
+      "brokerUtc": "2026-12-05T01:33:48.322Z",
+      "writerUtc": "2026-12-05T01:33:48.331981Z",
+      "writerMonotonic": 765830.16668725,
+      "brokerToWriterAgeMs": 9.981,
+      "maximumResortDepth": 0
+    },
+    {
+      "brokerUtc": "2026-12-05T01:33:49.323Z",
+      "writerUtc": "2026-12-05T01:33:49.334578Z",
+      "writerMonotonic": 765831.16926975,
+      "brokerToWriterAgeMs": 11.578,
+      "maximumResortDepth": 0
+    },
+    {
+      "brokerUtc": "2026-12-05T01:33:50.325Z",
+      "writerUtc": "2026-12-05T01:33:50.333872Z",
+      "writerMonotonic": 765832.168567,
+      "brokerToWriterAgeMs": 8.872,
+      "maximumResortDepth": 0
+    }
+  ],
+  "guardFreshnessSeconds": 5,
+  "peakResortQueueThreshold": 1000
+}

@@ -1,0 +1,38 @@
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+2026-12-04T22:55:44Z
+ip-172-31-45-39.us-west-2.compute.internal
+
+Service sockets
+LISTEN 0      100    [::ffff:172.31.45.39]:8080            *:*   
+
+Host memory (MiB)
+               total        used        free      shared  buff/cache   available
+Mem:            3835         381        2712           0         741        3237
+Swap:              0           0           0
+
+Root filesystem
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p1   20G  2.1G   18G  11% /
+
+Host load
+0.39 0.14 0.04 1/171 30807
+MainPID=30489
+MemoryCurrent=208023552
+ActiveState=active
+SubState=running
+SKITRAK_READ_CONNECTIONS="4"
+SKITRAK_DECLARE_SWIPE_TOPOLOGY="true"
+SKITRAK_SWIPE_QUEUE_TTL_MS="0"
+SKITRAK_LEADERBOARD_GENERATION_PROBES="true"
+SERVER_ID="ingest2"
+RABBITMQ_CHANNEL_POOL_SIZE="24"
+SKITRAK_JDBC_URL="jdbc:postgresql://172.31.24.245:5432/skitrak?sslmode=verify-full&sslrootcert=/etc/cs6650/postgres-ca.crt"
+SKITRAK_DB_USER="skitrak_reader"
+RABBITMQ_HOST="172.31.16.7"
+RABBITMQ_PORT="5672"
+RABBITMQ_USERNAME="skitrak"
+RABBITMQ_VHOST="skitrak-a3"
+600 root root /etc/cs6650/ingest.env
+644 root root /etc/cs6650/postgres-ca.crt
